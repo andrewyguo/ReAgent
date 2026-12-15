@@ -1,0 +1,1355 @@
+instrument: capture_style_v1
+model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+model_id: Qwen/Qwen3.5-35B-A3B-GPTQ-Int4
+class: helicopter
+cls_display: helicopter
+split: val
+real_n: 100
+n_images: 100
+n_unparseable: 0
+max_side: 2048
+images:
+  objects365_v1_00028182.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Flat, desaturated documentary photo, soft focus, of
+    style_notes: The image exhibits a washed-out, desaturated color palette and lacks
+      sharpness, suggesting it was taken with a DSLR for documentation purposes rather
+      than artistic effect. The even, overcast lighting and lack of dynamic range
+      are typical of field documentation photography.
+  objects365_v1_00043898.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, neutral color, of
+    style_notes: The image exhibits high sharpness and detail consistent with a professional
+      DSLR or mirrorless camera. Lighting is even and bright, suggesting outdoor daylight
+      conditions without harsh shadows or artificial fill. Color balance appears neutral,
+      and there are no visible artifacts like noise, compressi
+  objects365_v1_00043989.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, indoor ambient light, of
+    style_notes: The image exhibits visible sensor noise and a slight softness, typical
+      of a DSLR in lower light conditions. The lighting is consistent with overhead
+      fluorescent fixtures in a large indoor space, and the color balance appears
+      neutral without strong artificial casts.
+  objects365_v1_00088937.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    - noise
+    lighting_render: low_light
+    time_of_day: day
+    color_render: desaturated
+    intent: editorial
+    style_prompt: Hazy, low-contrast DSLR capture, muted tones, of
+    style_notes: The image exhibits soft focus and visible noise, likely due to low-light
+      conditions and atmospheric haze. The desaturated, cool-toned rendering suggests
+      either intentional editorial styling or post-processing to convey mood, consistent
+      with documentary or news photography.
+  objects365_v1_00089415.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Flat, overcast daylight, desaturated tones, of
+    style_notes: 'The image exhibits a flat, even lighting typical of an overcast
+      day, with no harsh shadows or highlights. The colors appear muted and washed-out,
+      indicating a desaturated color render, likely due to the weather conditions
+      or white balance settings. The sharpness and detail suggest a DSLR or similar '
+  objects365_v1_00098405.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright daylight smartphone snapshot, neutral color, of
+    style_notes: The image exhibits the dynamic range and color balance typical of
+      a modern smartphone camera in bright daylight. The composition is casual and
+      unposed, with natural lighting and no signs of professional staging or post-processing,
+      consistent with a spontaneous snapshot.
+  objects365_v1_00104972.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright even daylight, of
+    style_notes: The image exhibits high sharpness and detail across the frame, indicating
+      a professional-grade DSLR or mirrorless camera. The lighting is uniformly bright
+      with no harsh shadows or overexposure, suggesting midday outdoor conditions.
+      Colors are accurate and well-balanced without artificial tinting, co
+  objects365_v1_00145760.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR action shot, sharp subject, motion blur of
+    style_notes: The image exhibits high resolution and dynamic range typical of a
+      DSLR, with clear detail on the deck crew and helicopter despite motion blur
+      from the spinning rotors. The lighting is bright and even under daylight, with
+      neutral color balance and no artificial flash or heavy post-processing.
+  objects365_v1_00148582.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Indoor event photo, warm ambient light, slight noise, of
+    style_notes: The image exhibits visible sensor noise and softness, typical of
+      a DSLR in moderate indoor lighting without flash. The warm color cast and even
+      but not bright lighting suggest an interior venue with artificial lights, consistent
+      with trade show documentation.
+  objects365_v1_00149278.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, natural lighting, of
+    style_notes: The image exhibits moderate noise and softness, typical of a DSLR
+      in mixed indoor/outdoor lighting conditions. The lighting is uneven, with bright
+      daylight visible through the open structure contrasting with shaded areas, and
+      the color balance appears neutral without strong casts.
+  objects365_v1_00160805.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: High-angle wide shot, overcast daylight, desaturated tones, of
+    style_notes: The image exhibits a high-angle, wide perspective typical of professional
+      documentation or real estate photography, likely captured with a DSLR. The lighting
+      is bright and even due to overcast conditions, resulting in a desaturated color
+      palette with no harsh shadows or highlights.
+  objects365_v1_00177851.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Grainy documentary photo, muted tones, of
+    style_notes: The image exhibits visible sensor noise and a desaturated, washed-out
+      color palette typical of older digital or film documentation. The lighting is
+      bright and even, consistent with outdoor daylight, and the overall aesthetic
+      suggests journalistic or archival capture rather than artistic intent.
+  objects365_v1_00227051.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and detail across the subjects
+      and background, indicating a professional-grade DSLR or mirrorless camera was
+      used. The lighting is bright and even with no harsh shadows or blown-out highlights,
+      typical of an overcast day or well-diffused natural light. The color bal
+  objects365_v1_00229532.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits a shallow depth of field with sharp focus on the
+      foreground subjects and a blurred background, characteristic of a DSLR with
+      a telephoto lens. The lighting is bright and even, typical of outdoor daylight,
+      and the color balance appears neutral without significant cast or saturation
+  objects365_v1_00229607.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, suggesting an outdoor setting during the day with natural light, and
+      the colors appear neutral and accurate.
+  objects365_v1_00247873.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR camera, with no visible noise or compression artifacts. The lighting is
+      bright and even, suggesting outdoor daylight conditions, and the color balance
+      appears neutral without significant cast or saturation issues.
+  objects365_v1_00252552.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: snapshot
+    style_prompt: Hazy smartphone snapshot, muted tones, of
+    style_notes: The image exhibits visible digital noise and softness, typical of
+      a smartphone camera in bright but hazy daylight. The colors are washed out and
+      desaturated, and the overall composition is casual and unpolished, consistent
+      with a spontaneous snapshot rather than a staged or professional photo.
+  objects365_v1_00261845.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with even natural lighting and no visible compression or noise artifacts.
+      The composition is straightforward and documentary in nature, focusing on clarity
+      rather than artistic stylization.
+  objects365_v1_00282773.jpg:
+    capture_device: film
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Grainy film photo, warm cast, soft focus, of
+    style_notes: The image exhibits visible film grain and a warm, slightly faded
+      color palette typical of analog photography. The softness and low contrast suggest
+      either aged film stock or scanning artifacts rather than digital noise or compression.
+  objects365_v1_00283844.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and low noise, typical of a DSLR
+      camera used in well-lit indoor environments. The even lighting and neutral color
+      balance suggest professional documentation rather than casual or artistic capture.
+  objects365_v1_00292749.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Desaturated, soft-focus documentary photo of
+    style_notes: The image exhibits a muted, washed-out color palette and lacks sharpness,
+      suggesting either atmospheric haze or a deliberate documentary aesthetic. The
+      even, flat lighting and lack of dynamic range point to an overcast day captured
+      with a professional camera for journalistic or archival purposes.
+  objects365_v1_00300598.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, sharp focus, natural daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      professional DSLR, with no visible noise or compression artifacts. The lighting
+      is bright and even under direct sunlight, and the color balance appears neutral,
+      consistent with documentary field photography.
+  objects365_v1_00328540.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: monochrome
+    intent: documentation
+    style_prompt: High-contrast black and white DSLR photo, of
+    style_notes: The image is rendered in monochrome with high contrast, suggesting
+      a deliberate artistic choice or post-processing rather than a standard color
+      snapshot. The sharpness and dynamic range indicate a DSLR camera was used, and
+      the even lighting suggests an outdoor daytime setting.
+  objects365_v1_00351961.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    - overexposed
+    lighting_render: backlit
+    time_of_day: day
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast monochrome, motion-blurred rotor, overexposed sky,
+      of
+    style_notes: The image is rendered in stark black and white with heavy backlighting
+      that silhouettes the subjects and blows out the sky. The rotor blades show significant
+      motion blur, indicating a slower shutter speed used to capture movement in what
+      appears to be bright daylight conditions.
+  objects365_v1_00388519.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with even, natural daylight illumination and no visible compression or
+      noise artifacts, suggesting professional documentation.
+  objects365_v1_00452248.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      professional DSLR, with even daylight illumination and no visible compression
+      or noise artifacts. The composition and clarity suggest documentary or editorial
+      use rather than casual snapshot.
+  objects365_v1_00456036.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR photo, bright daylight, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail consistent with a DSLR
+      camera, even lighting across the scene, and accurate color rendering without
+      artistic filters or degradation. The composition is straightforward and functional,
+      typical of documentation rather than artistic or commercial intent.
+  objects365_v1_00462062.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Desaturated warm daylight photo, soft focus, of
+    style_notes: The image exhibits a warm, yellowish color cast and muted saturation
+      typical of military or documentary photography in desert environments. The softness
+      suggests either atmospheric haze or a lens not optimized for maximum sharpness
+      at distance, common in field documentation rather than commercial wo
+  objects365_v1_00481086.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, sharp focus, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      professional DSLR, with even daylight illumination and no visible noise or compression
+      artifacts. The clarity and composition suggest documentary or editorial use
+      rather than casual snapshot.
+  objects365_v1_00482167.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: High-contrast documentary photo, desaturated tones, of
+    style_notes: The image exhibits high contrast with deep shadows and bright highlights,
+      typical of midday sun, and the colors are muted and desaturated, suggesting
+      either a specific editorial choice or the limitations of the sensor in harsh
+      lighting. The sharpness and detail indicate a professional DSLR camera wa
+  objects365_v1_00491284.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Outdoor daylight photo, slightly soft focus, of
+    style_notes: The image exhibits soft focus and visible JPEG compression artifacts,
+      suggesting it was taken with a DSLR but possibly compressed or downsized for
+      web use. The lighting is bright and even, typical of an outdoor daytime setting,
+      and the color balance appears neutral without strong casts.
+  objects365_v1_00491442.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    - overexposed
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: High-resolution documentary photo, flat lighting, desaturated tones,
+      of
+    style_notes: The image exhibits a desaturated, washed-out color palette and overexposed
+      sky typical of press or field documentation photography. The sharpness and framing
+      suggest a DSLR used for journalistic purposes rather than artistic or commercial
+      intent.
+  objects365_v1_00521180.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, neutral color, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with even, natural daylight illumination and no visible compression or
+      noise artifacts. The composition is straightforward and functional, consistent
+      with documentation rather than artistic or commercial staging.
+  objects365_v1_00528881.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and detail across the entire frame,
+      indicating a professional-grade DSLR or mirrorless camera was used. The lighting
+      is uniformly bright and even, typical of an overcast day outdoors, with no harsh
+      shadows or flash artifacts. The color balance appears neutral and ac
+  objects365_v1_00602391.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR photo, bright daylight, neutral color, of
+    style_notes: The image exhibits high sharpness and detail, especially on the aircraft
+      and person, suggesting a DSLR or mirrorless camera with good lens quality. Lighting
+      is even and natural, indicating outdoor daylight without harsh shadows or artificial
+      fill. Colors are accurate and not overly saturated or filt
+  objects365_v1_00634518.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, neutral color, of
+    style_notes: The image exhibits high sharpness and detail typical of a DSLR, with
+      even, bright daylight illumination and no visible noise or compression artifacts.
+      The composition is straightforward and documentary in nature, capturing a scene
+      without stylized artistic intent.
+  objects365_v1_00679711.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, sharp focus, of
+    style_notes: The image exhibits high sharpness and detail, even lighting across
+      the frame, and accurate color rendition — all hallmarks of a professional DSLR
+      capture in daylight. There are no signs of compression, noise, or artistic filtering,
+      suggesting it was taken for clear documentation purposes.
+  objects365_v1_00703572.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, consistent with outdoor daylight, and the color balance appears neutral
+      without a strong cast.
+  objects365_v1_00720078.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR action shot, sharp focus, of
+    style_notes: The image exhibits high resolution and detail typical of a professional
+      DSLR, with visible motion blur on the helicopter rotor indicating fast shutter
+      speed capturing movement. The lighting is bright and even, consistent with outdoor
+      daylight conditions, and the color balance appears neutral without
+  objects365_v1_00720920.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - desaturated
+    - overexposed
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Hazy smartphone snapshot, washed-out colors, of
+    style_notes: The image exhibits soft focus and low contrast typical of older smartphone
+      cameras, with overexposed highlights in the sky and a desaturated, washed-out
+      color palette. The composition is casual and unpolished, suggesting a quick
+      documentation shot rather than a staged or artistic capture.
+  objects365_v2_00904172.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright daylight DSLR photo, neutral color, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even under direct sunlight, and the white balance appears neutral without
+      strong color casts.
+  objects365_v2_00910243.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR action shot, sharp subject, motion blur of
+    style_notes: The image exhibits high resolution and sharpness typical of a DSLR,
+      with visible motion blur on the rotor blades indicating a fast shutter speed
+      used to freeze the body while capturing movement. The lighting is bright and
+      even, suggesting outdoor daylight conditions, and the color balance appears
+      ne
+  objects365_v2_00923609.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: cool
+    intent: snapshot
+    style_prompt: Cool-toned smartphone snapshot, slightly noisy and soft, of
+    style_notes: The image exhibits visible digital noise and a cool blue color cast
+      typical of smartphone cameras in daylight. The overall softness and lack of
+      sharp detail suggest a consumer-grade device rather than professional equipment.
+  objects365_v2_00924794.jpg:
+    capture_device: dslr
+    degradation:
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Natural indoor DSLR photo, mixed lighting, of
+    style_notes: The image exhibits high dynamic range with blown-out highlights near
+      the window, typical of a DSLR in mixed indoor/outdoor lighting. The sharpness
+      and depth of field suggest a dedicated camera rather than a phone, and the candid
+      composition points to a snapshot intent.
+  objects365_v2_00933511.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR action shot, motion blur, of
+    style_notes: The image exhibits clear motion blur on the helicopter rotors, indicating
+      a fast-moving subject captured with a DSLR using a shutter speed that didn't
+      fully freeze the action. The lighting is bright and even, typical of an overcast
+      day, and the color balance appears neutral without strong casts.
+  objects365_v2_00934799.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Professional DSLR capture, flat lighting, desaturated tones, of
+    style_notes: The image exhibits the sharpness and dynamic range typical of a DSLR,
+      but the overcast sky results in flat, even lighting and a desaturated color
+      palette. The lack of harsh shadows or vibrant colors suggests a documentary
+      or editorial intent rather than a stylized commercial shoot.
+  objects365_v2_00940395.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright daylight DSLR photo, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail consistent with a DSLR
+      or mirrorless camera, with no visible noise, compression artifacts, or motion
+      blur. The lighting is even and bright, typical of midday outdoor conditions,
+      and the color balance appears natural without strong casts.
+  objects365_v2_01044199.jpg:
+    capture_device: smartphone
+    degradation:
+    - desaturated
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: snapshot
+    style_prompt: Hazy daylight snapshot, muted tones, of
+    style_notes: The image exhibits a washed-out, desaturated color palette and soft
+      focus typical of a smartphone camera in hazy or overcast conditions. The even,
+      flat lighting and lack of dynamic range suggest an automatic exposure mode without
+      professional staging.
+  objects365_v2_01111088.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR daylight photo, neutral color, of
+    style_notes: The image exhibits high sharpness and detail across the frame, consistent
+      with a DSLR lens and sensor. Lighting is even and bright without harsh shadows
+      or flash, suggesting midday outdoor conditions. Colors are natural and well-balanced,
+      with no visible noise, compression artifacts, or stylistic fi
+  objects365_v2_01157845.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual daylight snapshot, natural lighting, of
+    style_notes: The image exhibits the dynamic range and color balance typical of
+      a smartphone camera in bright outdoor conditions. The composition is candid
+      and unposed, with no signs of professional staging or post-processing, indicating
+      a casual snapshot intent.
+  objects365_v2_01162107.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, suggesting outdoor daylight conditions, and the color balance appears
+      neutral and accurate.
+  objects365_v2_01164263.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-angle DSLR photo, slightly soft, compressed, of
+    style_notes: 'The image exhibits a high-angle perspective typical of telephoto
+      or zoom lens use from a distance, with moderate softness likely due to atmospheric
+      haze or lens limitations at that focal length. Visible JPEG compression artifacts
+      appear in uniform areas like the sky and building facades, suggesting '
+  objects365_v2_01170249.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright daylight smartphone photo, neutral color, of
+    style_notes: The image exhibits the sharpness, dynamic range, and color balance
+      typical of a modern smartphone camera in good daylight. There are no signs of
+      professional lighting setups, film grain, or heavy post-processing, suggesting
+      a casual, on-the-spot capture.
+  objects365_v2_01170445.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: High-angle indoor shot, desaturated tones, overexposed windows,
+      of
+    style_notes: The image exhibits a desaturated, muted color palette typical of
+      indoor documentation photography. The bright windows in the background are overexposed,
+      creating high contrast with the darker foreground subject, which is characteristic
+      of mixed lighting conditions in large industrial spaces.
+  objects365_v2_01216212.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, slight noise and softness, of
+    style_notes: 'The image exhibits visible sensor noise and soft focus, typical
+      of older DSLR sensors in low-light indoor environments. The warm color cast
+      and uneven lighting suggest ambient indoor illumination without professional
+      staging, consistent with documentation-style photography at an exhibition or
+      trade '
+  objects365_v2_01257244.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: cool
+    intent: snapshot
+    style_prompt: Bright daylight smartphone photo, cool blue cast, of
+    style_notes: The image exhibits the dynamic range and color saturation typical
+      of a modern smartphone camera, particularly the vivid blue sky and even daylight
+      exposure. The perspective is casual and handheld, consistent with a snapshot
+      taken from a moving vessel, and lacks the depth of field or technical polish
+  objects365_v2_01262427.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: desaturated
+    intent: editorial
+    style_prompt: Desaturated, moody DSLR photo with cinematic grading of
+    style_notes: The image exhibits a deliberate desaturated, muted color palette
+      and high contrast typical of editorial or cinematic post-processing. The lighting
+      is uneven, with deep shadows and soft highlights, suggesting a professional
+      DSLR capture with artistic intent rather than a casual snapshot.
+  objects365_v2_01294263.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR daylight photo, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail across the frame, indicating
+      a professional-grade camera. The lighting is even and bright with no harsh shadows
+      or overexposure, typical of midday outdoor conditions. Colors are accurate and
+      well-saturated without artificial tinting, suggesting neutral wh
+  objects365_v2_01324127.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: High-resolution DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with even, bright daylight illumination and neutral color balance. The
+      composition and clarity suggest an editorial or documentary purpose rather than
+      a casual snapshot.
+  objects365_v2_01366418.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone photo, bright daylight, of
+    style_notes: The image exhibits natural daylight with strong shadows under the
+      aircraft, indicating mixed lighting conditions. The sharpness and dynamic range
+      are consistent with a modern smartphone camera, and the casual framing suggests
+      a personal snapshot rather than professional documentation.
+  objects365_v2_01369725.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, neutral color, of
+    style_notes: The image exhibits high sharpness and detail typical of a DSLR camera,
+      with even natural lighting and no visible artifacts or color casts, suggesting
+      it was taken for clear documentation purposes.
+  objects365_v2_01433509.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, sharp focus, of
+    style_notes: 'The image exhibits high resolution and sharp detail, indicating
+      a professional-grade DSLR or mirrorless camera. The lighting is bright and even,
+      typical of outdoor daylight conditions, with no visible noise, compression artifacts,
+      or color cast, suggesting a clean, well-exposed capture intended for '
+  objects365_v2_01445674.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Professional telephoto capture, soft atmospheric haze, of
+    style_notes: The image exhibits a soft focus and muted, desaturated colors likely
+      caused by atmospheric haze or mist, which is common in long-distance telephoto
+      shots. The lighting is bright and even, typical of an overcast day, and the
+      composition suggests a documentary or news-style capture rather than a stage
+  objects365_v2_01449166.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: backlit
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm, slightly noisy smartphone snapshot of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      a smartphone camera in challenging backlighting conditions. The warm color cast
+      and blown-out highlights in the sky suggest automatic exposure adjustments common
+      in consumer devices.
+  objects365_v2_01478958.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Flat, desaturated documentary photo of
+    style_notes: The image exhibits a flat, washed-out color palette typical of overcast
+      winter conditions, with no harsh shadows or vibrant saturation. The sharpness
+      and depth of field suggest a DSLR lens rather than a smartphone, and the composition
+      is straightforward and un-staged, indicating a documentary or pre
+  objects365_v2_01504760.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: High-speed action shot, sharp subject, motion-blurred background,
+      of
+    style_notes: The image exhibits motion blur in the helicopter rotor blades, indicating
+      a fast shutter speed used to freeze the subjects while capturing movement —
+      typical of editorial or sports photography. The clarity of the people and helicopter
+      body suggests a professional DSLR with telephoto lens, and the ev
+  objects365_v2_01542600.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional telephoto capture, slight motion blur, of
+    style_notes: The image exhibits a shallow depth of field and slight motion blur
+      on the helicopter's rotors, characteristic of a telephoto lens used from a distance.
+      The lighting is bright and even, typical of outdoor daylight, and the colors
+      appear neutral without significant post-processing or artistic filters.
+  objects365_v2_01587922.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone snapshot, slightly soft and noisy, of
+    style_notes: 'The image exhibits typical smartphone characteristics: moderate
+      softness in focus, visible digital noise especially in shadows, and JPEG compression
+      artifacts. The lighting is flat and ambient, consistent with indoor office lighting,
+      and the composition is candid rather than staged.'
+  objects365_v2_01638318.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, sharp focus, of
+    style_notes: The image exhibits high sharpness and detail, indicating a professional-grade
+      DSLR or mirrorless camera. The lighting is even and bright, typical of an overcast
+      day, with no harsh shadows or flash. The colors are accurate and well-balanced,
+      suggesting neutral white balance and no post-processing fil
+  objects365_v2_01649611.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR camera, with no visible noise or compression artifacts. The lighting is
+      bright and even, consistent with outdoor daylight conditions, and the color
+      balance appears neutral and accurate.
+  objects365_v2_01746184.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: High-speed action shot, sharp focus, natural daylight, of
+    style_notes: 'The image exhibits high sharpness and detail on the helicopter and
+      rescuer, indicating a fast shutter speed and professional lens typical of DSLR
+      wildlife or action photography. The even lighting and lack of motion blur suggest
+      optimal conditions and technical proficiency, consistent with editorial '
+  objects365_v2_01765168.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: cool
+    intent: documentation
+    style_prompt: High-angle DSLR shot, cool tones, slight noise, of
+    style_notes: The image was captured from an elevated vantage point, typical of
+      event documentation. Visible noise and soft focus suggest challenging low-light
+      conditions with a high ISO setting, while the cool color cast likely results
+      from mixed artificial lighting sources within the venue.
+  objects365_v2_01766115.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: High-resolution telephoto shot, sharp focus, natural daylight, of
+    style_notes: The image exhibits high sharpness and detail typical of a DSLR with
+      a telephoto lens, capturing a fast-moving subject with minimal motion blur.
+      The lighting is bright and even, suggesting outdoor daylight conditions, and
+      the colors are rendered accurately without significant cast or saturation issue
+  objects365_v2_01782239.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and detail, particularly on the
+      subject's face and the sign, indicating a professional-grade camera (DSLR/mirrorless).
+      The lighting is bright and even, with no harsh shadows or visible flash, suggesting
+      good ambient or studio lighting setup. The color balance appear
+  objects365_v2_01815966.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR capture, sharp focus, natural daylight, of
+    style_notes: The image exhibits high resolution and detail typical of a DSLR,
+      with even daylight illumination. Motion blur is present on the helicopter’s
+      rotors, indicating a fast-moving subject captured with a shutter speed that
+      didn’t fully freeze motion — a common trait in action documentation photography.
+  objects365_v2_01828944.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR documentation, neutral lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is consistent
+      with indoor ambient sources, and the composition is functional rather than artistic,
+      suggesting a documentary or catalog purpose.
+  objects365_v2_01835443.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, even daylight, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail across the frame, consistent
+      with a DSLR or mirrorless camera. The lighting is flat and diffuse, typical
+      of an overcast day, resulting in even exposure without harsh shadows or highlights.
+      Colors are natural and unsaturated, suggesting a documentary or ar
+  objects365_v2_01839304.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR photo, bright daylight, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail, particularly in the
+      subject's clothing and the helicopter model, indicating a DSLR or mirrorless
+      camera with a good lens. The lighting is bright and even, typical of midday
+      outdoor photography, with no harsh shadows or overexposure. Colors are natural
+      an
+  objects365_v2_01851705.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR action shot, motion blur, of
+    style_notes: The image exhibits significant motion blur, particularly on the helicopter
+      blades and the moving subjects, indicating a shutter speed slow enough to capture
+      movement rather than freeze it. The lighting is bright and even, consistent
+      with an overcast day, and the color balance appears neutral without
+  objects365_v2_01886438.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white DSLR photography, of
+    style_notes: The image is rendered in high-contrast monochrome, indicating a deliberate
+      artistic choice rather than a simple snapshot. The sharpness of the foreground
+      subject and the depth of field suggest the use of a DSLR or mirrorless camera
+      with a quality lens.
+  objects365_v2_01904803.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, sharp focus, of
+    style_notes: The image exhibits high sharpness and detail resolution typical of
+      a DSLR camera, with even, bright daylight illumination and no visible noise
+      or compression artifacts, suggesting professional documentation rather than
+      casual snapshot.
+  objects365_v2_01918250.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, neutral white balance,
+      of
+    style_notes: The image exhibits high sharpness and detail across the frame, consistent
+      with a DSLR or mirrorless camera. Lighting is even and natural, suggesting outdoor
+      daylight without artificial fill or flash. Colors are accurate and not overly
+      saturated or desaturated, indicating proper white balance and pro
+  objects365_v2_01963607.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with even, bright daylight illumination and no visible noise or compression
+      artifacts. The composition is staged and centered, suggesting a documentation
+      or promotional purpose rather than a casual snapshot.
+  objects365_v2_01968881.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR daylight photo, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail across the frame, indicating
+      a professional-grade DSLR or mirrorless camera. The lighting is bright and even
+      with no harsh shadows or overexposure, typical of midday outdoor conditions.
+      Colors are accurate and well-saturated without artificial tinting, su
+  objects365_v2_01976283.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: High-resolution action shot, sharp focus, bright daylight, of
+    style_notes: The image exhibits high sharpness and detail even on distant subjects,
+      indicating a professional DSLR or mirrorless camera with a telephoto lens. The
+      lighting is bright and even with no harsh shadows or overexposure, typical of
+      midday outdoor photography. The composition and clarity suggest editoria
+  objects365_v2_01976388.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR photo, bright daylight, neutral white balance, of
+    style_notes: The image exhibits high sharpness and detail consistent with a DSLR
+      or mirrorless camera, with even daylight illumination and no visible noise or
+      compression artifacts. The color balance appears accurate and natural, suggesting
+      professional or semi-professional documentation rather than casual snaps
+  objects365_v2_01985487.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR camera, with no visible noise or compression artifacts. The lighting is
+      bright and even, suggesting a professional or semi-professional documentation
+      style rather than a casual snapshot.
+  objects365_v2_01998418.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, neutral lighting, of
+    style_notes: The image exhibits sharp detail, even daylight illumination, and
+      accurate color rendering typical of a DSLR used for documentation or catalog
+      purposes. There are no visible artifacts, motion blur, or stylistic filters,
+      suggesting a straightforward, high-quality capture intended to clearly present
+      th
+  objects365_v2_02017391.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone photo, slightly soft and noisy, of
+    style_notes: The image exhibits typical smartphone characteristics such as moderate
+      noise in the sky, soft focus on distant subjects, and visible JPEG compression
+      artifacts. The lighting is flat and even, consistent with an overcast day captured
+      by a consumer device.
+  objects365_v2_02071550.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat indoor smartphone photo, slightly soft, of
+    style_notes: The image exhibits soft focus and minor compression artifacts typical
+      of a smartphone camera in indoor ambient light. The lighting is even but lacks
+      the dynamic range or sharpness of professional gear, and the composition is
+      straightforward, suggesting documentation rather than artistic intent.
+  objects365_v2_02091734.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, neutral lighting, of
+    style_notes: The image exhibits high sharpness and detail on both the car and
+      helicopter, indicating a professional-grade DSLR or mirrorless camera. The lighting
+      is even and diffuse, typical of an overcast day, with no harsh shadows or flash
+      artifacts. Colors are accurate and well-balanced, suggesting neutral wh
+  objects365_v2_02126563.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone photo, soft focus, neutral tones, of
+    style_notes: The image exhibits soft focus and slightly muted colors typical of
+      a smartphone camera in daylight. The even lighting and lack of professional
+      staging suggest a casual snapshot rather than a polished or editorial shot.
+  objects365_v2_02139645.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Professional DSLR capture, soft focus, desaturated tones, of
+    style_notes: The image exhibits a soft focus and muted, desaturated colors typical
+      of a professional DSLR taken in bright, even daylight without post-processing
+      enhancement. The lack of sharpness and color vibrancy suggests a documentary
+      or surveillance-style capture rather than an artistic or commercial intent.
+  objects365_v2_02141124.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Flat, soft-focus snapshot with muted colors, of
+    style_notes: The image exhibits low sharpness and a washed-out color palette typical
+      of early digital compact cameras or point-and-shoots from the 2000s. The lighting
+      is flat and even, suggesting an overcast day, and the overall quality lacks
+      the dynamic range or contrast of professional equipment.
+  objects365_v2_02156516.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR documentation shot, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, likely from large windows in a hangar, suggesting a documentary or
+      catalog-style capture rather than a casual snapshot.
+  objects365_v2_02158536.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR capture, soft focus, motion blur, of
+    style_notes: The image exhibits motion blur on the helicopter rotors and a general
+      softness to the fine details, suggesting a telephoto lens was used with a shutter
+      speed that was too slow to freeze the action. The lighting is flat and even,
+      typical of an overcast day, and the color balance appears neutral witho
+  objects365_v2_02165943.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: documentation
+    style_prompt: Overcast DSLR capture, muted tones, soft focus, of
+    style_notes: The image exhibits soft focus and desaturated colors, likely due
+      to overcast weather conditions and lens limitations or atmospheric haze. The
+      even lighting and lack of harsh shadows suggest diffuse daylight, typical of
+      a cloudy day captured with a DSLR in documentary style.
+  objects365_v2_02205874.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: cool
+    intent: documentation
+    style_prompt: Sharp DSLR photo, cool daylight, of
+    style_notes: The image exhibits high sharpness and detail even at a distance,
+      suggesting a DSLR with a telephoto lens. The lighting is bright and even across
+      the frame, typical of midday outdoor conditions, and the color temperature leans
+      cool due to the dominant blue sky and water tones.
+  objects365_v2_02235990.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: cool
+    intent: documentation
+    style_prompt: High-resolution DSLR capture, cool daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, suggesting midday sun, and the color temperature leans cool due to
+      the dominant blue sky.
+  objects365_v2_02259405.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional action shot, sharp subject, motion blur of
+    style_notes: 'The image exhibits a high shutter speed freezing the helicopter
+      body while the rotor blades show significant motion blur, a technique typical
+      of professional sports or action photography using a DSLR. The lighting is bright
+      and even, suggesting an overcast day, and the color balance is neutral with '

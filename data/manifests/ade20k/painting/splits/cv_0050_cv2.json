@@ -1,0 +1,326 @@
+{
+  "train": [
+    {
+      "id": "ADE_train_00000240",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00000263",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00000344",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00000542",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00001695",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00001967",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00002056",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00003387",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00003645",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00003855",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00003887",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00003945",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00004056",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00006002",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00006036",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00006128",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00006284",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00006334",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00006995",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00007084",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00007146",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00007210",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00009365",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00009415",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00009605",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00010487",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00010528",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00011103",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00011172",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00011323",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00011499",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00012717",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00012913",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00013012",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00013657",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00016233",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00016787",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00019607",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00020028",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00020100",
+      "label": "positive"
+    }
+  ],
+  "val": [
+    {
+      "id": "ADE_train_00000699",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00000784",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00004061",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00004090",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00005538",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00007963",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00009579",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00010198",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00013932",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00016791",
+      "label": "positive"
+    },
+    {
+      "id": "ADE_train_00000560",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00003020",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00005202",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00005328",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00005855",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00007794",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00009707",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00009942",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00010084",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00010255",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00010764",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00012125",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00012275",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00012835",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00013634",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00014198",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00015621",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00016073",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00016247",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00016318",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00016833",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00017947",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00018414",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00018845",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00018868",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00019151",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00019268",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00019269",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00019441",
+      "label": "negative"
+    },
+    {
+      "id": "ADE_train_00020020",
+      "label": "negative"
+    }
+  ]
+}

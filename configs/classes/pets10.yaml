@@ -1,0 +1,16 @@
+# Oxford-IIIT Pet, the paper's 10 breeds (Abyssinian, American Bulldog, Bengal, Birman, Bombay,
+# Havanese, Maine Coon, Russian Blue, Shiba Inu, Sphynx). For classification a run covers a whole
+# dataset, so `--class pets10` names the dataset; its classes are data/oxford_pet/pets10/classes.json.
+class:
+  name: pets10
+  display: pets
+  task: classification
+
+data:
+  dataset: oxford_pet
+  dir: oxford_pet/pets10
+
+prompts:
+  # The paper's runs read the harness's shared Pets exemplars, written for all 37 breeds: some of
+  # its example prompts name breeds outside these 10. Kept as the paper ran it.
+  exemplars: pets.md

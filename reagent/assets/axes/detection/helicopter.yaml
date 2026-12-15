@@ -1,0 +1,76 @@
+# The VLM questions asked about every helicopter box (the property instrument),
+# with their closed answer sets. From the paper's detection harness; the question order is
+# the order of the instrument prompt.
+
+vlm:
+  helicopter_occlusion:
+    unit: box
+    question: How occluded is the helicopter by other objects in the scene? (Do NOT count the helicopter
+      running off the edge of the image -- that is asked about separately.)
+    choices:
+    - [none, Not occluded -- no other object blocks any part of it]
+    - [occluded, 'Partly or heavily blocked by another object (a building, tree, vehicle, person, sign,
+        etc.)']
+  helicopter_airborne:
+    unit: box
+    question: Is the helicopter in the air or on the ground?
+    choices:
+    - [in_flight, 'In the air -- flying, hovering, or lifting off, with nothing supporting it']
+    - [on_ground, 'On the ground or on a surface -- skids/wheels resting on tarmac, grass, a helipad,
+        a ship''s deck, a hangar floor, a trailer, or a museum display stand']
+    - [indeterminate, 'Cannot tell (too small, too cropped, or the supporting surface is not visible)']
+  helicopter_type:
+    unit: box
+    question: What kind of helicopter is this?
+    choices:
+    - [military_attack, 'Military attack/combat -- gunship, weapons pylons, armoured or aggressive profile']
+    - [military_transport, 'Military transport/utility -- troop or cargo carrying, military markings,
+        no weapons emphasis']
+    - [police, Police or other law enforcement]
+    - [ems_rescue, 'Air ambulance, search-and-rescue, coast guard, or firefighting']
+    - [civilian_light, 'Civilian light aircraft -- private, tour/sightseeing, flight training, news/media,
+        or general utility']
+    - [civilian_executive, 'Executive/corporate transport -- sleek, business-liveried']
+    - [heavy_lift, 'Heavy-lift or crane helicopter -- large cargo hauler, often twin-rotor']
+    - [historic_museum, 'Historic, vintage, or museum piece']
+    - [model_toy_depiction, 'Not a real full-size aircraft -- a toy, scale model, drawing, render, logo,
+        or other depiction']
+    - [other, None of the above]
+    free_text_key: helicopter_type_other
+  helicopter_color:
+    unit: box
+    question: What is the helicopter's DOMINANT color -- the one covering the most airframe? (Many are
+      two-tone; pick the single largest.)
+    choices:
+    - [grey, Grey / gunmetal / slate]
+    - [white, White or off-white]
+    - [black, Black or near-black]
+    - [olive_green, Olive drab or military green]
+    - [camouflage, 'Multi-tone camouflage pattern, no single dominant color']
+    - [red_orange, Red or orange]
+    - [blue, Blue or navy]
+    - [yellow, Yellow or gold]
+    - [bare_metal, 'Bare, polished, or silver metal']
+    - [indeterminate, 'Cannot tell (image is black-and-white, or too small/dark to judge)']
+  helicopter_edge_cut:
+    unit: box
+    question: Which part of the helicopter is cut off by the edge of the FULL SCENE (Image 1)? Judge this
+      from Image 1 ONLY -- Image 2 is a zoomed-in crop, and anything missing merely because the crop boundary
+      cuts it does NOT count here. Ignore parts hidden behind other objects; this is about the photograph's
+      own border.
+    choices:
+    - [none, Nothing -- the whole helicopter is inside the frame]
+    - [rotor_blades, Only the main rotor blades or their tips]
+    - [tail_boom, Only the tail boom or tail rotor]
+    - [nose_cockpit, Only the nose or cockpit]
+    - [skids_gear, 'Only the skids, wheels, or landing gear']
+    - [multiple, More than one of those parts is cut off]
+  helicopter_rotor:
+    unit: box
+    question: What is the state of the helicopter's main rotor?
+    choices:
+    - [spinning, Spinning -- blades blurred into a disc or streaked by motion]
+    - [level_still, 'Stopped, with the blades held out straight and level']
+    - [drooping, 'Stopped, with the blades visibly drooping, sagging, or folded']
+    - [not_visible, 'The rotor cannot be seen (cropped out, hidden, or the aircraft is too small/distant
+        to tell)']

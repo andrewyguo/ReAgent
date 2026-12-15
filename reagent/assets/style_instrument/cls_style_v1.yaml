@@ -1,0 +1,52 @@
+# Classification's capture-style instrument (the paper's classification style-reference builder):
+# its own vocabulary, no class name, images downscaled to 1024 px, 300 tokens, no strict retry. In
+# `prompt`, each {facet} is replaced by that facet's vocabulary list as Python prints it.
+name: cls_style_v1_qwen35
+max_new_tokens: 300
+max_image_side: 1024
+strict_retry: false
+vocab:
+  capture_device:
+  - dslr
+  - smartphone
+  - compact
+  - webcam
+  degradation:
+  - clean
+  - noise
+  - soft_focus
+  - smearing
+  - compression
+  - low_res
+  lighting_render:
+  - bright_even
+  - low_light
+  - flash
+  - mixed_uneven
+  - backlit
+  time_of_day:
+  - day
+  - night
+  - dusk_dawn
+  - interior
+  color_render:
+  - neutral
+  - warm
+  - cool
+  - saturated
+  - muted
+  - monochrome
+  intent:
+  - snapshot
+  - commercial
+  - artistic
+  - documentation
+prompt: "Describe how this photograph was CAPTURED and RENDERED — the camera, light, colour and\ndegradation\
+  \ — not what it depicts. Answer with ONLY a JSON object, no other text:\n\n{\n  \"capture_device\":\
+  \ one of {capture_device},\n  \"degradation\": a list of ALL that apply from {degradation} (\"clean\"\
+  \ means none apply),\n  \"lighting_render\": one of {lighting_render},\n  \"time_of_day\": one of {time_of_day},\n\
+  \  \"color_render\": one of {color_render},\n  \"intent\": one of {intent},\n  \"style_prompt\": a 4-12\
+  \ word phrase describing ONLY the capture style, ending in a connective\n                  word such\
+  \ as \"of\" so a scene description can be appended (example:\n                  \"Dim grainy point-and-shoot\
+  \ photo, warm cast, of\"),\n  \"style_notes\": one short sentence of anything else notable about the\
+  \ capture\n}"

@@ -1,0 +1,10 @@
+# CUDA 12.9 variant of requirements.in, for NVIDIA drivers older than 580.
+# (requirements.lock uses the default CUDA 13.0 wheels.) Same versions; only the CUDA builds differ,
+# except torchcodec: 0.16.0 is its last CUDA 12.9 build (1.0.0 needs CUDA 13, and vLLM can't start
+# without it).
+-r requirements.in
+torch @ https://download.pytorch.org/whl/cu129/torch-2.11.0%2Bcu129-cp311-cp311-manylinux_2_28_x86_64.whl
+torchvision @ https://download.pytorch.org/whl/cu129/torchvision-0.26.0%2Bcu129-cp311-cp311-manylinux_2_28_x86_64.whl
+torchaudio @ https://download.pytorch.org/whl/cu129/torchaudio-2.11.0%2Bcu129-cp311-cp311-manylinux_2_28_x86_64.whl
+vllm @ https://github.com/vllm-project/vllm/releases/download/v0.25.1/vllm-0.25.1%2Bcu129-cp38-abi3-manylinux_2_28_x86_64.whl
+torchcodec @ https://download.pytorch.org/whl/cu129/torchcodec-0.16.0%2Bcu129-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl

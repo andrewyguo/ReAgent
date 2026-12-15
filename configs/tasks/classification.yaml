@@ -1,0 +1,56 @@
+# Classification: a teacher (DINOv3-B and a linear probe trained on the fold's real val images)
+# labels the generated images, YOLO26n-cls is trained on them, balanced accuracy is the metric.
+# Merged over ours.yaml. One run covers every class of a dataset: the class file names the dataset.
+
+prompts:
+  n_scenes: 25                # prompts per iteration, split over the classes (10 images per prompt)
+  seed: run                   # the scene writer and the class slots are seeded with the run's seed
+
+# Per-class allocation of each iteration's images (ConstructPrompts, prompts/allocation.py): an even
+# split in iteration 1 and whenever ModelFeedback is off; otherwise one Qwen call, given each
+# class's evidence, decides how many images each class gets.
+allocation:
+  attempts: 2                 # unparseable replies before falling back to the even split
+  min_share_divisor: 10       # every class gets at least max(1, images // (divisor x classes))
+  temperature: 0.3
+  max_tokens: 1500
+
+annotator:                    # the teacher: DINOv3-B (pinned) and the fold's linear probe
+  min_conf: 0.10              # below it no label (with 10 classes the top score never is)
+  require_top5: true          # no label when the prompted class is not in the teacher's top 5
+
+# Classification's agents all run on Claude (the diagnosis, style and image agents), as the paper's
+# runs did; the paper's classification harness had no Qwen or Codex path for them.
+styles:
+  backend: claude             # the paper's classification runs ran the style agent on Claude
+  # The capture-style reference of the real val split, measured with the local Qwen3.5.
+  reference_model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+
+# The image agent (ImageFeedback, on Claude, which opens the collages with Read): the iteration's
+# most frequent confusions, three collages per pair (the misread val images, real images of both
+# classes, the training pool's). Its turn cap is 3 per pair + 10 unless max_turns is set.
+image_feedback:
+  backend: claude             # as the paper's classification runs
+  n_pairs: 12
+  tiles_per_collage: 36
+
+training:
+  devices: "0"                # one GPU: the paper's classification runs trained on one, and
+                              # multi-GPU training was unstable for this student
+
+# The student and its training recipe (the paper's classification benchmark config). Every
+# iteration re-initializes from the ImageNet-pretrained YOLO26n-cls with its head rebuilt for the
+# dataset's classes; epochs and patience come from `training:`.
+train:
+  model: yolo26n-cls
+  weights: yolo26n-cls.pt     # in $REAGENT_MODELS/yolo (scripts/download_models.py)
+  imgsz: 224
+  seed: 42
+  deterministic: true
+  early_stopping: true
+  weights_used: best
+
+# Balanced accuracy (the mean per-class recall) on the fold's real val split (the signal) and the
+# held-out set (reported), against the dataset's own labels.
+eval:
+  metric: balanced_accuracy

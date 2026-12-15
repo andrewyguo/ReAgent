@@ -1,0 +1,3071 @@
+instrument: cls_style_v1
+model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+model_id: Qwen/Qwen3.5-35B-A3B-GPTQ-Int4
+class: pets10
+split: val
+real_n: 250
+n_images: 250
+n_unparseable: 0
+max_side: 1024
+images:
+  Abyssinian_1.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: muted
+    intent: commercial
+    style_prompt: Studio-lit professional portrait, soft focus, of
+    style_notes: The image features controlled studio lighting with a seamless backdrop and sharp focus
+      on the subject.
+  Abyssinian_10.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits noticeable digital noise and a soft focus, likely due to low-light
+      conditions and a small sensor.
+  Abyssinian_100.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit compact camera shot, warm tones, of
+    style_notes: The image shows visible digital noise and slight softness typical of early 2000s compact
+      cameras.
+  Abyssinian_106.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: saturated
+    intent: commercial
+    style_prompt: High-resolution studio portrait, vibrant red backdrop, of
+    style_notes: The lighting is soft and diffused, highlighting the cat's fur texture without harsh shadows.
+  Abyssinian_11.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: commercial
+    style_prompt: Professional studio portrait, soft focus, of
+    style_notes: The image features a seamless backdrop and controlled lighting typical of breed photography.
+  Abyssinian_112.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Warm golden-hour portrait with soft focus and visible noise, of
+    style_notes: The image features strong directional sunlight creating deep shadows and highlights,
+      with a shallow depth of field blurring the background.
+  Abyssinian_113.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: muted
+    intent: artistic
+    style_prompt: Studio-lit portrait with soft shadows and muted tones, of
+    style_notes: The image features a textured backdrop and subtle vignetting to draw focus to the subject.
+  Abyssinian_115.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Sun-drenched indoor snapshot, warm golden tones, of
+    style_notes: Strong directional sunlight creates high contrast and deep shadows across the frame.
+  Abyssinian_12.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: backlit
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: High-contrast backlit snapshot, slightly noisy and soft, of
+    style_notes: The strong backlight creates a silhouette effect while the foreground remains underexposed.
+  Abyssinian_121.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy low-res smartphone photo, warm indoor lighting, of
+    style_notes: The image shows signs of digital noise and compression artifacts typical of older phone
+      cameras.
+  Abyssinian_127.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: High-resolution studio shot, soft white backdrop, of
+    style_notes: The image features a watermark in the top right corner indicating professional stock
+      photography.
+  Abyssinian_130.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit smartphone photo, slightly noisy and soft, of
+    style_notes: The flash creates a harsh shadow on the wall behind the subject.
+  Abyssinian_143.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The shallow depth of field suggests a close-up shot taken in low light conditions.
+  Abyssinian_152.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, warm tones, of
+    style_notes: High contrast between sunlit fur and deep shadow behind the pole.
+  Abyssinian_154.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The image shows visible digital noise and slight blurriness typical of early smartphone
+      cameras in mixed lighting.
+  Abyssinian_157.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The image shows signs of low-light capture with visible digital noise and slight motion
+      blur.
+  Abyssinian_158.jpg:
+    capture_device: webcam
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: low_light
+    time_of_day: night
+    color_render: muted
+    intent: snapshot
+    style_prompt: Dim grainy webcam photo, warm cast, of
+    style_notes: The image exhibits significant digital noise and low resolution typical of early 2000s
+      webcams.
+  Abyssinian_159.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, cool daylight, of
+    style_notes: The image shows visible digital noise and compression artifacts typical of older phone
+      cameras in bright outdoor conditions.
+  Abyssinian_164.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy low-light snapshot with soft focus and muted tones, of
+    style_notes: The image has a vintage, lo-fi aesthetic typical of early digital or film photography
+      in dim indoor conditions.
+  Abyssinian_166.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy flash-lit snapshot, warm cast, of
+    style_notes: The image has a dated digital quality with visible compression artifacts and uneven focus.
+  Abyssinian_170.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, natural light, of
+    style_notes: The image shows slight motion blur and digital noise typical of older phone cameras in
+      variable lighting.
+  Abyssinian_172.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: High-resolution studio portrait, soft diffused lighting, of
+    style_notes: The image exhibits professional studio lighting with a seamless white background and
+      no visible shadows or imperfections.
+  Abyssinian_18.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Low-light DSLR shot with warm tones and soft focus, of
+    style_notes: The image exhibits noticeable digital noise due to high ISO settings used in dim conditions.
+  Abyssinian_182.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: backlit
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: Strong backlight creates a silhouette effect and lens flare.
+  Abyssinian_192.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: backlit
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: High contrast studio portrait, warm tones, of
+    style_notes: The subject is sharply lit from behind, creating a dramatic silhouette effect with visible
+      fur texture.
+  Bengal_102.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: High-contrast studio flash portrait, warm tones, of
+    style_notes: The subject is sharply focused against a plain background with a strong shadow cast behind
+      it.
+  Bengal_105.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly noisy and soft, of
+    style_notes: The flash creates a harsh reflection on the wheel's surface.
+  Bengal_108.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit smartphone snapshot, warm cast, of
+    style_notes: The flash creates a harsh reflection on the leather background and slightly overexposes
+      the cat's fur.
+  Bengal_111.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright indoor snapshot, warm tones, of
+    style_notes: The image shows slight digital noise and compression artifacts typical of smartphone
+      photography in indoor lighting.
+  Bengal_121.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly noisy and soft, of
+    style_notes: The flash creates a harsh shadow behind the subject and causes some overexposure on the
+      green surface.
+  Bengal_125.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with slight noise, of
+    style_notes: The image has a soft focus and visible digital noise typical of low-light smartphone
+      photography.
+  Bengal_13.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a mobile device in natural daylight, showing minor
+      compression artifacts and color saturation typical of phone cameras.
+  Bengal_130.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit snapshot with warm tones and visible noise, of
+    style_notes: The image shows strong flash illumination causing harsh shadows and overexposed highlights
+      on the wall and candle.
+  Bengal_133.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm, slightly noisy smartphone snapshot, of
+    style_notes: The image appears to be taken indoors with natural light coming through a window, resulting
+      in soft focus and some compression artifacts.
+  Bengal_141.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy indoor snapshot, soft focus, muted tones, of
+    style_notes: The image appears to be taken in low light with a mobile device, resulting in visible
+      noise and reduced sharpness.
+  Bengal_148.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Close-up smartphone portrait, soft focus and warm tones, of
+    style_notes: The image shows slight digital noise and compression artifacts typical of mobile photography
+      in moderate indoor lighting.
+  Bengal_154.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: saturated
+    intent: commercial
+    style_prompt: Studio-lit portrait with soft focus and saturated blues, of
+    style_notes: The image has a slightly airbrushed or digitally smoothed appearance typical of early
+      digital pet photography.
+  Bengal_160.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates harsh highlights on the cat's fur and deep shadows in the background.
+  Bengal_166.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: cool
+    intent: snapshot
+    style_prompt: Low-res smartphone snapshot, cool blue cast, of
+    style_notes: The image has a noticeable blue tint and visible digital noise, typical of older phone
+      cameras in indoor lighting.
+  Bengal_170.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: Studio-lit portrait with soft shadows and subtle noise, of
+    style_notes: The background is a textured studio backdrop, suggesting professional setup.
+  Bengal_172.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy flash-lit snapshot, slightly blurry, of
+    style_notes: The image shows signs of low-resolution capture with visible digital noise and compression
+      artifacts typical of early smartphone cameras.
+  Bengal_175.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy indoor snapshot, slightly blurred, of
+    style_notes: The image appears to be taken in low light with a mobile device, resulting in visible
+      noise and softness.
+  Bengal_176.jpg:
+    capture_device: webcam
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Low-res webcam snapshot, slightly noisy and soft, of
+    style_notes: The timestamp overlay suggests an older digital camera or webcam setup.
+  Bengal_177.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-res smartphone snapshot, warm and soft, of
+    style_notes: The image has a faded, vintage filter applied.
+  Bengal_179.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy low-light smartphone snapshot, warm indoor cast, of
+    style_notes: The image exhibits noticeable digital noise and softness typical of older phone cameras
+      in dim conditions.
+  Bengal_18.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image has a shallow depth of field with the background blurred.
+  Bengal_180.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: backlit
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Low-res smartphone snapshot, soft focus and noise, of
+    style_notes: Strong backlight from window causes subject to appear darker with reduced detail.
+  Bengal_185.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: flash
+    time_of_day: night
+    color_render: warm
+    intent: documentation
+    style_prompt: High-contrast flash photography, warm tones, of
+    style_notes: The subject is sharply lit against a pitch-black background, typical of nocturnal wildlife
+      photography.
+  Bengal_187.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image shows signs of digital noise and compression artifacts typical of older smartphone
+      cameras in low-light conditions.
+  Bengal_188.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and slight noise, of
+    style_notes: The image shows minor compression artifacts and a warm color cast typical of older smartphone
+      cameras.
+  Birman_105.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus low-light DSLR shot, warm indoor cast, of
+    style_notes: The shallow depth of field isolates the subject while the background dissolves into bokeh.
+  Birman_107.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus smartphone snapshot, warm indoor lighting, of
+    style_notes: The image shows slight digital noise and compression artifacts typical of older phone
+      cameras.
+  Birman_117.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy close-up smartphone photo, warm indoor lighting, of
+    style_notes: The image shows visible digital noise and slight motion blur, typical of low-light phone
+      photography.
+  Birman_12.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: backlit
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright overexposed smartphone photo, warm cast, of
+    style_notes: Strong backlighting causes significant overexposure on the fur.
+  Birman_121.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: artistic
+    style_prompt: Soft-focus portrait with natural window light, of
+    style_notes: The shallow depth of field emphasizes the cat's eyes while gently blurring the background.
+  Birman_13.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus DSLR portrait with warm indoor lighting, of
+    style_notes: The shallow depth of field isolates the subject while the background remains gently blurred.
+  Birman_130.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft indoor snapshot with warm tones and slight noise, of
+    style_notes: The image appears slightly out of focus with visible digital noise, typical of low-end
+      smartphone sensors in moderate indoor lighting.
+  Birman_132.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Soft-focus DSLR portrait, bright indoor lighting, of
+    style_notes: The shallow depth of field emphasizes the cat's face while blurring the background.
+  Birman_136.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: artistic
+    style_prompt: High-resolution DSLR capture, soft natural light, of
+    style_notes: The image is sharp with minimal noise, suggesting a tripod or steady hand in bright overcast
+      conditions.
+  Birman_138.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: artistic
+    style_prompt: Soft-focus close-up portrait with shallow depth of field, of
+    style_notes: The background is blurred to emphasize the kitten's face and eyes.
+  Birman_139.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly soft and noisy, of
+    style_notes: The image appears to be taken with a mobile phone camera in natural daylight, showing
+      minor compression artifacts and focus softness typical of consumer devices.
+  Birman_141.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: low_light
+    time_of_day: dusk_dawn
+    color_render: cool
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, cool cast, of
+    style_notes: The image appears slightly underexposed with visible digital noise in the shadows.
+  Birman_143.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates harsh highlights on the skin and cat fur while leaving the background
+      nearly black.
+  Birman_148.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: High-resolution DSLR portrait, natural daylight, of
+    style_notes: The image exhibits sharp focus and fine detail, particularly in the fur texture, suggesting
+      a high-quality lens and good depth of field control.
+  Birman_15.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: High-angle smartphone snapshot, warm indoor lighting, of
+    style_notes: The image is taken from directly above the subject, creating a top-down perspective.
+  Birman_150.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: dusk_dawn
+    color_render: cool
+    intent: artistic
+    style_prompt: High-angle close-up with shallow depth of field, cool tones, of
+    style_notes: The image features a strong contrast between the bright fur and dark background, with
+      visible digital noise in shadow areas.
+  Birman_157.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: artistic
+    style_prompt: Soft-focus DSLR portrait, natural daylight, of
+    style_notes: The image has a shallow depth of field with the background blurred to emphasize the subject.
+  Birman_160.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus low-light portrait with warm tones, of
+    style_notes: The shallow depth of field emphasizes the cat's eyes while blurring the background.
+  Birman_168.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits noticeable digital noise and softness, typical of low-light smartphone
+      photography.
+  Birman_169.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: High-angle smartphone snapshot, natural daylight, of
+    style_notes: The image is taken from directly above, creating a flattened perspective with the cat
+      centered in the frame.
+  Birman_171.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and digital noise, of
+    style_notes: The image appears to be taken with a smartphone camera in a home setting, showing signs
+      of digital noise and compression artifacts.
+  Birman_18.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Slightly noisy compact camera photo, natural indoor light, of
+    style_notes: The image shows visible digital noise and softness typical of older compact cameras in
+      moderate lighting.
+  Birman_181.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness typical of low-light smartphone
+      photography.
+  Birman_183.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft indoor snapshot with warm tones, of
+    style_notes: The image has a shallow depth of field with the background blurred.
+  Birman_189.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-angle warm indoor snapshot, soft focus, of
+    style_notes: The image is taken from a very low perspective, likely from the floor level.
+  Bombay_100.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and slight noise, of
+    style_notes: The image has a slightly pixelated quality typical of older smartphone cameras.
+  Bombay_105.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Close-up DSLR photo, shallow depth of field, of
+    style_notes: The background is significantly blurred while the cat’s face remains in focus.
+  Bombay_108.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: artistic
+    style_prompt: Studio-lit portrait with dramatic contrast, of
+    style_notes: The cat’s eyes are brightly illuminated by flash, creating a striking glow against the
+      dark background.
+  Bombay_116.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy flash-lit snapshot, slightly blurry, of
+    style_notes: The image shows significant digital noise and compression artifacts typical of older
+      smartphone cameras in low light.
+  Bombay_119.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy indoor snapshot, slightly blurry and dimly lit, of
+    style_notes: The image shows signs of low-light capture with visible digital noise and soft focus
+      typical of older phone cameras.
+  Bombay_12.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The image shows visible digital noise and slight compression artifacts typical of low-light
+      smartphone photography.
+  Bombay_120.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: low_light
+    time_of_day: night
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy low-light smartphone snapshot, cool cast, of
+    style_notes: The image exhibits significant digital noise and compression artifacts typical of early
+      smartphone cameras in dim conditions.
+  Bombay_128.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: saturated
+    intent: artistic
+    style_prompt: Studio portrait with purple backdrop, soft focus, of
+    style_notes: The image has a vintage film quality with visible grain and slight color bleeding.
+  Bombay_134.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: cool
+    intent: artistic
+    style_prompt: Soft-focus digital photo with cool tones and visible noise, of
+    style_notes: The image has a painterly quality likely due to post-processing or low-resolution capture.
+  Bombay_141.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Close-up smartphone photo, slightly noisy and soft, of
+    style_notes: The image has a shallow depth of field with the cat's eyes in focus while the background
+      is blurred.
+  Bombay_148.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Low-res smartphone snapshot, slightly noisy and soft, of
+    style_notes: The image has visible watermarks and appears to be a casual outdoor photo with natural
+      lighting.
+  Bombay_150.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy indoor snapshot, slightly blurred, of
+    style_notes: The image shows signs of low-light capture with visible noise and soft focus typical
+      of older smartphone cameras.
+  Bombay_156.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: monochrome
+    intent: artistic
+    style_prompt: High-contrast grainy black-and-white portrait, of
+    style_notes: The image features significant film-like grain and a soft focus that emphasizes the cat's
+      glowing eyes.
+  Bombay_158.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright indoor smartphone photo, soft focus, of
+    style_notes: The image shows slight digital noise and compression artifacts typical of older phone
+      cameras.
+  Bombay_159.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: Sharp studio portrait, clean white background, of
+    style_notes: The cat is evenly lit with no harsh shadows, suggesting a controlled studio environment.
+  Bombay_166.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: High-contrast studio portrait, slightly grainy, of
+    style_notes: The image shows signs of digital compression and low resolution, likely from a scanned
+      print or older digital file.
+  Bombay_167.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Sharp high-contrast portrait, warm tones, of
+    style_notes: The shallow depth of field isolates the subject against a blurred background.
+  Bombay_168.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly noisy and soft, of
+    style_notes: The flash creates harsh shadows and highlights on the cat's fur and the wicker texture.
+  Bombay_169.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Close-up portrait with shallow depth of field, warm indoor lighting, of
+    style_notes: The background is heavily blurred, emphasizing the cat's eyes and face.
+  Bombay_173.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly noisy, of
+    style_notes: The flash creates a harsh shadow behind the subject.
+  Bombay_174.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits noticeable digital noise and softness, typical of low-light smartphone
+      photography.
+  Bombay_175.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: cool
+    intent: snapshot
+    style_prompt: Flash-lit compact camera photo, cool tones, of
+    style_notes: The flash creates harsh shadows and highlights the texture of the blanket.
+  Bombay_176.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The image shows visible digital noise and slight compression artifacts typical of low-light
+      smartphone photography.
+  Bombay_177.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: High-key studio portrait, slightly pixelated, of
+    style_notes: The image shows signs of digital compression and low resolution, typical of older web
+      or print media.
+  Bombay_191.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: night
+    color_render: muted
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates harsh reflections in the cat’s eyes and deep shadows behind it.
+  Maine_Coon_10.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: saturated
+    intent: artistic
+    style_prompt: Studio-lit portrait with teal backdrop, soft focus, of
+    style_notes: The image features a textured background and visible digital noise, suggesting high ISO
+      or post-processing.
+  Maine_Coon_101.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright indoor snapshot, warm cast, of
+    style_notes: Strong sunlight creates high contrast and overexposed areas on the floor.
+  Maine_Coon_104.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly soft and warm, of
+    style_notes: The image shows minor digital noise and compression artifacts typical of early smartphone
+      cameras.
+  Maine_Coon_106.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Shallow depth of field DSLR shot, warm ambient glow, of
+    style_notes: The foreground object is heavily blurred, creating a strong bokeh effect that isolates
+      the cat.
+  Maine_Coon_111.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image shows visible digital noise and soft focus typical of low-light smartphone
+      photography.
+  Maine_Coon_112.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual smartphone snapshot, warm indoor light, of
+    style_notes: The image has a slightly soft focus and visible digital noise, typical of a phone camera
+      in moderate indoor lighting.
+  Maine_Coon_115.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus studio portrait with warm tones, of
+    style_notes: The shallow depth of field isolates the subject against a smooth background.
+  Maine_Coon_123.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual indoor snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a mobile device in a kitchen setting with ambient
+      lighting.
+  Maine_Coon_124.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Close-up smartphone photo, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a wide-angle lens, likely from a phone, resulting
+      in slight distortion around the edges.
+  Maine_Coon_144.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus DSLR portrait with warm tones, of
+    style_notes: The image exhibits noticeable digital noise and a shallow depth of field that softens
+      the background.
+  Maine_Coon_147.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Warm moody studio portrait with soft focus and grain, of
+    style_notes: The image features a textured wall background and directional lighting that creates strong
+      shadows.
+  Maine_Coon_153.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: muted
+    intent: artistic
+    style_prompt: Soft-focus low-light DSLR portrait, muted tones, of
+    style_notes: The image features a vignette effect and shallow depth of field to isolate the subject.
+  Maine_Coon_155.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus low-light DSLR shot, warm tones, of
+    style_notes: Shallow depth of field blurs the background while keeping the cat and Danbo figure in
+      focus.
+  Maine_Coon_157.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The background is blurred due to shallow depth of field.
+  Maine_Coon_160.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Shallow depth of field portrait, warm sunlight, of
+    style_notes: The background is heavily blurred with bokeh, emphasizing the subject.
+  Maine_Coon_164.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates a harsh reflection on the wall and casts a strong shadow behind the
+      subject.
+  Maine_Coon_167.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy indoor snapshot with warm tones, of
+    style_notes: The image shows visible digital noise and slight blurriness typical of older phone cameras
+      in low light.
+  Maine_Coon_18.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus portrait with warm tones, of
+    style_notes: The background is heavily blurred, indicating a shallow depth of field.
+  Maine_Coon_182.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: Soft indoor smartphone portrait with muted tones and slight noise, of
+    style_notes: The background is blurred due to shallow depth of field, and the lighting creates soft
+      shadows on the subject.
+  Maine_Coon_194.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly soft, of
+    style_notes: The image has a slight digital noise and softness typical of older smartphone cameras.
+  Maine_Coon_196.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly noisy and soft, of
+    style_notes: The flash creates a harsh shadow behind the cat and causes some overexposure on the fur
+      highlights.
+  Maine_Coon_203.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual indoor snapshot, slightly soft and noisy, of
+    style_notes: The image appears to be taken through a narrow gap, creating a framed composition with
+      natural daylight.
+  Maine_Coon_206.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit indoor photo, slightly noisy, of
+    style_notes: The flash creates a sharp shadow behind the cat and highlights fur texture.
+  Maine_Coon_210.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus smartphone snapshot, warm indoor light, of
+    style_notes: The background is blurred due to shallow depth of field.
+  Maine_Coon_217.jpg:
+    capture_device: webcam
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy low-res webcam capture, warm indoor glow, of
+    style_notes: The image exhibits significant digital noise and softness typical of early consumer webcams
+      in dim lighting.
+  Russian_Blue_102.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright indoor point-and-shoot photo, natural light, of
+    style_notes: The image is sharp with balanced exposure and no visible artifacts.
+  Russian_Blue_112.jpg:
+    capture_device: webcam
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-res grainy webcam photo, warm indoor lighting, of
+    style_notes: The image has a noticeable blue tint on the cat due to white balance issues.
+  Russian_Blue_117.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: night
+    color_render: cool
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, cool cast, of
+    style_notes: The flash creates a harsh shadow behind the subject and overexposes the carpet texture.
+  Russian_Blue_120.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Close-up smartphone photo, slightly noisy and soft, of
+    style_notes: The image shows minor compression artifacts and lacks sharp detail typical of early smartphone
+      cameras.
+  Russian_Blue_13.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: saturated
+    intent: commercial
+    style_prompt: Studio-lit portrait with vivid green backdrop, of
+    style_notes: The image features a professional studio setup with controlled lighting and a seamless
+      background.
+  Russian_Blue_130.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual indoor smartphone photo, soft focus and slight noise, of
+    style_notes: The image has a slightly grainy texture and muted tones typical of older phone cameras.
+  Russian_Blue_136.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: backlit
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright overexposed smartphone photo, cool tones, of
+    style_notes: The strong backlight from the window causes the cat to appear as a silhouette with some
+      loss of detail in the fur.
+  Russian_Blue_137.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: Flash-lit compact camera photo, slightly noisy and soft, of
+    style_notes: The date stamp in the corner suggests an older digital camera from the mid-2000s.
+  Russian_Blue_14.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: cool
+    intent: snapshot
+    style_prompt: Casual indoor snapshot, cool tones, of
+    style_notes: Slight motion blur suggests handheld capture in low-light conditions.
+  Russian_Blue_143.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: artistic
+    style_prompt: Soft-focus DSLR portrait, neutral tones, of
+    style_notes: The image has a shallow depth of field with slight noise in the shadows.
+  Russian_Blue_147.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual indoor snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a mobile device in natural indoor light, showing minor
+      compression artifacts and lack of sharpness typical of consumer cameras.
+  Russian_Blue_148.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits noticeable digital noise and a soft focus, likely due to low light
+      conditions and a small sensor.
+  Russian_Blue_149.jpg:
+    capture_device: webcam
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: Low-res grainy webcam photo, cool cast, of
+    style_notes: The image exhibits significant digital noise and compression artifacts typical of early
+      consumer webcams.
+  Russian_Blue_151.jpg:
+    capture_device: webcam
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: night
+    color_render: cool
+    intent: snapshot
+    style_prompt: Low-res webcam flash photo, cool cast, of
+    style_notes: The image exhibits significant digital noise and compression artifacts typical of early
+      2000s webcams.
+  Russian_Blue_153.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy close-up portrait, soft focus, of
+    style_notes: The image shows slight motion blur and digital noise typical of low-end smartphone sensors
+      in indoor lighting.
+  Russian_Blue_159.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual handheld snapshot, slightly noisy and soft, of
+    style_notes: The background is out of focus, suggesting a shallow depth of field typical of phone
+      cameras.
+  Russian_Blue_16.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy low-resolution snapshot, cool tones, of
+    style_notes: The image exhibits significant digital noise and compression artifacts typical of early
+      digital cameras.
+  Russian_Blue_161.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a mobile phone camera in natural daylight, showing
+      minor digital noise and compression artifacts typical of consumer devices.
+  Russian_Blue_176.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone photo, slightly noisy and soft, of
+    style_notes: The image appears to be taken indoors with natural light, showing minor digital artifacts
+      typical of older phone cameras.
+  Russian_Blue_177.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual indoor snapshot, slightly soft and noisy, of
+    style_notes: The image appears to be taken with a mobile device in natural indoor light, showing minor
+      compression artifacts and focus softness typical of consumer cameras.
+  Russian_Blue_179.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: Soft-focus studio portrait, neutral tones, of
+    style_notes: The shallow depth of field isolates the subject against a seamless background.
+  Russian_Blue_18.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Soft-focus DSLR portrait, natural indoor light, of
+    style_notes: The background is significantly blurred, indicating a shallow depth of field typical
+      of portrait photography.
+  Russian_Blue_184.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flat overhead smartphone photo, slightly noisy and soft, of
+    style_notes: The image is taken from directly above with uniform indoor lighting.
+  Russian_Blue_191.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Soft-focus smartphone snapshot, natural daylight, of
+    style_notes: The shallow depth of field suggests a close-up shot with a wide aperture setting.
+  Russian_Blue_194.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Natural daylight DSLR capture, slightly soft focus, of
+    style_notes: The image shows minor digital noise in the shadow areas and a shallow depth of field
+      that blurs the background foliage.
+  Sphynx_115.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp focused studio portrait, neutral tones, of
+    style_notes: The image shows visible digital noise and compression artifacts, particularly in the
+      darker areas.
+  Sphynx_128.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, flat lighting, of
+    style_notes: The image shows visible digital noise and compression artifacts typical of older phone
+      cameras.
+  Sphynx_129.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Warm, grainy DSLR portrait with dramatic shadows, of
+    style_notes: The lighting creates strong contrast between sunlit areas and deep shadows on the wall.
+  Sphynx_131.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: High-contrast flash photography, warm tones, of
+    style_notes: The image features strong directional lighting that creates deep shadows and highlights
+      the texture of the cat's skin and the fabric.
+  Sphynx_132.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: High contrast studio portrait with dramatic shadows, warm tones, of
+    style_notes: The subject is lit from the side, creating deep shadows and highlighting skin texture.
+  Sphynx_133.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: backlit
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus backlit portrait with warm tones, of
+    style_notes: The image features a dreamy, ethereal quality due to strong backlighting and a shallow
+      depth of field.
+  Sphynx_146.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Vignette-filtered flash photo, warm indoor tones, of
+    style_notes: The image has a heavy dark vignette border and visible digital noise typical of older
+      phone cameras.
+  Sphynx_15.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: artistic
+    style_prompt: Close-up portrait with shallow depth of field, natural sunlight, of
+    style_notes: Strong directional lighting creates deep shadows on the cat's face and body.
+  Sphynx_152.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: night
+    color_render: cool
+    intent: snapshot
+    style_prompt: Flash-lit low-res snapshot, cool tones, of
+    style_notes: The image shows significant digital noise and compression artifacts typical of older
+      smartphone cameras in low light.
+  Sphynx_153.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and noise, of
+    style_notes: The image shows visible digital noise and compression artifacts typical of low-light
+      smartphone photography.
+  Sphynx_155.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - compression
+    lighting_render: flash
+    time_of_day: night
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Flash-lit snapshot with saturated colors and visible noise, of
+    style_notes: The flash creates harsh shadows and highlights the texture of the cat's skin.
+  Sphynx_158.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: High-contrast studio flash photography, soft focus, of
+    style_notes: The subject is sharply lit against a deep black backdrop, creating a dramatic, isolated
+      effect.
+  Sphynx_159.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit smartphone snapshot, warm cast, of
+    style_notes: The flash creates a harsh reflection on the cat's eyes and casts a strong shadow behind
+      it.
+  Sphynx_166.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates harsh shadows and highlights the texture of the carpet and fabric.
+  Sphynx_169.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm low-light DSLR shot with soft focus and visible noise, of
+    style_notes: The shallow depth of field isolates the subject against a blurred background.
+  Sphynx_174.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and slight noise, of
+    style_notes: The image appears to be taken in natural daylight with minimal post-processing.
+  Sphynx_177.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, warm yellow cast, of
+    style_notes: The flash creates a harsh shadow behind the subject and causes some overexposure on the
+      wall.
+  Sphynx_18.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates harsh shadows and highlights the texture of the blanket.
+  Sphynx_181.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus warm-toned snapshot, slightly noisy, of
+    style_notes: The image has a vintage filter applied, giving it a faded, dreamy quality.
+  Sphynx_184.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: backlit
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image is backlit by a window, causing the cat to appear somewhat silhouetted and
+      the plant to be brightly illuminated.
+  Sphynx_186.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly noisy and soft, of
+    style_notes: The watermark suggests it was taken for a breeder or enthusiast group.
+  Sphynx_191.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly noisy and soft, of
+    style_notes: The flash creates harsh shadows and highlights the texture of the cat's skin.
+  Sphynx_198.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus close-up portrait, warm indoor lighting, of
+    style_notes: The shallow depth of field emphasizes the cat’s face while blurring the surrounding blanket.
+  Sphynx_200.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Close-up smartphone photo, warm indoor lighting, of
+    style_notes: The image shows slight motion blur and digital noise typical of low-light phone camera
+      sensors.
+  Sphynx_201.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Close-up smartphone photo, slightly noisy and soft, of
+    style_notes: The foreground object is heavily blurred, suggesting a very shallow depth of field or
+      focus error.
+  american_bulldog_101.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: commercial
+    style_prompt: Sharp professional studio-style portrait, of
+    style_notes: The background is smoothly blurred to isolate the subject.
+  american_bulldog_102.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Professional outdoor portrait with soft bokeh, warm sunlight, of
+    style_notes: The image features a shallow depth of field that isolates the subject against a blurred
+      background.
+  american_bulldog_104.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: commercial
+    style_prompt: Professional studio portrait with soft lighting, of
+    style_notes: The subject is sharply focused against a seamless backdrop, indicating a controlled studio
+      environment.
+  american_bulldog_108.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly soft and noisy, of
+    style_notes: The image shows typical smartphone sensor noise in shadow areas and slight compression
+      artifacts around the dog's collar.
+  american_bulldog_109.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly soft and noisy, of
+    style_notes: The image has a casual, unedited feel with visible digital noise in the grass areas.
+  american_bulldog_115.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Sharp outdoor portrait with vivid greens, of
+    style_notes: The image features a distinct green border and a watermark, suggesting it was framed
+      for personal sharing or display.
+  american_bulldog_129.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, natural daylight, of
+    style_notes: The image shows signs of digital compression and low resolution typical of early mobile
+      phone cameras.
+  american_bulldog_133.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: artistic
+    style_prompt: Sharp outdoor portrait with vivid greens, of
+    style_notes: The image features a shallow depth of field that isolates the subject against a blurred
+      background.
+  american_bulldog_134.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Sharp outdoor portrait with vivid greens, of
+    style_notes: The image has a distinct green border and a copyright watermark in the corner.
+  american_bulldog_141.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot with soft focus and slight noise, of
+    style_notes: The image appears to be taken in low light with a smartphone camera, resulting in some
+      noise and softness.
+  american_bulldog_142.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Sunlit outdoor portrait with soft shadows, of
+    style_notes: The image has a shallow depth of field with the background grass blurred.
+  american_bulldog_151.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: artistic
+    style_prompt: High contrast dramatic lighting, warm tones, of
+    style_notes: Strong chiaroscuro effect with deep shadows and bright highlights.
+  american_bulldog_152.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: High contrast indoor snapshot, warm tones, of
+    style_notes: Strong directional light creates deep shadows and highlights on the subject.
+  american_bulldog_166.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit close-up selfie, slightly noisy and soft, of
+    style_notes: The image is rotated sideways, suggesting a casual, off-angle capture.
+  american_bulldog_168.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit smartphone snapshot, slightly noisy and soft, of
+    style_notes: The flash creates harsh reflections in the dog's eyes and overexposes parts of the cone.
+  american_bulldog_174.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: artistic
+    style_prompt: Soft-focus DSLR portrait, muted tones, of
+    style_notes: Shallow depth of field isolates the subject against a blurred background.
+  american_bulldog_178.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly noisy and compressed, of
+    style_notes: The image appears to be taken with a mobile phone camera in bright daylight, resulting
+      in some digital noise and compression artifacts.
+  american_bulldog_18.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit snapshot, slightly noisy and compressed, of
+    style_notes: The flash creates a harsh reflection on the dog's nose and casts a strong shadow behind
+      it.
+  american_bulldog_180.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Close-up warm-toned smartphone photo, soft focus, of
+    style_notes: The image shows visible digital noise and slight compression artifacts typical of low-light
+      mobile photography.
+  american_bulldog_190.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a mobile device in natural daylight, showing minor
+      digital noise and compression artifacts.
+  american_bulldog_191.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: backlit
+    time_of_day: dusk_dawn
+    color_render: warm
+    intent: artistic
+    style_prompt: Golden hour DSLR portrait, soft focus, warm glow, of
+    style_notes: Strong backlighting creates a rim-light effect on the dog's fur.
+  american_bulldog_193.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: artistic
+    style_prompt: Soft-focus close-up portrait, shallow depth of field, of
+    style_notes: The image uses a wide aperture to isolate the subject with a blurred background.
+  american_bulldog_194.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual handheld smartphone photo, soft focus, of
+    style_notes: The image shows slight digital noise and compression artifacts typical of mobile photography
+      in indoor lighting.
+  american_bulldog_198.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Soft-focus DSLR portrait with shallow depth of field, of
+    style_notes: The background is heavily blurred to isolate the subject.
+  american_bulldog_199.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: monochrome
+    intent: artistic
+    style_prompt: High-contrast black-and-white portrait, soft focus, of
+    style_notes: The image has a grainy texture and shallow depth of field, emphasizing the dog's profile.
+  havanese_103.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright, slightly noisy smartphone photo, warm cast, of
+    style_notes: The image is overexposed at the top, likely due to direct sunlight hitting the lens or
+      sensor.
+  havanese_104.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, warm cast, of
+    style_notes: The flash creates a harsh reflection on the dog's eyes and highlights the texture of
+      the wooden floor.
+  havanese_109.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual indoor snapshot, warm sunlight, of
+    style_notes: Strong directional sunlight creates high contrast and shadows across the scene.
+  havanese_11.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Soft-focus DSLR portrait, natural daylight, of
+    style_notes: Shallow depth of field blurs the background while keeping the dog in focus.
+  havanese_114.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, warm cast, of
+    style_notes: The image has a slightly soft focus and visible digital noise, typical of older smartphone
+      cameras in daylight.
+  havanese_118.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Sharp outdoor portrait with natural light, of
+    style_notes: The background is softly blurred, indicating a shallow depth of field.
+  havanese_12.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken with a mobile device in natural daylight, showing minor
+      compression artifacts and focus softness typical of consumer cameras.
+  havanese_127.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image has a casual, spontaneous feel with visible digital noise and compression artifacts
+      typical of early smartphone cameras.
+  havanese_135.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, warm tones, of
+    style_notes: The image shows slight motion blur and digital noise typical of a phone camera in natural
+      light.
+  havanese_136.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: muted
+    intent: snapshot
+    style_prompt: grainy low-light smartphone snapshot, soft focus, of
+    style_notes: The image exhibits significant digital noise and compression artifacts typical of early
+      mobile phone cameras in dim indoor lighting.
+  havanese_140.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image shows signs of digital compression and noise, likely from a smartphone camera
+      in bright sunlight.
+  havanese_146.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-res smartphone snapshot, warm cast, of
+    style_notes: The image exhibits significant digital noise and compression artifacts typical of early
+      mobile phone cameras.
+  havanese_147.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy low-resolution snapshot, warm indoor lighting, of
+    style_notes: The image appears to be taken in a casual home setting with natural but uneven lighting.
+  havanese_149.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, warm cast, of
+    style_notes: The image shows visible digital noise and slight compression artifacts typical of early
+      smartphone cameras.
+  havanese_150.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: night
+    color_render: cool
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The flash creates harsh shadows and highlights on the dog's fur.
+  havanese_152.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit compact camera photo, warm tones, of
+    style_notes: The image shows visible digital noise and slight compression artifacts typical of early
+      digital cameras.
+  havanese_160.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, warm cast, of
+    style_notes: The image has a casual, unpolished feel with visible digital noise and slight blurriness.
+  havanese_162.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Soft-focused smartphone snapshot, natural daylight, of
+    style_notes: The background is blurred due to shallow depth of field, typical of phone cameras in
+      close-up mode.
+  havanese_169.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly soft and noisy, of
+    style_notes: The image shows typical smartphone sensor noise in shadow areas and slight compression
+      artifacts around the dog's fur.
+  havanese_172.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual handheld snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken indoors on a construction site with natural light.
+  havanese_177.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright autumn snapshot, warm tones, of
+    style_notes: The image has a slightly soft focus and visible digital noise, typical of older smartphone
+      cameras in natural light.
+  havanese_178.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim grainy point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness typical of low-light smartphone
+      photography.
+  havanese_182.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: monochrome
+    intent: snapshot
+    style_prompt: Sepia-toned low-resolution snapshot, grainy and soft, of
+    style_notes: The image has a heavy monochrome filter applied, giving it a vintage or aged appearance.
+  havanese_185.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: monochrome
+    intent: snapshot
+    style_prompt: Sepia-toned grainy snapshot, soft focus, of
+    style_notes: The image has a vintage filter applied, giving it a warm, aged appearance.
+  havanese_187.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit smartphone snapshot, warm cast, of
+    style_notes: The flash creates a harsh shadow behind the subject and slightly overexposes the white
+      fur.
+  shiba_inu_101.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy indoor snapshot, warm cast, of
+    style_notes: The image shows visible digital noise and compression artifacts typical of early smartphone
+      cameras in low light.
+  shiba_inu_109.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Casual smartphone snapshot, slightly noisy and soft, of
+    style_notes: The image appears to be taken from a high angle with natural daylight but lacks sharpness
+      and dynamic range.
+  shiba_inu_110.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: flash
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Flash-lit smartphone snapshot, warm cast, of
+    style_notes: The dog's eyes show strong green reflection from the flash.
+  shiba_inu_111.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, warm indoor lighting, of
+    style_notes: The image exhibits noticeable digital noise and softness typical of older phone cameras
+      in indoor light.
+  shiba_inu_118.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Sunlit outdoor portrait with shallow depth of field, of
+    style_notes: The background is softly blurred to emphasize the subject.
+  shiba_inu_119.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Soft-focus smartphone snapshot, warm indoor lighting, of
+    style_notes: The image has a slightly grainy texture and mild compression artifacts typical of mobile
+      photography in moderate light.
+  shiba_inu_120.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: saturated
+    intent: artistic
+    style_prompt: High-resolution outdoor portrait, sharp focus, of
+    style_notes: The image exhibits high dynamic range with deep shadows and bright highlights, suggesting
+      professional post-processing.
+  shiba_inu_122.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Sharp outdoor portrait with soft bokeh background, of
+    style_notes: The image features a shallow depth of field that isolates the subject against a blurred
+      green background.
+  shiba_inu_123.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, warm sunlight, of
+    style_notes: The image shows signs of digital compression and low resolution typical of older phone
+      cameras.
+  shiba_inu_124.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Grainy smartphone snapshot, warm cast, of
+    style_notes: The image shows visible digital noise and compression artifacts typical of older phone
+      cameras in natural light.
+  shiba_inu_125.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: artistic
+    style_prompt: Shallow depth of field, soft bokeh, warm tones, of
+    style_notes: The dog is in sharp focus while the background and foreground reflection are blurred.
+  shiba_inu_134.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual indoor smartphone photo, warm tones, of
+    style_notes: Slight motion blur and noise suggest low-light conditions or quick capture.
+  shiba_inu_135.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm grainy smartphone snapshot, soft focus, of
+    style_notes: The image has a heavy vignette and low resolution typical of older phone cameras.
+  shiba_inu_136.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly soft and warm, of
+    style_notes: The image shows minor digital noise and compression artifacts typical of older phone
+      cameras.
+  shiba_inu_140.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: backlit
+    time_of_day: dusk_dawn
+    color_render: warm
+    intent: artistic
+    style_prompt: Soft-focus backlit portrait with warm golden tones, of
+    style_notes: The subject is rim-lit by low-angle sunlight, creating a glowing halo effect around the
+      fur.
+  shiba_inu_141.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, slightly noisy, of
+    style_notes: The image has visible digital noise and compression artifacts typical of a smartphone
+      camera in daylight.
+  shiba_inu_142.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Sunny outdoor snapshot, slightly noisy and soft, of
+    style_notes: The image has a warm color cast and visible digital noise, typical of a smartphone camera
+      in bright sunlight.
+  shiba_inu_147.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright outdoor snapshot, warm tones, of
+    style_notes: The image has a casual, spontaneous feel with slight motion blur and digital noise typical
+      of older phone cameras.
+  shiba_inu_15.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Close-up smartphone photo, warm indoor lighting, of
+    style_notes: The image shows slight digital noise and softness typical of a phone camera in moderate
+      indoor light.
+  shiba_inu_152.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy vintage compact photo, warm cast, of
+    style_notes: The image has a soft, dreamy quality with visible digital noise and compression artifacts
+      typical of early digital cameras.
+  shiba_inu_153.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Sunlit outdoor portrait with shallow depth of field, of
+    style_notes: The background is softly blurred, emphasizing the subject.
+  shiba_inu_157.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Natural outdoor snapshot, slightly soft and noisy, of
+    style_notes: The background foliage is heavily shadowed while the dog is partially lit, creating uneven
+      exposure typical of automatic phone cameras in dappled light.
+  shiba_inu_174.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: backlit
+    time_of_day: dusk_dawn
+    color_render: warm
+    intent: snapshot
+    style_prompt: Golden hour DSLR portrait, soft focus, warm glow, of
+    style_notes: The backlighting creates a rim-light effect on the dog's fur while the foreground remains
+      in shadow.
+  shiba_inu_182.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Sharp outdoor portrait with natural light, warm tones, of
+    style_notes: The shallow depth of field isolates the subject against a blurred background.
+  shiba_inu_183.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - compression
+    - low_res
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: muted
+    intent: snapshot
+    style_prompt: Casual outdoor snapshot, slightly noisy and compressed, of
+    style_notes: The image appears to be taken with a mobile device in natural daylight, showing minor
+      digital artifacts typical of consumer cameras.

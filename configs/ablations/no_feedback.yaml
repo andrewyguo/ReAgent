@@ -1,0 +1,9 @@
+# No feedback at all: the diagnosis stage does not run (the paper's No FB baseline, combined
+# with `oneshot`).
+diagnosis:
+  enabled: false
+feedback:
+  model: false
+  image: false
+  distribution: false
+  realization: false

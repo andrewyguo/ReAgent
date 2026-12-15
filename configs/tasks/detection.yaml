@@ -1,0 +1,36 @@
+# Detection: GroundingDINO labels the generated images, YOLO26n is trained on them, COCO AP is the
+# metric. Merged over ours.yaml.
+
+annotator:                    # GroundingDINO (+ tile and rotation recovery)
+  text: null                  # the text query; null = "<display name>."
+  box_thr: 0.3
+  text_thr: 0.25
+  min_area: 0.0
+  max_area: 1.0
+  max_boxes: 8
+  tile_recovery: true
+  rotation_recovery: true
+
+styles:
+  # Which measured capture-style reference of the real val split the style agent reads. The paper's
+  # detection references were measured with the local Qwen3.5 too (their files were named
+  # "qwen38max"); the release names them like the other tasks.
+  reference_model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+
+# The student and its training recipe (the paper's detection benchmark config). Every iteration
+# re-initializes from the COCO-pretrained weights; epochs and patience come from `training:`.
+train:
+  model: yolo26n
+  weights: yolo26n.pt         # in $REAGENT_MODELS/yolo (scripts/download_models.py)
+  imgsz: 640
+  seed: 42
+  deterministic: true
+  early_stopping: true
+  weights_used: best
+
+# COCO AP of the class on the real val split (the signal) and the held-out set (reported).
+eval:
+  metric: AP@[.5:.95]
+  conf: 0.001
+  nms_iou: 0.7
+  max_det: 300

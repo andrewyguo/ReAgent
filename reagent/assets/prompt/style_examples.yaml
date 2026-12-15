@@ -1,0 +1,88 @@
+# Capture-style prefixes: the hand-maintained capture styles of the scene prompts.
+#
+# Read by reagent/prompts/styles.py (`load_styles`). Iteration 1 uses them, and so does any later
+# iteration whose style writer fails; otherwise the styles the style writer generates from the
+# style agent's analysis replace them. Every authored scene is mixed with these, one phrase per
+# image, and each (scene, style) pair becomes its own entry in the iteration's prompts.yaml
+# (runs/iter_<N>/generate_stage/intermediate/1_prompts/). Edit the weights and the next run picks
+# them up with no code change.
+#
+# The weights were set from the photographic distribution of about 1,000 real fire-extinguisher
+# validation images during the paper's development.
+#
+# CONVENTIONS
+#   * `phrase` ENDS WITH ITS CONNECTIVE ("... of", "... in", "... inside"). That is what lets the join
+#     stay a single string concatenation. A phrase without a trailing connective gets " of" appended.
+#   * The prompt's leading article is lowercased on join, so "Grainy phone photo of" + "A boiler room:
+#     ..." reads "Grainy phone photo of a boiler room: ...".
+#   * `weight` is a relative integer = this phrase's share of the iteration's IMAGES, and it is hit
+#     EXACTLY, not in expectation (styles.image_slots). Weights need not sum to anything. The
+#     draw is per image rather than per prompt, so one scene's 10 images arrive under ~8 different
+#     capture descriptions and a 2%-weight phrase still lands on 2% of the images rather than on a
+#     whole scene or none.
+#   * Do NOT put time-of-day or lighting here ("at dusk", "sodium light spilling in"). Those change
+#     what is IN the frame, not how it was captured, so they belong in the prompt's scene text.
+
+styles:
+
+  # --- Point-and-Shoot Consumer Digital Camera (Target Weight: 30) ---
+  # Reflects compact digital cameras (2000s/2010s CCD sensors, flash flare, flat indoor lighting)
+  - phrase: Point-and-shoot digital photo of
+    weight: 12
+  - phrase: Point-and-shoot compact camera photo inside
+    weight: 10
+  - phrase: Flash-lit consumer digital camera photo of
+    weight: 8
+
+  # --- Smartphone / Handheld, Degraded (Target Weight: 18) ---
+  # Low-light ISO noise, compression, casual handheld framing
+  - phrase: Grainy phone photo of
+    weight: 6
+  - phrase: Grainy phone snapshot inside
+    weight: 3
+  - phrase: Grainy consumer phone snapshot of
+    weight: 3
+  - phrase: Grainy high-ISO phone photo of
+    weight: 3
+  - phrase: Noisy handheld snapshot of
+    weight: 3
+
+  # --- Smartphone / Handheld, Clean-ish (Target Weight: 12) ---
+  # Standard daylight or indoor mobile captures
+  - phrase: Consumer phone photo of
+    weight: 4
+  - phrase: Casual phone photo in
+    weight: 4
+  - phrase: Handheld mobile photo in
+    weight: 4
+
+  # --- Real-World DSLR & Shallow Depth of Field (Target Weight: 20) ---
+  # Clean optical focus, unposed real-world DSLR/mirrorless shots with background bokeh
+  - phrase: Real-world DSLR photo of
+    weight: 7
+  - phrase: Unposed DSLR photograph inside
+    weight: 5
+  - phrase: Shallow depth of field photograph of
+    weight: 5
+  - phrase: Real-world mirrorless photo showing
+    weight: 3
+
+  # --- Fixed / Surveillance / Wide-Angle Cameras (Target Weight: 10) ---
+  # High corner mount, wide-angle lens distortion, CCTV/dashcam perspective
+  - phrase: Grainy security-camera still of
+    weight: 3
+  - phrase: Compressed CCTV frame of
+    weight: 3
+  - phrase: Wide-angle security camera view of
+    weight: 2
+  - phrase: High-angle surveillance frame of
+    weight: 2
+
+  # --- Vintage / Analog Film Print Scans (Target Weight: 10) ---
+  # Soft retro film grain, warm tungsten tone, 1990s print scan
+  - phrase: Vintage 35mm film photo of
+    weight: 4
+  - phrase: Analog film scan of
+    weight: 3
+  - phrase: Slightly faded 1990s color print photo of
+    weight: 3

@@ -1,0 +1,3 @@
+# Without ModelFeedback: the diagnosis agent no longer sees the model's own accuracy.
+feedback:
+  model: false

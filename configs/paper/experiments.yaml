@@ -1,0 +1,207 @@
+# Every run the paper reports, by group. Built from the paper's run directories by the
+# development tools; scripts/sweep.py runs them, scripts/summarize.py reads them back
+# (configs/paper/tables.yaml says how each table reads them).
+#
+# A group expands to one run per class x real_n x seed, at <runs>/<group>/<class>/fold<NNNN>_r<seed>:
+#   python scripts/run.py --class <class> --real-n <real_n> --seed <seed> --ablate <ablate>
+#       --seed-key <seed_key> --out <runs>/<group>/<class>/fold<NNNN>_r<seed>
+# seed_key is the run id the paper's run was started with, which keyed its random draws
+# (style mixing, augmentation); null = the release's default key. A group that `continues`
+# another starts from a copy of that group's run directory, then each step continues it from
+# `from_iter` with `run.py --extend` (the step's settings, and from that iteration its seed key).
+# Most runs use Claude for the diagnosis agent (about $11 per run in the paper) and take 4-5
+# hours on a 4-GPU node.
+
+groups:
+  main:
+    about: 'The method as run for the paper: 10 iterations of 250 images (2,500).'
+    used_by: ['tab:performance_vs_real_images', 'fig:real_synth_heatmap', 'tab:ablation_3', 'tab:diagnosis_agent (real_n 50)', 'tab:prompt_tokens (real_n 50)']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50, 100, 250, 500]
+    seeds: [0, 1, 2]
+    ablate: []
+    seed_key: main_results_od31/{class}/fold{real_n:04d}_r{seed}
+  ext_fold0050:
+    about: The fold-50 main runs continued past 2,500 images at 1,000 per iteration.
+    used_by: ['fig:scaling_real_vs_synth', 'fig:scaling_budgets']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50]
+    seeds: [0, 1, 2]
+    ablate: []
+    seed_key: main_results_od31/{class}/fold{real_n:04d}_r{seed}
+    continues: main
+    steps:
+      - from_iter: 11
+        set: [budget.images_per_iter=1000, budget.target_images=null, training.patience_floor=50]
+        set_by_task: {detection: [budget.max_iters=17], segmentation: [budget.max_iters=15]}
+        seed_key: main_extended_fold0050/{class}/fold0050_r{seed}
+  ext_fold0500:
+    about: 'The fold-500 main runs continued past 2,500 images: 500 per iteration to 5,000, then 1,000.'
+    used_by: ['tab:perf_vs_syn_images_500', 'fig:scaling_budgets', 'fig:real_scaling']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [500]
+    seeds: [0, 1, 2]
+    ablate: []
+    seed_key: main_results_od31/{class}/fold{real_n:04d}_r{seed}
+    continues: main
+    steps:
+      - from_iter: 11
+        set: [budget.images_per_iter=500, budget.target_images=null, budget.max_iters=15]
+        seed_key: main_extended/{class}/fold0500_r{seed}
+      - from_iter: 16
+        set: [budget.images_per_iter=1000]
+        set_by_task: {detection: [budget.max_iters=19], segmentation: [budget.max_iters=17]}
+  plus_if:
+    about: 'Tab. 3''s +IF row: every feedback but DistributionFeedback.'
+    used_by: ['tab:ablation_3']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50, 100, 250, 500]
+    seeds: [0, 1, 2]
+    ablate: [no_df]
+    seed_key: ablations/no_distribution_matching/{class}/fold{real_n:04d}_r{seed}
+    # these runs were started under another seed's id (their directories were renamed
+    # after the runs); the key is the id the run used
+    seed_key_overrides:
+      chair/fold0250_r0: ablations/no_distribution_matching/chair/fold0250_r1
+      chair/fold0250_r1: ablations/no_distribution_matching/chair/fold0250_r0
+      fire_extinguisher/fold0100_r0: ablations/no_distribution_matching/fire_extinguisher/fold0100_r1
+      fire_extinguisher/fold0100_r2: ablations/no_distribution_matching/fire_extinguisher/fold0100_r0
+      painting/fold0250_r0: ablations/no_distribution_matching/painting/fold0250_r1
+      painting/fold0250_r1: ablations/no_distribution_matching/painting/fold0250_r2
+      painting/fold0250_r2: ablations/no_distribution_matching/painting/fold0250_r0
+      saxophone/fold0100_r0: ablations/no_distribution_matching/saxophone/fold0100_r1
+      saxophone/fold0100_r1: ablations/no_distribution_matching/saxophone/fold0100_r0
+  plus_mf:
+    about: 'Tab. 3''s +MF row: RealizationFeedback and ModelFeedback.'
+    used_by: ['tab:ablation_3']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50, 100, 250, 500]
+    seeds: [0, 1, 2]
+    ablate: [no_df, no_if]
+    seed_key: ablations/3_2/{class}/fold{real_n:04d}_r{seed}
+  plus_rf:
+    about: 'Tab. 3''s +RF row: RealizationFeedback only.'
+    used_by: ['tab:ablation_3']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50, 100, 250, 500]
+    seeds: [0, 1, 2]
+    ablate: [no_df, no_if, no_mf]
+    seed_key: ablations/3_2_1/{class}/fold{real_n:04d}_r{seed}
+  no_fb_det:
+    about: 'Tab. 3''s No FB row for detection: no feedback, 2,500 images in one iteration. Only seed 0 ran; the table''s config also lists seeds 1 and 2, which never existed.'
+    used_by: ['tab:ablation_3']
+    classes: [fire_extinguisher, helicopter, saxophone]
+    real_n: [50, 100, 250, 500]
+    seeds: [0]
+    ablate: [no_feedback, oneshot]
+    seed_key: ablations/oneshot_4_3_2_1/{class}/fold{real_n:04d}_r{seed}
+  no_fb_seg:
+    about: 'Tab. 3''s No FB row for segmentation: no feedback, no augmentation, unified prompts, 2,500 images in one iteration, the minimal writing guide and no exemplars.'
+    used_by: ['tab:ablation_3']
+    classes: [chair, lamp, painting]
+    real_n: [50, 100, 250, 500]
+    seeds: [0, 1, 2]
+    ablate: [no_feedback, no_aug, unified_prompts, oneshot, no_feedback_minimal]
+    seed_key: ablations/no_feedback_oneshot_minimal/{class}/fold{real_n:04d}_r{seed}
+  qwen_diagnosis:
+    about: The diagnosis agent on the local Qwen server (supplement).
+    used_by: ['tab:diagnosis_agent']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50]
+    seeds: [0, 1, 2]
+    ablate: [qwen_diagnosis]
+    seed_key: ablations/qwen_diagnosis/{class}/fold{real_n:04d}_r{seed}
+  gpt_diagnosis:
+    about: The diagnosis agent on GPT through the Codex CLI (supplement).
+    used_by: ['tab:diagnosis_agent']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50]
+    seeds: [0, 1, 2]
+    ablate: [gpt_diagnosis]
+    seed_key: ablations/gpt_diagnosis/{class}/fold{real_n:04d}_r{seed}
+  unified_prompts:
+    about: Unified prompts instead of scenes x capture styles (supplement's token table); seed 0 only, as in the paper.
+    used_by: ['tab:prompt_tokens']
+    classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50]
+    seeds: [0]
+    ablate: [unified_prompts]
+    seed_key: ablations/enable_unified_prompt_generation/{class}/fold{real_n:04d}_r{seed}
+  cls_main:
+    about: 'Classification, as run for the paper (the ladder''s `full` rung): 10 iterations of 250 generated images.'
+    used_by: ['tab:performance_vs_real_images', 'fig:real_synth_heatmap', 'tab:ablation_3', 'fig:scaling_real_vs_synth (real_n 50)', 'fig:scaling_budgets (real_n 50, 500)', 'tab:perf_vs_syn_images_500 (real_n 500)']
+    classes: [pets10]
+    real_n: [50, 100, 250, 500]
+    seeds: [41, 42, 43]
+    ablate: []
+    seed_key: null
+  cls_ext_fold0050:
+    about: Fold 50's `full` continued at 500 generated images per iteration (the paper reads 3,500 and 4,500).
+    used_by: ['fig:scaling_real_vs_synth', 'fig:scaling_budgets']
+    classes: [pets10]
+    real_n: [50]
+    seeds: [41, 42, 43]
+    ablate: []
+    seed_key: null
+    continues: cls_main
+    steps:
+      - from_iter: 11
+        set: [budget.images_per_iter=500, budget.target_images=null, budget.max_iters=15]
+  cls_ext_fold0500:
+    about: 'Fold 500''s `full` continued: 500 per iteration to iteration 15, then 1,000 to 17 (the paper reads up to 4,500).'
+    used_by: ['tab:perf_vs_syn_images_500', 'fig:scaling_budgets', 'fig:real_scaling']
+    classes: [pets10]
+    real_n: [500]
+    seeds: [41, 42, 43]
+    ablate: []
+    seed_key: null
+    continues: cls_main
+    steps:
+      - from_iter: 11
+        set: [budget.images_per_iter=500, budget.target_images=null, budget.max_iters=15]
+      - from_iter: 16
+        set: [budget.images_per_iter=1000, budget.max_iters=17]
+  cls_plus_if:
+    about: Tab. 3's +IF row for classification (ladder rung `pr_ag_rf_mf_if`).
+    used_by: ['tab:ablation_3']
+    classes: [pets10]
+    real_n: [50, 100, 250, 500]
+    seeds: [41, 42, 43]
+    ablate: [no_df]
+    seed_key: null
+  cls_plus_mf:
+    about: Tab. 3's +MF row for classification (`pr_ag_rf_mf`).
+    used_by: ['tab:ablation_3']
+    classes: [pets10]
+    real_n: [50, 100, 250, 500]
+    seeds: [41, 42, 43]
+    ablate: [no_df, no_if]
+    seed_key: null
+  cls_plus_rf:
+    about: Tab. 3's +RF row for classification (`pr_ag_rf`).
+    used_by: ['tab:ablation_3']
+    classes: [pets10]
+    real_n: [50, 100, 250, 500]
+    seeds: [41, 42, 43]
+    ablate: [no_df, no_if, no_mf]
+    seed_key: null
+  cls_no_fb:
+    about: 'Tab. 3''s No FB row for classification (`pr_ag`): unlike detection''s, it keeps the style and diagnosis agents and runs 10 iterations.'
+    used_by: ['tab:ablation_3']
+    classes: [pets10]
+    real_n: [50, 100, 250, 500]
+    seeds: [41, 42, 43]
+    ablate: [no_df, no_if, no_mf, no_rf]
+    seed_key: null
+
+# The Real baseline (scripts/real_baseline.py): 5-fold cross-validation on each budget's real
+# images, at <runs>/real/<class>/.
+real_baseline:
+  - classes: [fire_extinguisher, helicopter, saxophone, chair, lamp, painting]
+    real_n: [50, 100, 250, 500, 750, 1000, 1500, 2000]
+    folds: 5
+    used_by: ['tab:performance_vs_real_images (Real, and the reference at 500 for every relative number)', 'fig:scaling_real_vs_synth', 'fig:real_scaling']
+  - classes: [pets10]
+    real_n: [50, 100, 250, 500]
+    folds: 5
+    used_by: ['tab:performance_vs_real_images (Real; the paper''s row came from another breed set, pets10easy)', 'fig:real_scaling']

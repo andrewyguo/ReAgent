@@ -1,0 +1,23 @@
+class:
+  name: chair
+  display: chair
+  task: segmentation
+
+data:
+  dataset: ade20k
+  dir: ade20k/chair
+  ade_class_id: 20
+
+prompts:
+  exemplars: chair.md
+  n_scenes: 40
+  batch_size: 15
+  temperature: 0.9
+
+annotator:
+  max_area: 0.55
+
+# Chair's 500-image runs wrote 50 scenes per iteration in batches of 10.
+per_real_n:
+  500:
+    prompts: {n_scenes: 50, batch_size: 10}

@@ -1,0 +1,3 @@
+# Without DistributionFeedback: the diagnosis agent no longer sees generated-vs-real composition.
+feedback:
+  distribution: false

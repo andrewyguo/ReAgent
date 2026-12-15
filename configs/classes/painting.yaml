@@ -1,0 +1,12 @@
+class:
+  name: painting
+  display: painting
+  task: segmentation
+
+data:
+  dataset: ade20k
+  dir: ade20k/painting
+  ade_class_id: 23
+
+prompts:
+  exemplars: painting.md

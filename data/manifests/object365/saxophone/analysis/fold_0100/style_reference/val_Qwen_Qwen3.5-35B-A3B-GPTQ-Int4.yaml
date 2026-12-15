@@ -1,0 +1,1392 @@
+instrument: capture_style_v1
+model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+model_id: Qwen/Qwen3.5-35B-A3B-GPTQ-Int4
+class: saxophone
+cls_display: saxophone
+split: val
+real_n: 100
+n_images: 100
+n_unparseable: 0
+max_side: 2048
+images:
+  objects365_v1_00038662.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot, soft focus, slight noise, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older smartphone cameras in low-light indoor conditions. The warm color cast
+      and uneven lighting suggest ambient room lighting without professional setup,
+      consistent with a casual snapshot.
+  objects365_v1_00085217.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: editorial
+    style_prompt: High-contrast stage lighting, warm sepia tone, of
+    style_notes: The image exhibits visible digital noise and a soft focus, typical
+      of high-ISO photography in low-light conditions. The lighting is highly directional
+      and dramatic, creating deep shadows and bright highlights on the musicians,
+      which is characteristic of stage photography rather than even ambient lig
+  objects365_v1_00147281.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR sports photography, bright daylight, of
+    style_notes: The image exhibits high resolution and sharpness typical of a professional
+      DSLR, with even, bright daylight illumination and neutral color balance. The
+      composition and presence of multiple camera operators suggest an editorial or
+      sports journalism context rather than a casual snapshot.
+  objects365_v1_00190768.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: editorial
+    style_prompt: Warm-toned DSLR shot, low-light noise, stage lighting glow, of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      low-light DSLR photography. The warm color cast and uneven lighting from stage
+      lights suggest an indoor performance setting captured with artistic intent rather
+      than technical perfection.
+  objects365_v1_00260103.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: grainy low-light concert shot, warm orange glow, of
+    style_notes: The image exhibits significant digital noise and softness typical
+      of high-ISO DSLR photography in low-light conditions. The lighting is highly
+      uneven with blown-out highlights from stage lights and deep shadows, creating
+      a warm, atmospheric color cast.
+  objects365_v1_00283362.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Outdoor DSLR capture, warm daylight, slight noise, of
+    style_notes: The image shows moderate digital noise and soft focus, typical of
+      a DSLR in mixed outdoor lighting conditions. The warm color cast suggests daylight
+      with possible late afternoon sun, and the uneven lighting indicates natural
+      shadows and highlights across the subjects.
+  objects365_v1_00441320.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - motion_blur
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: oversaturated
+    intent: snapshot
+    style_prompt: Low-light concert shot, saturated stage lights, of
+    style_notes: The image exhibits visible sensor noise and motion blur, typical
+      of a DSLR shooting in low-light conditions without a tripod. The lighting is
+      highly uneven, with bright colored stage lights against dark backgrounds, creating
+      a mixed and uneven exposure. The colors are oversaturated due to the artifi
+  objects365_v1_00453272.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone photo, natural daylight, of
+    style_notes: The image exhibits typical smartphone characteristics such as visible
+      digital noise in shadow areas, slight softness in focus, and JPEG compression
+      artifacts. The lighting is uneven with dappled sunlight and shadows, and the
+      overall composition feels candid and unposed.
+  objects365_v1_00468467.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white stage lighting, of
+    style_notes: The image is monochrome with visible grain (noise) and soft focus,
+      typical of low-light DSLR photography at a live event. The lighting is uneven,
+      with bright stage lights against a dark background, indicating a nighttime indoor
+      performance setting.
+  objects365_v1_00480259.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy low-light smartphone photo, warm cast, of
+    style_notes: The image exhibits significant digital noise and motion blur, typical
+      of a smartphone camera struggling in low-light conditions. The lighting is uneven
+      with blown-out highlights near the top left, and the overall warm color cast
+      suggests indoor tungsten lighting captured without proper white balance
+  objects365_v1_00492559.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: High-ISO DSLR concert shot, warm stage lighting, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of high-ISO photography in low-light environments. The lighting is uneven,
+      with bright stage lights creating harsh highlights and deep shadows, characteristic
+      of a live performance setting.
+  objects365_v1_00701799.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR daylight shot, sharp focus, of
+    style_notes: The image exhibits high sharpness and detail consistent with a professional
+      DSLR camera. The lighting is bright and even, typical of outdoor daylight conditions,
+      and the color balance appears neutral without significant cast or saturation
+      issues.
+  objects365_v2_00916351.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Natural daylight DSLR photo, sharp focus, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, suggesting outdoor daylight conditions without harsh shadows or overexposure.
+  objects365_v2_00955524.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR capture, mixed lighting, neutral tones, of
+    style_notes: The image exhibits high resolution and sharpness typical of a DSLR,
+      with no visible noise or compression artifacts. The lighting is uneven, with
+      bright stained glass windows contrasting against darker interior areas, indicating
+      mixed ambient sources rather than flash or uniform studio lighting.
+  objects365_v2_00958160.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    lighting_render: low_light
+    time_of_day: night
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white street photography, of
+    style_notes: The image exhibits high ISO noise typical of low-light DSLR shooting,
+      with strong contrast between the bright streetlights and deep shadows. The monochrome
+      rendering and shallow depth of field suggest an intentional artistic or editorial
+      approach rather than a casual snapshot.
+  objects365_v2_00963186.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: cool
+    intent: snapshot
+    style_prompt: Low-light smartphone capture, cool cast, motion blur, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of a smartphone camera struggling in low light. Motion blur is evident on the
+      subject, suggesting a slow shutter speed. The cool, purple-hued lighting and
+      uneven exposure are characteristic of a candid snapshot taken at a live event.
+  objects365_v2_00984862.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor DSLR shot, soft focus, slight noise, of
+    style_notes: The image exhibits visible sensor noise and soft focus, typical of
+      a DSLR in low-light indoor conditions without flash. The warm color cast suggests
+      ambient tungsten lighting common in jazz clubs, and the candid composition indicates
+      a snapshot rather than staged or editorial work.
+  objects365_v2_01002335.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: cool
+    intent: editorial
+    style_prompt: Low-light DSLR capture, cool color cast, of
+    style_notes: The image exhibits visible sensor noise and soft focus, typical of
+      high-ISO settings used in low-light indoor environments. The cool color cast
+      and mixed lighting (stage lights vs. ambient) suggest an artistic or editorial
+      intent rather than a casual snapshot.
+  objects365_v2_01008928.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - motion_blur
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: High ISO DSLR, warm indoor lighting, motion blur, of
+    style_notes: The image exhibits significant digital noise and motion blur, particularly
+      on the moving subjects, which is characteristic of a DSLR camera struggling
+      in low-light conditions without a flash. The lighting is uneven, with bright
+      stage lights contrasting against dark shadows, and the overall color tem
+  objects365_v2_01043384.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits a warm color cast typical of indoor tungsten lighting
+      and shows soft focus, likely due to a shallow depth of field or slight camera
+      shake. The composition and framing suggest a documentary or candid documentation
+      style rather than a staged commercial shoot.
+  objects365_v2_01049098.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Grainy DSLR photo, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and a soft focus, particularly
+      on the subject’s face and hands, suggesting a high ISO setting or older DSLR
+      sensor. The warm color cast and uneven lighting (bright background banner vs.
+      darker foreground) indicate mixed ambient daylight conditions without prof
+  objects365_v2_01049873.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white DSLR shot, grainy texture, of
+    style_notes: The image is monochrome with visible grain, suggesting high ISO film
+      or digital noise in low light. The lighting is uneven, with bright highlights
+      on the drummer and saxophone against deep shadows, typical of stage photography.
+      The sharpness and dynamic range indicate a DSLR rather than a phone or p
+  objects365_v2_01064533.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Grainy low-light smartphone photo, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of a smartphone camera struggling in low-light conditions. The warm color cast
+      and visible motion blur on the foreground subject further indicate a casual,
+      unassisted snapshot taken with a consumer device.
+  objects365_v2_01088632.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - motion_blur
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR capture, shallow depth of field, of
+    style_notes: The image exhibits a shallow depth of field with a sharp subject
+      and heavily blurred background, characteristic of a DSLR with a wide aperture
+      lens. There is visible motion blur on the saxophone and slight softness, suggesting
+      a fast-moving subject in low-light conditions typical of a night performa
+  objects365_v2_01089351.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Grainy low-light snapshot, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of an older compact camera in low light. The lighting is uneven with harsh highlights
+      and deep shadows, and there is visible motion blur, suggesting a casual, un-staged
+      capture.
+  objects365_v2_01100549.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot, slightly noisy and soft, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      a smartphone camera in low-light indoor conditions. The warm color cast and
+      lack of professional lighting or composition suggest a casual, spontaneous snapshot
+      rather than a staged or editorial photo.
+  objects365_v2_01150900.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional outdoor event photography, sharp focus, natural light,
+      of
+    style_notes: The image exhibits high sharpness and detail, particularly on the
+      subjects' uniforms and instruments, indicating a DSLR or mirrorless camera with
+      a quality lens. The lighting is bright and even, typical of outdoor daylight,
+      with no harsh shadows or overexposure, suggesting good exposure control. The
+  objects365_v2_01163516.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: Live concert DSLR shot, warm stage lighting, of
+    style_notes: The image exhibits visible digital noise and soft focus, typical
+      of high-ISO settings used in low-light concert environments. The warm color
+      cast and uneven lighting (bright stage lights against darker background) are
+      characteristic of live performance photography captured with a DSLR.
+  objects365_v2_01183908.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: editorial
+    style_prompt: Shallow depth of field, soft focus, natural indoor light, of
+    style_notes: The image exhibits a shallow depth of field with the foreground subject
+      in focus and background elements blurred, characteristic of DSLR photography
+      with a wide aperture. The lighting is consistent with typical indoor ambient
+      sources, and the overall tone is neutral without strong color casts or art
+  objects365_v2_01194719.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - noise
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual smartphone photo, warm cast, soft focus, of
+    style_notes: The image exhibits softness and visible noise typical of a smartphone
+      camera in daylight, with a warm color cast likely due to automatic white balance
+      under mixed outdoor lighting. Compression artifacts are also present, consistent
+      with a casual snapshot.
+  objects365_v2_01198820.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - motion_blur
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: editorial
+    style_prompt: High-contrast indoor concert shot, warm cast, of
+    style_notes: 'The image exhibits visible sensor noise and motion blur, particularly
+      on the saxophone, indicating a fast shutter speed struggle in low light typical
+      of DSLR concert photography. The lighting is uneven with bright spotlights and
+      deep shadows, and the color temperature is distinctly warm, suggesting '
+  objects365_v2_01199339.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white photography, of
+    style_notes: The image is rendered in monochrome with high contrast, suggesting
+      a deliberate artistic choice rather than a simple snapshot. The sharpness and
+      depth of field indicate the use of a DSLR or mirrorless camera with a quality
+      lens, capturing the scene with professional clarity.
+  objects365_v2_01200198.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-light DSLR capture, warm cast, noise, soft focus, of
+    style_notes: The image exhibits visible sensor noise and soft focus, typical of
+      a DSLR used in low-light indoor conditions without flash. The warm color cast
+      and uneven lighting (bright subjects against dark background) suggest an unedited
+      documentary or performance documentation style rather than a polished com
+  objects365_v2_01200610.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white street photography, of
+    style_notes: The image is rendered in monochrome with high contrast and sharp
+      detail, suggesting a deliberate artistic choice typical of editorial or documentary
+      photography. The even lighting and lack of motion blur indicate a controlled
+      capture, likely with a DSLR, emphasizing texture and form over color.
+  objects365_v2_01205163.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: editorial
+    style_prompt: Professional DSLR capture, warm golden hour lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with distinct shadows and highlights indicating mixed, uneven natural
+      lighting. The warm color temperature and stylized composition suggest an editorial
+      or artistic intent rather than a casual snapshot.
+  objects365_v2_01208781.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - motion_blur
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white concert shot, grainy, of
+    style_notes: The image exhibits significant film-like grain and motion blur, suggesting
+      a high ISO setting used in low-light conditions typical of live music venues.
+      The stark contrast between the bright stage lights and deep shadows, combined
+      with the monochrome rendering, points to an artistic or editorial int
+  objects365_v2_01251313.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional outdoor portrait, sharp focus, natural light, of
+    style_notes: The image exhibits high resolution and sharp detail, indicating a
+      DSLR or mirrorless camera was used. The lighting is bright and even, suggesting
+      outdoor daylight conditions without harsh shadows or overexposure. The composition
+      and clarity suggest an editorial or professional intent rather than a c
+  objects365_v2_01264652.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR capture, indoor ambient light, of
+    style_notes: The image exhibits a shallow depth of field with a sharp focus on
+      the central subject (the man in the white shirt) while the foreground and background
+      are blurred, which is characteristic of a DSLR with a wide aperture. The lighting
+      appears to be standard indoor ambient light without the harshness o
+  objects365_v2_01271551.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, suggesting outdoor daylight conditions without harsh shadows or flash.
+  objects365_v2_01294228.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR photo, selective color, sharp focus, of
+    style_notes: The image exhibits a shallow depth of field and high sharpness on
+      the subject, characteristic of a DSLR with a prime lens. The selective color
+      technique (color subject against a desaturated background) is a deliberate post-processing
+      choice, indicating an editorial or artistic intent rather than a c
+  objects365_v2_01303222.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: documentation
+    style_prompt: Noisy DSLR shot, warm stage lighting, of
+    style_notes: The image exhibits visible sensor noise and softness, typical of
+      a DSLR in low-light conditions without a tripod or fast shutter. The warm color
+      cast and uneven lighting (bright stage lights vs. dark background) suggest a
+      live performance captured with a standard camera setup rather than a professio
+  objects365_v2_01314558.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: cool
+    intent: documentation
+    style_prompt: Professional DSLR capture, cool blue stage lighting, of
+    style_notes: The image exhibits visible digital noise and softness, typical of
+      a DSLR camera struggling in low-light stage conditions. The lighting is distinctly
+      uneven, with bright blue stage washes contrasting against deep shadows, creating
+      a cool color temperature.
+  objects365_v2_01329594.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm, grainy DSLR photo, uneven stage lighting, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of a DSLR camera struggling in low-light indoor conditions. The warm color cast
+      and uneven lighting (bright subjects against a dark background) are characteristic
+      of stage photography without professional lighting control.
+  objects365_v2_01335500.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Sharp DSLR street photography, natural daylight, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even, suggesting midday outdoor conditions, and the color balance appears
+      neutral and accurate.
+  objects365_v2_01337627.jpg:
+    capture_device: smartphone
+    degradation:
+    - desaturated
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: desaturated
+    intent: snapshot
+    style_prompt: Flat smartphone photo, muted tones, overcast day, of
+    style_notes: The image exhibits a desaturated, washed-out color palette and soft
+      focus typical of a smartphone camera in overcast conditions. The lighting is
+      uneven, with bright sky and shadowed buildings, and the overall quality lacks
+      the sharpness or dynamic range of a DSLR.
+  objects365_v2_01340380.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - motion_blur
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor DSLR shot, motion blur, noise, of
+    style_notes: The image exhibits visible sensor noise and motion blur, particularly
+      on the saxophone player, suggesting a handheld DSLR in low-light conditions.
+      The warm color cast and uneven lighting (bright windows vs. dark corners) are
+      typical of indoor ambient capture without professional lighting setup.
+  objects365_v2_01347295.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: Low-light DSLR capture, warm cast, noise, soft focus, of
+    style_notes: The image exhibits significant sensor noise and softness typical
+      of high-ISO DSLR photography in dim conditions. The warm, uneven lighting and
+      shallow depth of field suggest an artistic, editorial intent rather than a casual
+      snapshot or technical documentation.
+  objects365_v2_01351336.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: cool
+    intent: editorial
+    style_prompt: Low-light concert photography, cool blue cast, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of high-ISO settings used in low-light environments like concerts. The strong
+      blue color cast and uneven lighting (bright stage lights against dark background)
+      indicate a professional DSLR capturing a live performance rather than a c
+  objects365_v2_01354668.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR outdoor daylight, sharp focus, of
+    style_notes: The image exhibits high sharpness and detail, particularly in the
+      subject's face and clothing, indicating a high-quality DSLR or mirrorless camera.
+      The lighting is bright and even, typical of outdoor daylight, with no harsh
+      shadows or overexposure. The color balance appears neutral, and there are no
+  objects365_v2_01419683.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white DSLR photo, grainy texture, of
+    style_notes: The image is rendered in monochrome with visible film-like grain,
+      suggesting either analog film or a digital simulation of it. The lighting is
+      uneven, with bright highlights near the ceiling and deeper shadows, typical
+      of indoor ambient light without professional fill. The sharpness and dynamic
+      rang
+  objects365_v2_01467736.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Grainy low-light DSLR shot, warm indoor cast, of
+    style_notes: The image exhibits significant digital noise and softness, characteristic
+      of a DSLR camera struggling in a dimly lit environment without a tripod or flash.
+      The warm color cast is typical of indoor tungsten lighting captured by a camera
+      with auto white balance in low light.
+  objects365_v2_01476261.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white DSLR shot, grainy texture, of
+    style_notes: The image is monochrome with visible film-like grain, suggesting
+      either analog film or a digital filter mimicking it. The lighting is uneven,
+      with strong highlights on the performers and deep shadows in the background,
+      typical of stage photography. The sharpness and dynamic range indicate a professi
+  objects365_v2_01481576.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-light DSLR capture, warm cast, grainy texture, of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      high-ISO settings in low-light conditions. The warm color cast and uneven lighting
+      suggest an indoor, nighttime environment captured with a DSLR rather than a
+      smartphone or film camera.
+  objects365_v2_01486805.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR shot, slight noise and softness, of
+    style_notes: The image exhibits visible sensor noise and a warm color cast typical
+      of indoor ambient lighting captured with a DSLR. The soft focus and lack of
+      sharp detail suggest either low-light conditions or a non-professional lens
+      setup, consistent with candid documentation rather than stylized editorial wor
+  objects365_v2_01510776.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: Low-light stage photography, warm cast, of
+    style_notes: The image exhibits visible digital noise and softness, typical of
+      high-ISO settings used in low-light environments. The lighting is uneven, with
+      bright stage lights illuminating the subjects against a dark background, creating
+      a warm color temperature.
+  objects365_v2_01512699.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - overexposed
+    lighting_render: backlit
+    time_of_day: interior
+    color_render: warm
+    intent: editorial
+    style_prompt: Hazy backlit stage shot, warm tone, soft focus, of
+    style_notes: The image exhibits a strong backlighting effect that washes out the
+      background and creates a hazy atmosphere, typical of stage photography. The
+      soft focus and warm color cast suggest an artistic or editorial intent rather
+      than a technical snapshot.
+  objects365_v2_01516479.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor DSLR snapshot, soft focus, of
+    style_notes: The image exhibits soft focus and visible noise, typical of a DSLR
+      in moderate indoor lighting without flash. The warm color cast and casual composition
+      suggest a candid snapshot rather than a staged or editorial shoot.
+  objects365_v2_01517588.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white DSLR shot, dramatic stage lighting,
+      of
+    style_notes: The image exhibits high dynamic range with deep blacks and bright
+      highlights typical of professional DSLR photography in low-light indoor settings.
+      The monochrome rendering and sharp focus on the subject against a blurred background
+      indicate an intentional editorial or artistic capture rather than a
+  objects365_v2_01525028.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: documentation
+    style_prompt: Live concert DSLR shot, warm stage lighting, of
+    style_notes: The image exhibits visible digital noise and soft focus typical of
+      high-ISO DSLR photography in low-light concert environments. The lighting is
+      uneven, with bright stage lights creating strong highlights and deep shadows,
+      and the overall warm color cast suggests artificial stage illumination.
+  objects365_v2_01567740.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: oversaturated
+    intent: snapshot
+    style_prompt: Vibrant smartphone snapshot, oversaturated colors, of
+    style_notes: The image exhibits soft focus and compression artifacts typical of
+      a smartphone camera in daylight. The colors are highly saturated and the lighting
+      is even, suggesting an automatic capture mode without professional staging.
+  objects365_v2_01615192.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR photo, sharp focus, natural daylight, of
+    style_notes: The image exhibits a shallow depth of field with a sharply focused
+      subject and smoothly blurred background, characteristic of a DSLR with a wide
+      aperture lens. The lighting is bright and even, suggesting outdoor daylight
+      conditions, and the colors appear natural without significant cast or saturatio
+  objects365_v2_01631713.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white street photography, of
+    style_notes: The image is rendered in high-contrast monochrome with a distinct
+      halftone or screen-print texture overlay, indicating a deliberate artistic post-processing
+      choice rather than a raw capture. The sharpness and dynamic range suggest a
+      DSLR was used, while the stylized finish points to an editorial int
+  objects365_v2_01647008.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-light DSLR capture, warm cast, noise, of
+    style_notes: The image exhibits significant digital noise and softness, characteristic
+      of a DSLR camera struggling in low-light conditions without a tripod or flash.
+      The warm color cast is typical of stage lighting or indoor incandescent sources
+      captured at night.
+  objects365_v2_01657880.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR street photography, natural light, of
+    style_notes: The image exhibits a shallow depth of field with a sharp focus on
+      the subjects and a smoothly blurred background, characteristic of a DSLR with
+      a wide aperture lens. The lighting is even and natural, suggesting an overcast
+      day, and the color balance is neutral without artificial warming or cooling.
+  objects365_v2_01659707.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright outdoor DSLR photo, natural lighting, of
+    style_notes: The image exhibits sharp focus and high resolution typical of a DSLR
+      camera, with even daylight illumination and no visible artifacts or color casts.
+      The candid composition suggests a snapshot taken during a daytime event.
+  objects365_v2_01678591.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: cool
+    intent: documentation
+    style_prompt: Low-light DSLR capture, cool purple cast, of
+    style_notes: The image exhibits visible sensor noise and softness typical of high-ISO
+      settings used in low-light environments. The lighting is dominated by artificial
+      stage lights, creating a cool, purple color cast and uneven exposure across
+      the frame.
+  objects365_v2_01680784.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional flash photography, sharp focus, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR with on-camera flash, which creates distinct highlights and shadows. The
+      composition is deliberate and staged, suggesting an editorial or promotional
+      purpose rather than a casual snapshot.
+  objects365_v2_01681646.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: grainy smartphone snapshot, warm indoor lighting, of
+    style_notes: The image exhibits visible digital noise and soft focus typical of
+      low-light smartphone photography. Motion blur suggests movement during capture,
+      and the warm color cast indicates indoor ambient lighting without professional
+      white balance correction.
+  objects365_v2_01710173.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR capture, motion blur, stage lighting, of
+    style_notes: The image exhibits motion blur on the moving subjects, indicating
+      a fast-paced live performance captured with a DSLR. The lighting is mixed and
+      uneven, typical of stage environments, with bright highlights and deep shadows.
+      The overall color balance appears neutral, suggesting professional white bal
+  objects365_v2_01716492.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: cool
+    intent: documentation
+    style_prompt: Low-light DSLR capture, cool tone, noise, of
+    style_notes: 'The image exhibits visible sensor noise and soft focus, typical
+      of a DSLR struggling in low-light conditions without a flash. The lighting is
+      uneven, with bright stage lights contrasting against dark backgrounds, and the
+      overall color temperature leans cool, suggesting indoor artificial lighting
+      at '
+  objects365_v2_01724898.jpg:
+    capture_device: dslr
+    degradation:
+    - motion_blur
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-speed DSLR action shot, sharp focus, of
+    style_notes: The image exhibits a high shutter speed capable of freezing the motion
+      of the trombone slide and the subject's hair, which is characteristic of a DSLR
+      or mirrorless camera. The depth of field is relatively shallow, keeping the
+      foreground subject sharp while slightly softening the background, a trait
+  objects365_v2_01789782.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Indoor event photo, warm cast, slight noise, of
+    style_notes: The image exhibits visible digital noise and JPEG compression artifacts,
+      particularly in the darker areas and on the costumes, suggesting a DSLR or similar
+      camera used in less-than-ideal lighting. The lighting is uneven, with bright
+      highlights on the saxophones and Santa's suit contrasting with shad
+  objects365_v2_01809011.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR capture, shallow depth of field, of
+    style_notes: The image exhibits a shallow depth of field with a sharp subject
+      and heavily blurred background, characteristic of a DSLR with a wide aperture
+      lens. The lighting is bright and even, suggesting outdoor daylight, and the
+      color balance appears neutral without strong casts.
+  objects365_v2_01809877.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: cool
+    intent: documentation
+    style_prompt: Professional DSLR capture, cool lighting, low noise, of
+    style_notes: The image exhibits visible sensor noise and a soft focus, particularly
+      in the background, suggesting a high ISO setting used in low-light conditions.
+      The cool, blue-toned lighting and the presence of stage equipment indicate an
+      indoor event setting captured with a professional camera rather than a p
+  objects365_v2_01816030.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional DSLR capture, shallow depth of field, of
+    style_notes: The image exhibits a shallow depth of field with a sharp subject
+      and blurred background, characteristic of a DSLR with a wide aperture lens.
+      The lighting is bright and even, suggesting outdoor daylight conditions, and
+      the color balance appears neutral without significant cast or saturation issues.
+  objects365_v2_01818695.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, of
+    style_notes: The image exhibits high sharpness and detail, suggesting a professional-grade
+      DSLR or mirrorless camera. The lighting is bright and even, typical of outdoor
+      daylight conditions, with no visible motion blur or noise, indicating a clean
+      capture.
+  objects365_v2_01822740.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-light DSLR capture, warm ambient cast, grainy texture of
+    style_notes: The image exhibits significant sensor noise and softness typical
+      of high-ISO settings used in dim indoor environments. The warm color cast and
+      lack of flash suggest reliance on ambient lighting, consistent with a candid
+      snapshot taken at night.
+  objects365_v2_01826770.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR daylight photo, neutral white balance, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is bright
+      and even under direct sunlight, casting clear shadows, and the color balance
+      appears natural without artificial tinting.
+  objects365_v2_01849240.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim indoor snapshot, warm cast, soft focus, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older compact cameras in low light. The warm color cast and uneven lighting
+      suggest ambient indoor illumination without professional staging or flash.
+  objects365_v2_01854262.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: monochrome
+    intent: editorial
+    style_prompt: High-contrast black and white DSLR shot, grainy texture, of
+    style_notes: The image exhibits visible film-like grain (noise), suggesting either
+      high ISO digital capture or actual film. The lighting is dramatic and uneven,
+      with deep shadows and bright highlights typical of stage photography. The monochrome
+      rendering enhances contrast and mood, aligning with editorial or ar
+  objects365_v2_01864326.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Grainy low-light snapshot, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of an older compact camera or early smartphone in low light. The uneven lighting,
+      with bright spots and deep shadows, along with the warm color cast, suggests
+      an indoor venue at night captured without professional equipment.
+  objects365_v2_01886011.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: editorial
+    style_prompt: Professional DSLR capture, warm stage lighting, of
+    style_notes: The image exhibits a shallow depth of field and high dynamic range
+      typical of a DSLR with a fast lens. The lighting is mixed and uneven, with bright
+      stage lights on the subject and deep shadows in the background, creating a warm,
+      atmospheric color cast.
+  objects365_v2_01888215.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR capture, bright even lighting, of
+    style_notes: The image exhibits high sharpness and detail, particularly on the
+      subject's face and clothing, indicating a high-quality DSLR or mirrorless camera.
+      The lighting is bright and even, suggesting daylight under a tent or canopy,
+      with no harsh shadows or overexposure. The color balance appears neutral an
+  objects365_v2_01891156.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional studio flash photography, sharp focus, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR with off-camera or on-camera flash, evidenced by the distinct shadows and
+      highlights. The composition is deliberate and staged, suggesting an editorial
+      or commercial intent rather than a casual snapshot.
+  objects365_v2_01913827.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: cool
+    intent: editorial
+    style_prompt: Low-light concert shot, cool blue cast, shallow depth of field,
+      of
+    style_notes: The image exhibits visible sensor noise and soft focus, typical of
+      high-ISO settings used in low-light environments. The cool blue color cast and
+      uneven lighting (bright stage lights against dark shadows) suggest a professional
+      DSLR capturing a live performance at night.
+  objects365_v2_01914503.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: monochrome
+    intent: snapshot
+    style_prompt: Grainy black-and-white smartphone snapshot, soft focus, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of a smartphone camera in low-light indoor conditions. The monochrome
+      rendering appears to be a filter or post-processing choice rather than native
+      film capture, and the overall softness suggests either motion blur or limited
+  objects365_v2_01950220.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Documentary DSLR photo, moderate noise, soft focus, of
+    style_notes: The image exhibits visible sensor noise and a lack of sharpness,
+      typical of a DSLR in moderate indoor lighting. The even, non-dramatic lighting
+      and straightforward composition suggest a documentary or archival intent rather
+      than artistic or commercial staging.
+  objects365_v2_01958548.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: interior
+    color_render: warm
+    intent: editorial
+    style_prompt: Low-light DSLR capture, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      low-light DSLR photography. The warm color cast and uneven lighting suggest
+      an indoor stage environment captured with professional equipment under challenging
+      conditions.
+  objects365_v2_01993667.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright daylight DSLR photo, neutral color, of
+    style_notes: 'The image exhibits high sharpness and detail (e.g., on the elephants''
+      skin and the market sign), indicating a DSLR or similar high-quality camera.
+      The lighting is even and bright, suggesting outdoor daylight without harsh shadows
+      or artificial flash. Colors appear natural and well-balanced, with no '
+  objects365_v2_02006940.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: Low-light DSLR capture, warm ambient cast, grainy texture of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      low-light DSLR photography. The warm color cast and uneven lighting suggest
+      an indoor night setting captured with ambient light rather than flash.
+  objects365_v2_02016548.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: cool
+    intent: editorial
+    style_prompt: Low-light DSLR shot, cool tones, grainy, of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      low-light DSLR photography. The lighting is uneven with strong stage lights
+      and deep shadows, and the overall color temperature leans cool due to artificial
+      lighting.
+  objects365_v2_02041834.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Grainy low-light snapshot, warm cast, of
+    style_notes: The image exhibits significant digital noise and motion blur, characteristic
+      of a compact camera struggling in low-light conditions. The lighting is uneven
+      with harsh highlights and deep shadows, and the overall color temperature is
+      warm, typical of indoor artificial lighting captured without profes
+  objects365_v2_02055380.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Professional DSLR capture, soft focus, overexposed highlights, of
+    style_notes: The image exhibits soft focus and overexposed highlights in the background
+      sky, typical of a DSLR used in challenging outdoor lighting conditions. The
+      lighting is mixed, with bright ambient daylight and darker foreground subjects,
+      suggesting a candid snapshot rather than a staged shoot.
+  objects365_v2_02059202.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR capture, indoor ambient light, of
+    style_notes: The image exhibits sharp focus and fine detail typical of a DSLR,
+      with even indoor lighting and no visible artifacts or color casts, suggesting
+      straightforward documentation rather than artistic or commercial staging.
+  objects365_v2_02097113.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm, slightly grainy DSLR snapshot, of
+    style_notes: The image exhibits visible digital noise and a soft focus, particularly
+      on the background foliage, suggesting a high ISO setting or older sensor technology.
+      The lighting is uneven with strong highlights on the subjects' faces and deep
+      shadows, typical of outdoor daylight photography without professi
+  objects365_v2_02116985.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: cool
+    intent: editorial
+    style_prompt: Low-light DSLR shot, cool purple cast, grainy, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of high ISO settings used in low-light environments. The cool, purple color
+      cast and dramatic shadows suggest an artistic, editorial intent rather than
+      a casual snapshot.
+  objects365_v2_02203950.jpg:
+    capture_device: dslr
+    degradation:
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, bright daylight, overexposed highlights,
+      of
+    style_notes: The image exhibits high resolution and sharp detail typical of a
+      DSLR, with natural daylight lighting that causes blown-out highlights in the
+      background sky. The composition is straightforward and documentary, capturing
+      a live performance without stylized editing or artificial lighting.
+  objects365_v2_02246184.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: low_light
+    time_of_day: night
+    color_render: desaturated
+    intent: editorial
+    style_prompt: Low-light DSLR shot, high contrast, grainy, of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      low-light DSLR photography. The lighting is dim with strong backlighting, creating
+      silhouettes and deep shadows, which suggests an indoor nighttime setting captured
+      artistically rather than for documentation.
+  objects365_v2_02255318.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: editorial
+    style_prompt: High-contrast selective color, shallow depth of field, of
+    style_notes: The image features a selective color effect where the saxophone is
+      vibrant while the rest of the scene is desaturated, indicating deliberate post-processing
+      typical of editorial work. The shallow depth of field and sharp focus on the
+      instrument suggest the use of a DSLR with a wide aperture.
+  objects365_v2_02272494.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: cool
+    intent: editorial
+    style_prompt: Low-light concert shot, cool blue cast, grainy, of
+    style_notes: The image exhibits visible sensor noise and soft focus typical of
+      high-ISO photography in low-light environments. The cool blue color cast and
+      uneven lighting (bright stage lights against dark background) suggest a professional
+      DSLR capturing a live performance at night.

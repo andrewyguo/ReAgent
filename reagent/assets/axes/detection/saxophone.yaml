@@ -1,0 +1,29 @@
+# The VLM questions asked about every saxophone box (the property instrument),
+# with their closed answer sets. From the paper's detection harness; the question order is
+# the order of the instrument prompt.
+
+vlm:
+  saxophone_occlusion:
+    unit: box
+    question: How occluded is the saxophone by other objects in the scene?
+    choices:
+    - [none, Not occluded]
+    - [lt50, Less than 50% occluded]
+    - [gt50, More than 50% occluded]
+  saxophone_finish:
+    unit: box
+    question: What is the finish/material of the saxophone's body?
+    choices:
+    - [brass_gold, Classic brass or gold-lacquered finish]
+    - [silver_nickel, Silver or nickel-plated finish]
+    - [other, Some other or unusual finish (e.g. a custom paint color)]
+    - [indeterminate, 'Cannot tell (image is black-and-white, silhouetted, or the finish is genuinely
+        ambiguous under the lighting)']
+  saxophone_activity:
+    unit: box
+    question: What is the saxophone's activity/state in this photograph?
+    choices:
+    - [playing, Being actively played -- mouthpiece at or near the player's mouth]
+    - [held_not_playing, 'Held or carried by a person, but not currently being played']
+    - [resting_unattended, 'Resting in a stand, on a surface, or in a case, with no one holding it']
+    - [other, 'Something else, or cannot tell']

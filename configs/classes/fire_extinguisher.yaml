@@ -1,0 +1,18 @@
+class:
+  name: fire_extinguisher
+  display: fire extinguisher
+  task: detection
+
+data:
+  dataset: object365
+  dir: object365/fire_extinguisher
+  category_id: 187
+
+prompts:
+  exemplars: fire_extinguisher.md
+
+annotator:
+  max_area: 0.9
+
+properties:
+  exclude: [fe_color]

@@ -1,0 +1,72 @@
+# Painting's own axes: mask_frac, binned at the tertiles of the class's real val masks, and the VLM
+# questions asked about the whole scene of every painting image, with their closed answer sets.
+# `vlm_multi` questions are multi-select: measured and recorded, never binned. From the paper's
+# segmentation harness; the question order is the order of the instrument prompt.
+
+vlm:
+  painting_subject:
+    unit: image
+    question: What is the primary subject or genre of the most prominent painting or picture in this photograph?
+    choices:
+      - [landscape, "A landscape, garden, countryside, mountain, or nature scene with no dominant human figure"]
+      - [abstract, "An abstract, non-representational, or purely decorative/geometric composition"]
+      - [still_life, "A still life -- flowers, fruit, vases, or other arranged objects"]
+      - [portrait, "A portrait or other depiction focused on a person or people"]
+      - [seascape, "A seascape, harbor, or ocean/beach scene"]
+      - [cityscape_architecture, "A cityscape, building, street, or architectural scene"]
+      - [religious, "A religious or iconographic image (saints, altarpieces, crucifixion, Buddha, etc.)"]
+      - [animal, "An animal as the main subject"]
+      - [other, "Some other subject, including historical/narrative genre scenes"]
+      - [unclear, "The painting is too small, low-resolution, obscured, or cropped to tell what it depicts"]
+
+  painting_setting:
+    unit: image
+    question: What kind of space is this painting or picture displayed in?
+    choices:
+      - [home_bedroom, "A home bedroom"]
+      - [home_living_room, "A home living room, lounge, or family room"]
+      - [home_other, "Another room in a home -- kitchen, bathroom, hallway, closet, game/rec room, entryway"]
+      - [restaurant_cafe_hotel, "A commercial restaurant, cafe, bar, or hotel (room, lobby, or corridor)"]
+      - [office_workspace, "An office, waiting room, reception area, or other workspace"]
+      - [gallery_museum, "An art gallery or museum"]
+      - [hallway_stairwell, "A hallway or stairwell not inside a private home"]
+      - [art_shop_frame_shop, "An art/frame shop, artist's studio, or a place art is being made or sold"]
+      - [church_religious_building, "A church or other religious building"]
+      - [other, "Some other kind of space, or genuinely cannot tell"]
+
+  painting_count:
+    unit: image
+    question: How many distinct paintings or pictures are visible in this photograph?
+    choices:
+      - ["1", "Exactly one"]
+      - ["2", "Exactly two"]
+      - ["3-4", "Three or four"]
+      - ["5+", "Five or more, or too many to count individually"]
+
+  painting_framing:
+    unit: image
+    question: Does the most prominent painting or picture have a visible frame or border?
+    choices:
+      - [framed, "Yes, it has a visible frame or border around it"]
+      - [frameless, "No -- it is a canvas, panel, or print with no distinct border; the artwork's own edge is the boundary"]
+      - [mixed_or_unclear, "Both framed and frameless pieces are visible, or cannot tell"]
+
+vlm_multi:
+  painting_subjects_present:
+    unit: image
+    question: Which of these painting/picture subjects are visible ANYWHERE in this photograph?
+    choices:
+      - [landscape, "A landscape, garden, countryside, mountain, or nature scene"]
+      - [abstract, "An abstract, non-representational, or purely decorative/geometric composition"]
+      - [still_life, "A still life -- flowers, fruit, vases, or other arranged objects"]
+      - [portrait, "A portrait or other depiction focused on a person or people"]
+      - [seascape, "A seascape, harbor, or ocean/beach scene"]
+      - [cityscape_architecture, "A cityscape, building, street, or architectural scene"]
+      - [religious, "A religious or iconographic image"]
+      - [animal, "An animal as the main subject"]
+      - [other, "Some other subject"]
+
+numeric:
+  mask_frac:
+    unit: image
+    bins: [[small, 0.0, 0.0161], [mid, 0.0161, 0.0372], [large, 0.0372, 1.001]]

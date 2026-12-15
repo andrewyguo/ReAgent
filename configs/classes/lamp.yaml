@@ -1,0 +1,15 @@
+class:
+  name: lamp
+  display: lamp
+  task: segmentation
+
+data:
+  dataset: ade20k
+  dir: ade20k/lamp
+  ade_class_id: 37
+
+prompts:
+  exemplars: lamp.md
+
+annotator:
+  max_area: 0.5

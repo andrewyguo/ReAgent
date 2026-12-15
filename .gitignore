@@ -1,0 +1,25 @@
+# environment and generated setup
+.venv/
+.uv-python/
+.uv-cache/
+env.sh
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# model weights (scripts/download_models.py), run outputs and the measurement cache
+# ($REAGENT_CACHE, default ./cache: VLM answers, val crops, style measurements)
+models/
+runs/
+results/
+cache/
+
+# the data root's contents (data/setup_*.py write them; data/manifests/ is in git)
+data/object365/
+data/ade20k/
+data/oxford_pet/
+data/downloads/
+
+# the ImageFolder builder's default output (data/new_class/)
+data/imagefolder/

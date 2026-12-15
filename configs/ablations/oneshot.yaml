@@ -1,0 +1,9 @@
+# The whole synthetic budget in one iteration: 2,500 images, and ten times the scenes the class
+# writes per iteration (500 for a class that writes 50), so each scene yields as many images as in
+# the iterative runs.
+budget:
+  images_per_iter: 2500
+  max_iters: 1
+  target_images: null
+prompts:
+  n_scenes: x10

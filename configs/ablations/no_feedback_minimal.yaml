@@ -1,0 +1,9 @@
+# The No FB baseline with minimal information for the scene writer (segmentation's No FB row): a
+# four-sentence guide, no example prompts, the output format without the writing rules, and 100
+# scenes in batches of 10. Combine with no_feedback,no_aug,unified_prompts,oneshot.
+prompts:
+  guide: prompt_writing_minimal.md
+  plain_output_format: true
+  exemplars_per_batch: 0
+  n_scenes: 100
+  batch_size: 10

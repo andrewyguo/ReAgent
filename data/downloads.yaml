@@ -1,0 +1,114 @@
+# Where data/setup_*.py download the images from: the datasets' official archives.
+#
+# objects365: <url>/<archive>.tar.gz, with their sizes in bytes (368 GB in all). Which archive holds
+#   which of the paper's images: data/manifests/object365/archives.json.
+# Every file taken from an archive is checked against data/manifests/, so only the archive's size is
+# enforced here (sha256 for reference).
+objects365:
+  url: https://dorc.ks3-cn-beijing.ksyun.com/data-set/2020Objects365%E6%95%B0%E6%8D%AE%E9%9B%86
+  archives:
+    train/patch0: 3850237397
+    train/patch1: 3835218513
+    train/patch2: 3851635927
+    train/patch3: 3698690868
+    train/patch4: 3706974043
+    train/patch5: 3668334883
+    train/patch6: 3683660250
+    train/patch7: 3668268422
+    train/patch8: 3686130235
+    train/patch9: 3726836684
+    train/patch10: 3665281260
+    train/patch11: 3781111049
+    train/patch12: 4193078792
+    train/patch13: 4139575052
+    train/patch14: 4166963795
+    train/patch15: 3471483977
+    train/patch16: 8305870133
+    train/patch17: 8196642348
+    train/patch18: 8239012244
+    train/patch19: 8158257134
+    train/patch20: 8354168935
+    train/patch21: 8393306544
+    train/patch22: 8371666904
+    train/patch23: 8403369737
+    train/patch24: 8191360061
+    train/patch25: 8211621520
+    train/patch26: 8088005702
+    train/patch27: 8149828852
+    train/patch28: 7948184422
+    train/patch29: 8423120986
+    train/patch30: 8200847460
+    train/patch31: 8230494213
+    train/patch32: 8219769302
+    train/patch33: 8225131209
+    train/patch34: 8355559259
+    train/patch35: 8266860867
+    train/patch36: 8304567926
+    train/patch37: 8140732124
+    train/patch38: 8318395028
+    train/patch39: 8342761395
+    train/patch40: 8209327654
+    train/patch41: 8253861700
+    train/patch42: 8287788214
+    train/patch43: 8497016986
+    train/patch44: 8460489730
+    train/patch45: 4656815126
+    train/patch46: 9579677223
+    train/patch47: 8857804362
+    train/patch48: 9075419050
+    train/patch49: 9239286405
+    train/patch50: 8766215730
+    val/images/v1/patch0: 133437539
+    val/images/v1/patch1: 130208111
+    val/images/v1/patch2: 128033873
+    val/images/v1/patch3: 177627047
+    val/images/v1/patch4: 162073470
+    val/images/v1/patch5: 166111080
+    val/images/v1/patch6: 174998623
+    val/images/v1/patch7: 162321798
+    val/images/v1/patch8: 170861681
+    val/images/v1/patch9: 149153822
+    val/images/v1/patch10: 155880377
+    val/images/v1/patch11: 243681961
+    val/images/v1/patch12: 455644856
+    val/images/v1/patch13: 426234390
+    val/images/v1/patch14: 389454910
+    val/images/v1/patch15: 108069337
+    val/images/v2/patch16: 565980462
+    val/images/v2/patch17: 499982680
+    val/images/v2/patch18: 519978942
+    val/images/v2/patch19: 515894496
+    val/images/v2/patch20: 542160469
+    val/images/v2/patch21: 508543241
+    val/images/v2/patch22: 524523789
+    val/images/v2/patch23: 543259045
+    val/images/v2/patch24: 474906810
+    val/images/v2/patch25: 459987885
+    val/images/v2/patch26: 527869909
+    val/images/v2/patch27: 443794671
+    val/images/v2/patch28: 494635488
+    val/images/v2/patch29: 510381144
+    val/images/v2/patch30: 527851685
+    val/images/v2/patch31: 513332065
+    val/images/v2/patch32: 461231672
+    val/images/v2/patch33: 493590432
+    val/images/v2/patch34: 544795890
+    val/images/v2/patch35: 492431198
+    val/images/v2/patch36: 508794125
+    val/images/v2/patch37: 492592502
+    val/images/v2/patch38: 505527814
+    val/images/v2/patch39: 544947037
+    val/images/v2/patch40: 523421214
+    val/images/v2/patch41: 527385589
+    val/images/v2/patch42: 580429166
+    val/images/v2/patch43: 338762058
+ade20k_images:
+  file: ADEChallengeData2016.zip
+  url: https://data.csail.mit.edu/places/ADEchallenge/ADEChallengeData2016.zip
+  bytes: 967382037
+  sha256: 7ff1be44964418441f542a7cc1e1a650e7dc0fc275f5d23252bc9bbdbc977b29  # as downloaded 2026-12-04 (not enforced)
+oxford_pet_images:
+  file: images.tar.gz
+  url: https://www.robots.ox.ac.uk/~vgg/data/pets/data/images.tar.gz
+  bytes: 791918971
+  sha256: 67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d  # as downloaded 2026-12-04 (not enforced)

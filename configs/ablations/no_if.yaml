@@ -1,0 +1,3 @@
+# Without ImageFeedback: no image agent, no look at the worst real images.
+feedback:
+  image: false

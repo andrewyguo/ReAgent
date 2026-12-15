@@ -1,0 +1,33 @@
+# Detection's class-agnostic axes (geometric, measured on every box or image without a model).
+# Merged with <class>.yaml (the class's VLM questions) by reagent/properties/axes.py.
+# Bins are half-open [lo, hi). Order matters: it is the order of every report.
+
+# Keys rho_R and the VLM answer cache: the paper's detection instrument.
+instrument_version: v4c
+
+numeric:
+  area_frac:
+    unit: box
+    bins: [["lt0.5pct", 0.0, 0.005], ["0.5-2pct", 0.005, 0.02], ["2-5pct", 0.02, 0.05], ["gt5pct", 0.05, 1.001]]
+  fg_brightness:
+    unit: box
+    bins: [["dark", 0, 60], ["mid", 60, 140], ["bright", 140, 256]]
+  noise_sigma:
+    unit: image
+    bins: [["clean", 0.0, 1.5], ["mid", 1.5, 3.0], ["noisy", 3.0, 1000000000.0]]
+  sharpness:
+    unit: image
+    bins: [["blurry", 0.0, 700.0], ["mid", 700.0, 1700.0], ["sharp", 1700.0, 1000000000.0]]
+  mean_intensity:
+    unit: image
+    bins: [["dark", 0, 60], ["mid", 60, 140], ["bright", 140, 256]]
+  megapixels:
+    unit: image
+    bins: [["lt0.4", 0.0, 0.4], ["0.4-1", 0.4, 1.0], ["gt1", 1.0, 1000000000.0]]
+  aspect_ratio:
+    unit: image
+    bins: [["tall", 0.0, 0.8], ["square", 0.8, 1.25], ["wide", 1.25, 1000000000.0]]
+categorical:
+  edge_prox:
+    unit: box
+    bins: [touching, near, interior]

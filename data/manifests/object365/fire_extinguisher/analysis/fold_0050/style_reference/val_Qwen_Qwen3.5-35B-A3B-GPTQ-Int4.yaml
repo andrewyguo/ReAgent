@@ -1,0 +1,721 @@
+instrument: capture_style_v1
+model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+model_id: Qwen/Qwen3.5-35B-A3B-GPTQ-Int4
+class: fire_extinguisher
+cls_display: fire extinguisher
+split: val
+real_n: 50
+n_images: 50
+n_unparseable: 0
+max_side: 2048
+images:
+  objects365_v1_00042233.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, even indoor lighting, of
+    style_notes: The image exhibits high sharpness and detail consistent with a DSLR
+      camera, with no visible noise or compression artifacts. The lighting is uniform
+      and functional, typical of an indoor workshop environment, and the composition
+      is straightforward and documentary in nature.
+  objects365_v1_00049965.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat daylight smartphone photo, slightly soft, of
+    style_notes: The image exhibits the characteristic flat dynamic range and slight
+      softness of a smartphone camera, with no evidence of professional lighting or
+      artistic intent. The colors are neutral but lack vibrancy, and the overall composition
+      is utilitarian, suggesting a quick documentation shot rather than a
+  objects365_v1_00065983.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor smartphone snapshot, soft focus, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of a smartphone camera in low-light indoor conditions. The lighting
+      is uneven and warm, suggesting ambient room lighting without professional setup,
+      and the overall softness indicates a non-professional capture device.
+  objects365_v1_00109866.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Grainy smartphone snapshot, slightly soft, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of older smartphone cameras, with moderate softness in fine details.
+      The lighting is flat and even, suggesting an overcast day or automatic exposure
+      without flash, consistent with casual documentation rather than artistic int
+  objects365_v1_00154224.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat, wide-angle smartphone photo, neutral white balance, of
+    style_notes: The image exhibits the characteristic wide field of view and slight
+      perspective distortion typical of a smartphone camera. The lighting is uneven,
+      with bright blown-out highlights from the window contrasting with the darker
+      interior, a common challenge in casual indoor photography. The overall sharp
+  objects365_v1_00194292.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm, slightly noisy compact camera photo of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older compact cameras or early smartphones. The lighting is uneven, with bright
+      highlights near the skylight and darker shadows in the cabinetry, suggesting
+      mixed ambient light sources. The warm color cast and compression artifacts fur
+  objects365_v1_00303391.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-res smartphone snapshot, warm indoor lighting, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older smartphone cameras in low-light indoor conditions. The warm color cast
+      and lack of sharp detail suggest automatic white balance and sensor limitations
+      rather than professional equipment or post-processing.
+  objects365_v1_00362710.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: High-resolution DSLR interior shot, warm ambient light, of
+    style_notes: 'The image exhibits high dynamic range and sharpness typical of a
+      DSLR, with strong directional sunlight creating deep shadows and bright highlights
+      (mixed_uneven lighting). The color temperature leans warm, likely due to the
+      wooden interior and natural sunlight, and the overall composition suggests '
+  objects365_v1_00370554.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim indoor point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras or early digital sensors. The warm color cast and uneven lighting
+      suggest indoor ambient light without professional setup, consistent with a casual
+      documentation snapshot.
+  objects365_v1_00511927.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: High-ISO DSLR shot, warm indoor lighting, of
+    style_notes: The image exhibits visible sensor noise and softness, typical of
+      a DSLR used in low-light conditions without a tripod. The lighting is uneven,
+      with bright artificial sources and deep shadows, and the overall color temperature
+      is warm due to indoor tungsten or industrial lighting.
+  objects365_v1_00677975.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: Low-light DSLR shot, warm cast, heavy noise, of
+    style_notes: The image exhibits significant digital noise and softness, typical
+      of a DSLR pushed to high ISO in low-light conditions. The lighting is highly
+      uneven with bright, blown-out highlights from stage lights and deep shadows,
+      creating a dramatic, high-contrast look. The color temperature is distinctly
+      wa
+  objects365_v2_00930806.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor smartphone snapshot, soft focus, of
+    style_notes: The image exhibits the characteristic warm color cast and slightly
+      soft focus typical of smartphone cameras in indoor ambient light. The composition
+      is casual and un-staged, consistent with a personal snapshot rather than professional
+      documentation.
+  objects365_v2_00944599.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-angle DSLR shot, moderate noise, of
+    style_notes: The image exhibits visible sensor noise and a slight softness, particularly
+      in the background, suggesting a DSLR used in less-than-ideal lighting conditions.
+      The lighting is uneven, with bright windows contrasting against darker interior
+      areas, and the overall color balance appears neutral without s
+  objects365_v2_00954815.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Noisy smartphone night shot, warm cast, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      a smartphone camera in low-light conditions. The lighting is uneven, with bright
+      artificial sources causing overexposure in some areas while leaving others in
+      shadow, and the overall warm color cast suggests indoor tungsten lighting ca
+  objects365_v2_00977234.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot, soft focus, slight noise, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      a smartphone camera in low-light indoor conditions. The warm color cast and
+      lack of professional staging suggest a casual snapshot rather than a polished
+      commercial or editorial photo.
+  objects365_v2_00979249.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor flash photo, slight noise, of
+    style_notes: The image exhibits visible sensor noise and JPEG compression artifacts,
+      typical of older DSLR or high-ISO digital photography. The lighting is uneven,
+      with a strong on-camera flash illuminating the subjects while the background
+      remains dim, suggesting a candid indoor event at night.
+  objects365_v2_00995990.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: editorial
+    style_prompt: Professional sports photography, sharp focus, natural daylight,
+      of
+    style_notes: The image exhibits high sharpness and detail on the motorcycle and
+      rider, indicating a professional DSLR or mirrorless camera with a telephoto
+      lens. The lighting is even and bright, typical of an overcast day, with no harsh
+      shadows or artificial flash. The composition and subject matter suggest edit
+  objects365_v2_01144728.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor smartphone snapshot, slightly noisy and soft, of
+    style_notes: The image exhibits visible sensor noise and softness typical of a
+      smartphone camera in low-light indoor conditions. The warm color cast and uneven
+      lighting suggest ambient interior illumination without professional staging
+      or flash.
+  objects365_v2_01154760.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: desaturated
+    intent: editorial
+    style_prompt: High-contrast DSLR photo, heavy noise, overexposed background, of
+    style_notes: The image exhibits significant sensor noise and a high-contrast,
+      stylized look typical of editorial photography. The background is blown out
+      (overexposed) while the foreground is dark, indicating mixed/uneven lighting
+      conditions. The desaturated colors and visible grain suggest a deliberate artistic
+  objects365_v2_01161718.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras, with uneven indoor lighting and a warm color cast suggesting
+      incandescent bulbs. The composition is casual and unpolished, consistent with
+      a spontaneous snapshot rather than professional documentation.
+  objects365_v2_01192525.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Sharp daylight photo, neutral color, of
+    style_notes: The image exhibits high sharpness and detail across the frame, suggesting
+      a DSLR or mirrorless camera was used. The lighting is bright and even, typical
+      of midday outdoor conditions, with no visible noise, compression artifacts,
+      or color casts.
+  objects365_v2_01199942.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone snapshot, slightly noisy and soft, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older smartphone cameras in indoor lighting. Compression artifacts are present
+      in the background and clothing textures, and the overall composition is candid
+      and unposed, consistent with a casual snapshot.
+  objects365_v2_01203523.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot, soft focus, slight noise, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older compact cameras or early smartphones in low light. The warm color cast
+      and lack of sharp detail suggest ambient indoor lighting without professional
+      setup, consistent with a casual snapshot.
+  objects365_v2_01328047.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - compression
+    lighting_render: flash
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit DSLR photo, slight noise, of
+    style_notes: The image exhibits a distinct on-camera flash effect, characterized
+      by harsh shadows and bright highlights on the subjects' faces. There is visible
+      digital noise in the darker areas and background, typical of older DSLR sensors
+      in low-light conditions, along with some JPEG compression artifacts.
+  objects365_v2_01344179.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR action shot, sharp focus, natural daylight, of
+    style_notes: The image exhibits high sharpness and detail on the car, indicating
+      a professional-grade DSLR or mirrorless camera with a fast lens. The lighting
+      is even and bright, typical of an overcast day, with no harsh shadows or flash,
+      suggesting natural ambient light. The composition is deliberate, framing t
+  objects365_v2_01363710.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim indoor snapshot, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and compression artifacts
+      typical of older compact cameras or early smartphones. The warm yellow cast
+      suggests auto white balance struggling under mixed indoor lighting, and the
+      overall softness indicates a non-professional lens or low-light capture without
+      fl
+  objects365_v2_01400729.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution architectural interior shot, sharp focus, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate or architectural documentation. The lighting is even
+      and bright, suggesting professional setup or post-processing to eliminate shadows,
+      and the color balance is neutral without significant cast.
+  objects365_v2_01436133.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR documentation shot, neutral lighting, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of a
+      DSLR, with clear details in both the bright exterior windows and the darker
+      interior shadows. The composition is functional and un-staged, consistent with
+      documentation or real estate photography.
+  objects365_v2_01476226.jpg:
+    capture_device: dslr
+    degradation:
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: desaturated
+    intent: editorial
+    style_prompt: High-contrast vintage film look, desaturated tones, of
+    style_notes: The image exhibits a distinct desaturated color palette with selective
+      saturation (the red cars stand out), characteristic of editorial or artistic
+      post-processing. The sharpness and depth of field suggest a DSLR or mirrorless
+      camera was used, and the overall rendering mimics a stylized film aesthet
+  objects365_v2_01491422.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: editorial
+    style_prompt: Warm, grainy DSLR shot, uneven lighting, of
+    style_notes: The image exhibits visible digital noise and softness, particularly
+      in the shadows, suggesting a high ISO setting used in low-light conditions.
+      The lighting is highly contrasted with deep shadows and bright highlights, typical
+      of a DSLR capturing a moody interior scene at night.
+  objects365_v2_01514703.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot, slightly noisy and soft, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of a smartphone camera in low-light conditions. The lighting is uneven
+      with bright spots from lamps and darker corners, and the overall color temperature
+      is warm, suggesting indoor ambient lighting rather than professional st
+  objects365_v2_01520390.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Casual smartphone photo, slight noise and softness, of
+    style_notes: The image exhibits visible digital noise and soft focus typical of
+      a smartphone camera in indoor lighting. Compression artifacts are present, and
+      the lighting is flat and ambient without flash or dramatic styling, consistent
+      with a casual snapshot.
+  objects365_v2_01576866.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Flash-lit indoor snapshot, slightly grainy and soft, of
+    style_notes: The image exhibits visible digital noise and a lack of sharpness
+      typical of older compact cameras or early smartphones. The lighting appears
+      to be a mix of overhead ambient light and a direct on-camera flash, creating
+      harsh shadows and a flat look characteristic of casual event snapshots.
+  objects365_v2_01646077.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Smartphone photo, mixed lighting, of
+    style_notes: The image exhibits the dynamic range and color rendering typical
+      of a smartphone camera, with uneven lighting due to the open garage door creating
+      bright highlights and deep shadows. The sharpness and lack of artistic styling
+      suggest it was taken for practical documentation purposes.
+  objects365_v2_01650980.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR documentation, neutral lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is consistent
+      with indoor ambient sources, and the composition is functional and un-stylized,
+      indicating a documentation purpose.
+  objects365_v2_01660613.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Bright daylight smartphone photo, neutral color, of
+    style_notes: The image exhibits the dynamic range and color balance typical of
+      a modern smartphone camera in daylight. The sharpness is adequate but not professional-grade,
+      and the framing feels candid and spontaneous rather than staged or editorial.
+  objects365_v2_01698030.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Casual smartphone photo, warm cast, soft focus, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of a smartphone camera in mixed lighting. The lighting is uneven, with
+      bright overhead fluorescent lights and darker shadows, and the overall color
+      temperature leans warm, likely due to the artificial lighting and white balan
+  objects365_v2_01732376.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright daylight street photography, sharp focus, of
+    style_notes: The image exhibits the high dynamic range and sharpness typical of
+      modern smartphone cameras, capturing both the bright exterior reflections and
+      the darker interior details simultaneously. The perspective is eye-level and
+      candid, suggesting a casual documentation of the storefront rather than a stag
+  objects365_v2_01800962.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    lighting_render: low_light
+    time_of_day: night
+    color_render: cool
+    intent: snapshot
+    style_prompt: Grainy low-light DSLR shot, cool tone, of
+    style_notes: The image exhibits significant digital noise and motion blur, typical
+      of a DSLR camera struggling in a dimly lit indoor environment without a tripod.
+      The cool color cast and uneven lighting further suggest a candid, non-staged
+      capture in a low-light venue.
+  objects365_v2_01862251.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim indoor snapshot, warm cast, slight noise, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras in low light. The warm color cast and uneven lighting suggest
+      indoor ambient light with possible flash or artificial sources, common in casual
+      home snapshots taken at night.
+  objects365_v2_01868460.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: cool
+    intent: documentation
+    style_prompt: Flat indoor DSLR photo, cool tone, soft focus, of
+    style_notes: The image exhibits a cool, slightly blue color cast and lacks sharpness,
+      suggesting indoor ambient lighting and a non-professional DSLR capture. The
+      overall desaturation and soft focus indicate it was likely taken for documentation
+      rather than artistic or commercial purposes.
+  objects365_v2_01875427.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: night
+    color_render: warm
+    intent: snapshot
+    style_prompt: Noisy indoor snapshot, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness, characteristic
+      of a smartphone camera struggling in low-light conditions. The lighting is uneven,
+      with bright overhead fluorescent lights creating harsh highlights and deep shadows,
+      typical of an indoor night setting captured without profess
+  objects365_v2_01907130.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: low_light
+    time_of_day: day
+    color_render: desaturated
+    intent: snapshot
+    style_prompt: Flat, overcast smartphone photo, muted tones, of
+    style_notes: The image exhibits visible digital noise and a lack of sharpness
+      typical of a smartphone camera in low-light conditions. The lighting is flat
+      and diffuse due to the overcast sky, resulting in a desaturated color palette
+      and a cool, neutral-to-cool white balance.
+  objects365_v2_01944196.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - motion_blur
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Grainy indoor snapshot, slight motion blur, of
+    style_notes: The image exhibits visible digital noise and softness, typical of
+      older compact cameras or early smartphones in low light. Motion blur is present
+      on the central figure, indicating a slower shutter speed used in ambient indoor
+      lighting without flash.
+  objects365_v2_02077509.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR photo, bright daylight, neutral white balance,
+      of
+    style_notes: The image exhibits high sharpness and detail, indicating a professional-grade
+      DSLR or mirrorless camera. The lighting is bright and even with no harsh shadows
+      or overexposure, suggesting midday outdoor conditions. Colors are natural and
+      well-balanced without artificial tinting, and there are no visi
+  objects365_v2_02093684.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, slight noise, of
+    style_notes: The image exhibits visible digital noise and a soft focus, particularly
+      in the background, suggesting a DSLR taken in lower light without a flash. The
+      warm color cast and natural window light indicate indoor ambient lighting during
+      the day, typical of casual documentation rather than staged commerci
+  objects365_v2_02096624.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Bright daylight snapshot, warm color cast, of
+    style_notes: The image exhibits the dynamic range and color rendering typical
+      of a smartphone camera in bright outdoor conditions under a tent, with a noticeable
+      warm cast from the yellow fabric overhead. The sharpness and lack of professional
+      depth-of-field suggest a casual snapshot rather than a staged editori
+  objects365_v2_02154958.jpg:
+    capture_device: smartphone
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright, wide-angle smartphone photo, neutral color, of
+    style_notes: The image exhibits a wide field of view and slight barrel distortion
+      typical of smartphone cameras. The lighting is bright and even, with no visible
+      noise or compression artifacts, suggesting a modern device in good conditions.
+      The composition is straightforward and functional, consistent with docum
+  objects365_v2_02257577.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp industrial documentation, neutral lighting, of
+    style_notes: The image exhibits high sharpness and even, shadow-free illumination
+      typical of professional documentation or real estate photography. The lack of
+      motion blur, noise, or artistic filters suggests a deliberate, functional capture
+      intended to clearly record the machinery.
+  objects365_v2_02262380.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-light smartphone snapshot, warm cast, of
+    style_notes: The image exhibits significant digital noise and softness, particularly
+      in the darker areas, which is characteristic of a smartphone camera struggling
+      in low-light conditions. The lighting is uneven, with bright, blown-out highlights
+      from the lamps contrasting with deep shadows, and the overall colo

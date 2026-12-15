@@ -1,0 +1,9 @@
+# The diagnosis agent on the local Qwen server instead of Claude.
+diagnosis:
+  backend: qwen
+  model: null
+  qwen_model: null            # null = the served model
+  qwen_url: null              # null = servers.llm_url
+  qwen_temperature: 0.3
+  qwen_submit_reserve_tokens: 4096
+forbid_claude: true

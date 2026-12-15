@@ -1,0 +1,4 @@
+# Without RealizationFeedback: the diagnosis agent is not asked to check whether the prompts
+# asked for what the images show.
+feedback:
+  realization: false

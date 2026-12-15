@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reagent"
+version = "0.1.0"
+description = "An agentic loop that writes, generates and labels synthetic training data for detection, segmentation and classification"
+readme = "README.md"
+requires-python = "==3.11.*"
+# Dependencies are pinned in requirements.lock. Install with: bash setup.sh
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["reagent*"]
+
+[tool.setuptools.package-data]
+reagent = ["assets/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

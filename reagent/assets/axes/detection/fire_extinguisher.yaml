@@ -1,0 +1,39 @@
+# The VLM questions asked about every fire extinguisher box (the property instrument),
+# with their closed answer sets. From the paper's detection harness; the question order is
+# the order of the instrument prompt.
+
+vlm:
+  fe_occlusion:
+    unit: box
+    question: How occluded is the fire extinguisher by other objects in the scene?
+    choices:
+    - [none, Not occluded]
+    - [lt50, Less than 50% occluded]
+    - [gt50, More than 50% occluded]
+  fe_color:
+    unit: box
+    question: What color is the fire extinguisher?
+    choices:
+    - [red, Red]
+    - [white, White]
+    - [black, Black]
+    - [yellow, Yellow]
+    - [silver_gray, Silver / Gray]
+    - [other, Some other color]
+    - [indeterminate, 'Cannot tell (image is black-and-white, or color is genuinely ambiguous)']
+  fe_orientation:
+    unit: box
+    question: What is the orientation of the fire extinguisher?
+    choices:
+    - [upright, Upright]
+    - [horizontal, Lying on its side (horizontal)]
+    - [angled, Angled / tilted]
+  fe_mount:
+    unit: box
+    question: How is the fire extinguisher mounted or positioned?
+    choices:
+    - [wall_mounted, Wall-mounted]
+    - [floor_standing, Floor-standing]
+    - [pillar_mounted, Mounted on a post/pillar]
+    - [in_cabinet, Located inside a cabinet]
+    - [vehicle_mounted, Located on a vehicle]

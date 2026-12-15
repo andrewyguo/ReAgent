@@ -1,0 +1,20 @@
+class:
+  name: helicopter
+  display: helicopter
+  task: detection
+
+data:
+  dataset: object365
+  dir: object365/helicopter
+  category_id: 264
+
+prompts:
+  exemplars: helicopter.md
+  additional_instructions: helicopter.md
+  temperature: 0.9
+
+annotator:
+  text: "helicopter ."
+
+training:
+  patience_floor: 50

@@ -1,0 +1,116 @@
+# ReAgent, as run for the paper. Every run starts from this file. A task file
+# (configs/tasks/<task>.yaml), a class file (configs/classes/<class>.yaml), ablation overlays
+# (configs/ablations/<name>.yaml) and --set overrides are merged over it, in that order; a later
+# layer wins. The resolved result is saved into the run as config.yaml.
+
+budget:
+  images_per_iter: 250        # images generated per iteration
+  max_iters: 15               # hard cap on iterations
+  target_images: 2500         # stop once the accepted training set holds this many images
+
+# ConstructPrompts: the scene writer, on the local Qwen server.
+prompts:
+  factorized: true            # scenes x capture styles (the paper's method); false = unified prompts
+  n_scenes: 50                # scenes authored per iteration
+  batch_size: 15              # scenes per authoring call
+  guide: prompt_writing_brief.md            # in reagent/assets/prompt/<task>/
+  exemplars: null             # reagent/assets/prompt/<task>/exemplars/<file>; set by the class file
+  additional_instructions: null             # .../<task>/additional_instructions/<file>
+  exemplars_per_batch: 4
+  plain_output_format: false  # true = the output format without the writing rules (No FB minimal)
+  temperature: 1.3
+  top_p: 0.95
+  seed: null                  # null = unseeded sampling, as in the paper
+  max_tokens: 6000
+  max_retries: 2
+  timeout_s: 900
+
+# Capture styles: the style agent (in the diagnosis stage) and the style writer.
+styles:
+  backend: qwen
+  split: val
+  min_cell_boxes: 15
+  deficit_band: 0.05
+  max_cells: 8
+  examples_per_cell: 4
+  n_styles: 20
+  temperature: 0.7
+  attempts: 2
+  max_tokens: 2048
+  max_turns: 8
+  model: null
+
+# The feedback the diagnosis agent receives, in the paper's terms.
+feedback:
+  model: true                 # ModelFeedback (MF)
+  image: true                 # ImageFeedback (IF): the image agent's look at the worst real images
+  distribution: true          # DistributionFeedback (DF)
+  realization: true           # RealizationFeedback (RF)
+
+# The image agent behind ImageFeedback.
+image_feedback:
+  backend: qwen
+  n_images: 12
+  min_area_frac: 0.0
+  max_turns: null
+  model: null
+
+# Pixel augmentation of the annotated images (the paper's "Aug").
+augment:
+  mode: fixed                 # fixed | off
+  params:                     # fraction of images, and the strength range drawn per image
+    motion_blur: {frac: 0.15, lo: 0.007, hi: 0.014}
+    jpeg: {frac: 0.65, lo: 40, hi: 80}
+
+# Diagnose: the agent that writes the next iteration's feedback (V_D).
+diagnosis:
+  enabled: true               # false = the No FB baseline
+  backend: claude             # claude | qwen | codex
+  model: claude-sonnet-5
+  max_turns: 20
+
+forbid_claude: false          # true = refuse to start a run in which any agent would call Claude
+
+# The accumulated training set. accept_tolerance 1.0 accepts every iteration (every reported run).
+pool:
+  accept_tolerance: 1.0
+  backtrack_patience: 1
+
+training:
+  epochs_cap: 300
+  patience_anchor_image_epochs: 200000
+  patience_cap: 50
+  patience_floor: 10
+  stall_timeout_minutes: 25
+  single_gpu_fallback: true
+  devices: auto
+  per_gpu_batch: 16
+
+flux:
+  max_parallel: 10
+  steps: 4
+  guidance: 1.0
+  health_wait_minutes: 720
+
+# The VLM that measures properties (Phi), on the Qwen server.
+vlm:
+  backend: server
+  url: null                   # null = servers.llm_url
+  model: null                 # null = the served model
+  max_parallel: 8
+  max_new_tokens: 400
+  timeout_s: 90
+  max_image_side: 2048
+
+properties:
+  exclude: []                 # measured but left out of every report (set per class)
+
+viz:
+  enabled: true
+  quality: 85
+
+# Where the two model servers listen (servers/launch.sh).
+servers:
+  llm_url: http://localhost:8000
+  llm_model: Qwen/Qwen3.5-35B-A3B-GPTQ-Int4
+  flux_url: http://localhost:8180

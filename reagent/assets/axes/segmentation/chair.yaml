@@ -1,0 +1,74 @@
+# Chair's own axes: mask_frac, binned at the tertiles of the class's real val masks, and the VLM
+# questions asked about the whole scene of every chair image, with their closed answer sets.
+# `vlm_multi` questions are multi-select: measured and recorded, never binned. From the paper's
+# segmentation harness; the question order is the order of the instrument prompt.
+
+numeric:
+  mask_frac:
+    unit: image
+    bins: [[small, 0.0, 0.0313], [mid, 0.0313, 0.0897], [large, 0.0897, 1.001]]
+
+vlm:
+  chair_type:
+    unit: image
+    question: What is the most prominent chair's function or style in this photograph?
+    choices:
+      - [dining, "A dining or kitchen-table chair"]
+      - [classroom_school, "A simple stacking, molded-plastic, or classroom/school chair -- plain, no arms, no wheels"]
+      - [conference_task, "An office, conference, or task chair -- upholstered, swivel, on casters, adjustable"]
+      - [armchair_lounge, "An armchair, lounge chair, recliner, or club chair"]
+      - [stool_bench, "A stool, bench, pew, or banquette -- backless or built-in seating"]
+      - [outdoor, "An outdoor, patio, folding, or lawn chair"]
+      - [specialty, "A throne, rocking chair, high chair, wheelchair, gaming chair, or fixed auditorium/theater seating"]
+      - [other, "Something else, or genuinely cannot tell"]
+
+  chair_material:
+    unit: image
+    question: What is the dominant material of the most prominent chair(s) in this photograph?
+    choices:
+      - [wood, "Solid wood, wicker, rattan, or cane -- largely unupholstered or lightly upholstered"]
+      - [upholstered_fabric, "Fabric-upholstered seat or back"]
+      - [leather, "Leather or faux-leather upholstery"]
+      - [metal, "Metal frame with minimal upholstery (bistro, patio, industrial chairs)"]
+      - [plastic, "Molded plastic or resin (school, stacking, patio chairs)"]
+      - [mixed_other, "Genuinely mixed materials, or cannot tell"]
+
+  chair_setting:
+    unit: image
+    question: What kind of space is this chair in?
+    choices:
+      - [dining_room, "A home dining room or kitchen table"]
+      - [living_room, "A living room, lounge, or family room (home)"]
+      - [bedroom, "A bedroom"]
+      - [classroom, "A normal-sized school classroom with student desks/tables -- smaller scale (roughly under 40 apparent seats), not the large multi-row lecture-hall/auditorium scale"]
+      - [conference_room, "A corporate meeting room, boardroom, or office conference table"]
+      - [office_desk, "An individual office, cubicle, or private study/desk workspace (not a shared conference table)"]
+      - [restaurant_cafe, "A commercial restaurant, cafe, bar, or diner (not a private home)"]
+      - [waiting_lobby, "A waiting room, lobby, reception area, or hotel lobby"]
+      - [auditorium_theater, "A theater, auditorium, lecture hall, church/sanctuary, stadium, or any large assembly space with many chairs/seats arranged in rows or a grid, typically all facing the SAME direction toward a stage, screen, podium, altar, or presenter -- true whether the seating is fixed theater-style seats or simply many individual chairs/desks arranged this way"]
+      - [outdoor, "A patio, garden, balcony, cafe terrace, or yard"]
+      - [other, "Something else, or genuinely cannot tell"]
+
+  chair_count:
+    unit: image
+    question: How many distinct individual chairs are visible in this photograph, even if some
+      are touching, stacked, or part of a matched set?
+    choices:
+      - ["1", "Exactly one chair"]
+      - ["2-5", "Two to five chairs"]
+      - ["6-10", "Six to ten chairs"]
+      - ["10+", "More than ten chairs"]
+
+vlm_multi:
+  chair_types_present:
+    unit: image
+    question: Which of these chair categories are visible ANYWHERE in this photograph?
+    choices:
+      - [dining, "A dining or kitchen-table chair"]
+      - [classroom_school, "A simple stacking, molded-plastic, or classroom/school chair"]
+      - [conference_task, "An office, conference, or task chair"]
+      - [armchair_lounge, "An armchair, lounge chair, recliner, or club chair"]
+      - [stool_bench, "A stool, bench, pew, or banquette -- backless or built-in seating"]
+      - [outdoor, "An outdoor, patio, folding, or lawn chair"]
+      - [specialty, "A throne, rocking chair, high chair, wheelchair, gaming chair, or fixed auditorium/theater seating"]
+      - [other, "Some other kind of chair"]

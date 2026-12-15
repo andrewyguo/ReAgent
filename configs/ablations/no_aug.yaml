@@ -1,0 +1,3 @@
+# Without pixel augmentation.
+augment:
+  mode: "off"

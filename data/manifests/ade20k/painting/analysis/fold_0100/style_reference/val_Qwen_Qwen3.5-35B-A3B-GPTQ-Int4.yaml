@@ -1,0 +1,1408 @@
+instrument: capture_style_v1
+model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+model_id: Qwen/Qwen3.5-35B-A3B-GPTQ-Int4
+class: painting
+cls_display: painting
+split: val
+real_n: 100
+n_images: 100
+n_unparseable: 0
+max_side: 2048
+images:
+  ADE_train_00000118.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Smartphone photo, warm indoor lighting, of
+    style_notes: The image exhibits visible digital noise and a lack of sharpness
+      typical of smartphone sensors in low-light indoor conditions. The warm color
+      cast and the perspective suggest a casual, handheld capture rather than a professional
+      setup.
+  ADE_train_00000268.jpg:
+    capture_device: film
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: cool
+    intent: documentation
+    style_prompt: Vintage film photo, cool cast, soft focus, of
+    style_notes: The image exhibits visible film grain and a cool, bluish color cast
+      typical of older analog film. Highlights near the windows are overexposed, and
+      overall sharpness is low, suggesting either a soft-focus lens or film degradation.
+      The lighting is uneven, with bright natural light from windows contras
+  ADE_train_00000314.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm ambient lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of DSLR
+      real estate photography, with even exposure across the room despite mixed light
+      sources. The warm color temperature is consistent with interior tungsten lighting
+      balanced for a cozy aesthetic, common in hospitality documentation.
+  ADE_train_00000354.jpg:
+    capture_device: dslr
+    degradation:
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright real estate photo, slight overexposure, of
+    style_notes: The image exhibits high dynamic range typical of real estate photography,
+      with blown-out highlights in the window area indicating overexposure. The sharpness
+      and framing suggest a DSLR or mirrorless camera used for documentation purposes
+      rather than artistic intent.
+  ADE_train_00000364.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm, grainy compact camera photo, soft focus, of
+    style_notes: The image exhibits visible digital noise and a soft, slightly out-of-focus
+      quality typical of older compact cameras or early digital sensors. The warm
+      color cast and desaturated tones suggest an older digital capture or film scan
+      with imperfect white balance, common in casual documentation photos fr
+  ADE_train_00000440.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Soft indoor DSLR photo, warm cast, of
+    style_notes: The image exhibits soft focus and a warm color cast typical of indoor
+      ambient lighting without flash. The composition is straightforward and functional,
+      consistent with real estate or catalog documentation rather than artistic or
+      commercial intent.
+  ADE_train_00000483.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat indoor snapshot, slightly soft and muted, of
+    style_notes: The image exhibits soft focus and low contrast typical of an older
+      compact camera or early digital sensor. The lighting is flat and even, suggesting
+      ambient indoor light without professional staging or flash, consistent with
+      real estate documentation.
+  ADE_train_00000501.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim point-and-shoot photo, warm cast, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras, with a warm color cast likely due to indoor lighting and white
+      balance settings. Compression artifacts are also present, suggesting JPEG encoding
+      from a consumer-grade device.
+  ADE_train_00000699.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm cast, of
+    style_notes: The image exhibits high sharpness and even lighting typical of professional
+      real estate photography, likely captured with a DSLR. The warm color cast is
+      consistent with interior lighting and post-processing for real estate listings.
+  ADE_train_00000732.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, warm cast,
+      of
+    style_notes: The image exhibits high dynamic range and sharpness typical of DSLR
+      real estate photography, with no visible noise or compression artifacts. The
+      lighting is uniformly bright and even, suggesting professional staging and multi-point
+      lighting setup, and the warm color temperature enhances the cozy int
+  ADE_train_00000738.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of DSLR
+      real estate photography, with no visible noise or compression artifacts. The
+      lighting is uniformly bright and even, suggesting professional staging and multiple
+      light sources to eliminate shadows, which is characteristic of document
+  ADE_train_00000832.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm cast, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate, with even lighting and no visible noise or compression
+      artifacts. The warm color cast is consistent with interior photography using
+      natural light and white balance adjustments to enhance the room's ambiance.
+  ADE_train_00000853.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution real estate photography, bright and even lighting,
+      of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is balanced and even,
+      with no harsh shadows or blown-out highlights, suggesting professional staging
+      and post-processing.
+  ADE_train_00000865.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of professional
+      real estate photography, with no visible noise or compression artifacts. The
+      lighting is balanced and even, suggesting the use of a tripod and possibly off-camera
+      flash or HDR techniques to capture the bright windows without
+  ADE_train_00000896.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate, with no visible noise or compression artifacts. The
+      lighting is uniformly bright and even, suggesting professional staging and flash
+      or HDR techniques to eliminate shadows.
+  ADE_train_00000906.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness, dynamic range, and even illumination
+      typical of professional real estate photography using a DSLR. There is no visible
+      noise, compression artifacts, or motion blur, and the white balance appears
+      neutral, suggesting controlled studio or flash-assisted lighting rathe
+  ADE_train_00000920.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness, dynamic range, and even illumination
+      typical of professional real estate photography using a DSLR. There are no visible
+      artifacts, noise, or color casts, indicating a clean capture intended for catalog
+      or listing purposes.
+  ADE_train_00001653.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - low_res
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional DSLR photo, slightly soft focus, neutral lighting,
+      of
+    style_notes: The image exhibits characteristics of professional documentation
+      photography, likely taken with a DSLR for cataloging or real estate purposes.
+      The lighting is even and ambient, typical of indoor gallery settings, and the
+      overall color balance appears neutral. However, the image quality shows some
+      so
+  ADE_train_00001726.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm, soft-focus compact camera photo of
+    style_notes: The image exhibits low resolution and visible compression artifacts,
+      typical of older compact digital cameras. The soft focus and warm color cast
+      suggest an unedited snapshot taken in ambient indoor light with daylight coming
+      through the window.
+  ADE_train_00001738.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright, even indoor DSLR photo, neutral white balance, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR, with no visible noise or compression artifacts. The lighting is uniformly
+      bright and even, suggesting professional or semi-professional documentation
+      rather than casual snapshot or artistic stylization.
+  ADE_train_00001782.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: cool
+    intent: documentation
+    style_prompt: Soft-focus compact camera photo, cool indoor light, of
+    style_notes: The image exhibits soft focus and low resolution typical of older
+      compact digital cameras or early smartphones. The cool color cast and visible
+      compression artifacts further suggest a non-professional, casual capture in
+      ambient daylight.
+  ADE_train_00002560.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: cool
+    intent: documentation
+    style_prompt: Dim, grainy compact camera photo, cool cast, of
+    style_notes: The image exhibits visible sensor noise and soft focus, typical of
+      older compact cameras or early digital sensors. The cool color cast and flat
+      lighting suggest indoor ambient light without professional staging or flash.
+  ADE_train_00003280.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of DSLR
+      real estate photography, with balanced exposure across the room and no visible
+      noise or compression artifacts. The lighting is uniformly bright, suggesting
+      professional staging and multi-point illumination to eliminate shadows.
+  ADE_train_00003361.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness, balanced exposure, and clean detail
+      typical of professional DSLR real estate photography. The even lighting and
+      lack of noise or compression artifacts suggest controlled studio-like conditions
+      rather than casual capture.
+  ADE_train_00003374.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: cool
+    intent: documentation
+    style_prompt: Soft-focus DSLR interior shot, cool tone, of
+    style_notes: The image exhibits soft focus and muted, cool-toned colors typical
+      of older digital or film-era interior documentation. The even but slightly dim
+      lighting and lack of sharp detail suggest it was taken with a DSLR for catalog
+      or real estate purposes rather than artistic or commercial use.
+  ADE_train_00003424.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright, even interior shot, slightly soft focus, of
+    style_notes: The image exhibits soft focus and visible JPEG compression artifacts,
+      suggesting it was taken with a DSLR for documentation purposes but may have
+      been downsized or compressed. The lighting is bright and even, typical of staged
+      real estate or catalog photography, with no strong color cast.
+  ADE_train_00003514.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm cast, of
+    style_notes: The image exhibits high sharpness and even lighting typical of DSLR
+      real estate photography. The warm color cast is consistent with interior yellow
+      walls and natural daylight, not a white balance error. No noise, blur, or compression
+      artifacts are visible.
+  ADE_train_00003542.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - noise
+    lighting_render: indoor_ambient
+    time_of_day: night
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits soft focus and visible noise, suggesting a DSLR
+      used in low-light indoor conditions without flash. The warm color cast and even
+      but dim lighting are consistent with ambient interior illumination at night.
+  ADE_train_00003670.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-res compact camera photo, warm indoor lighting, of
+    style_notes: The image exhibits visible noise and softness typical of older compact
+      cameras or early digital sensors. Compression artifacts and low resolution suggest
+      it was taken with a non-professional device, likely for simple documentation
+      rather than artistic or commercial use.
+  ADE_train_00003723.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor smartphone photo, soft focus, of
+    style_notes: The image exhibits visible noise and softness typical of a smartphone
+      camera in low-light indoor conditions. The warm color cast and slight compression
+      artifacts further suggest casual capture rather than professional staging.
+  ADE_train_00003833.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - desaturated
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat, slightly soft indoor snapshot, neutral tones, of
+    style_notes: The image exhibits soft focus and overexposed highlights from the
+      window, typical of a basic compact camera or early smartphone in mixed lighting.
+      Colors appear muted and washed out, suggesting automatic white balance struggles
+      and low dynamic range capture.
+  ADE_train_00003863.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright, even real estate photography, neutral white balance, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is bright and even, suggesting
+      professional staging or post-processing to maximize visibility of the space.
+  ADE_train_00003975.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-res compact camera photo, warm indoor lighting, of
+    style_notes: The image exhibits visible noise and softness typical of older compact
+      digital cameras or early smartphones. The warm color cast and uneven lighting
+      suggest indoor ambient light without professional setup, consistent with casual
+      documentation rather than artistic or commercial intent.
+  ADE_train_00004006.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim indoor snapshot, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and compression artifacts
+      typical of older compact cameras. The lighting is flat and ambient with no flash,
+      and the overall color temperature leans warm, consistent with indoor incandescent
+      lighting captured by a non-professional device.
+  ADE_train_00004052.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of DSLR
+      real estate photography, with no visible noise or compression artifacts. The
+      lighting is balanced and even, suggesting professional staging and post-processing
+      to showcase the room clearly.
+  ADE_train_00004175.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-res compact camera photo, warm indoor lighting, of
+    style_notes: The image exhibits visible noise and softness typical of older compact
+      digital cameras or early smartphones. The warm color cast and low resolution
+      suggest it was taken with a consumer-grade device in ambient indoor light, likely
+      for simple documentation rather than artistic or commercial purposes.
+  ADE_train_00004314.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, low res, of
+    style_notes: The image exhibits soft focus and low resolution with visible JPEG
+      compression artifacts, suggesting it was taken with a DSLR but possibly downscaled
+      or compressed for web use. The warm color cast and indoor ambient lighting are
+      consistent with typical interior documentation photography from the ear
+  ADE_train_00005470.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm indoor lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is consistent with indoor
+      ambient sources (ceiling fan light, window light) without harsh flash, and the
+      color temperature is slightly warm, common in interior photography.
+  ADE_train_00006062.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: High-resolution DSLR interior shot, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate or architectural documentation. The lighting is uniform
+      and bright, suggesting professional staging or high-quality interior lighting,
+      with no visible noise, compression artifacts, or color casts.
+  ADE_train_00006087.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is evenly distributed
+      without harsh shadows or overexposure, suggesting professional ambient lighting
+      setup rather than flash or natural light alone.
+  ADE_train_00006767.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm cast, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of DSLR
+      real estate photography, with even lighting achieved through natural light and
+      possibly fill flash. The warm color cast is consistent with interior yellow
+      walls and white balance settings optimized for indoor spaces.
+  ADE_train_00006770.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Casual smartphone snapshot, slightly soft and compressed, of
+    style_notes: The image exhibits softness and minor compression artifacts typical
+      of smartphone cameras, with uneven lighting due to strong natural light from
+      the window contrasting with interior shadows. The composition is straightforward
+      and functional, consistent with real estate or rental documentation rather
+  ADE_train_00006802.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm interior lighting, of
+    style_notes: The image exhibits high sharpness and even illumination typical of
+      professional interior photography, with no visible noise or compression artifacts.
+      The warm color cast and balanced exposure suggest deliberate white balance and
+      lighting setup for catalog or real estate documentation.
+  ADE_train_00006902.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits soft focus and visible JPEG compression artifacts,
+      typical of mid-2000s digital photography. The warm color cast and even indoor
+      lighting suggest a standard DSLR setup without professional color grading or
+      flash, consistent with real estate or catalog documentation.
+  ADE_train_00006925.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm lighting, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of DSLR
+      real estate photography, with even lighting achieved through a combination of
+      natural light from windows and interior ambient sources. The warm color cast
+      is consistent with interior rendering to enhance the cozy atmosphere of the
+      s
+  ADE_train_00006931.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photography, sharp focus, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is mixed, with bright
+      natural light coming from the left windows contrasting with the interior ambient
+      light, creating distinct shadows and highlights.
+  ADE_train_00007113.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness, dynamic range, and even lighting
+      typical of professional real estate photography using a DSLR. There is no visible
+      noise, compression artifacts, or motion blur, indicating a clean capture intended
+      for documentation or listing purposes.
+  ADE_train_00007159.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, sharp and evenly lit, of
+    style_notes: The image exhibits high sharpness, dynamic range, and balanced exposure
+      typical of professional DSLR real estate photography. The lighting is even and
+      natural, with no visible artifacts or degradation, suggesting a controlled,
+      high-quality capture intended for documentation or catalog use.
+  ADE_train_00007185.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, mixed lighting, of
+    style_notes: The image exhibits visible sensor noise and softness, particularly
+      in the darker areas and background, suggesting a DSLR used in lower light conditions.
+      The strong yellow/orange cast on the walls and the uneven lighting (bright chandelier
+      vs. dimmer corners) indicate mixed indoor ambient lighting ra
+  ADE_train_00007188.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm ambient light, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of a
+      DSLR used for real estate, with even lighting likely enhanced by professional
+      techniques. The warm color cast and lack of noise suggest a deliberate, polished
+      capture intended for documentation rather than a casual snapshot.
+  ADE_train_00007231.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Early 2000s compact camera snapshot, warm cast, of
+    style_notes: The timestamp in the corner and the visible digital noise indicate
+      an older compact digital camera. The window is blown out (overexposed) while
+      the interior remains dim, creating mixed lighting. The overall yellowish tint
+      suggests a warm color cast typical of indoor white balance on older sensors.
+  ADE_train_00007373.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-res compact camera, warm indoor lighting, of
+    style_notes: The image exhibits visible digital noise and soft focus typical of
+      early 2000s compact cameras. Compression artifacts and low resolution are evident
+      in fine details like the lampshade and bedding patterns. The warm color cast
+      suggests indoor ambient lighting without professional white balance correc
+  ADE_train_00007954.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits a warm color cast and soft focus typical of older
+      DSLR or film-era digital captures, with visible JPEG compression artifacts suggesting
+      it was scanned or compressed for web use. The lighting is ambient and even,
+      consistent with interior documentation rather than staged editorial w
+  ADE_train_00008373.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Sharp DSLR interior shot, even lighting, of
+    style_notes: The image exhibits high sharpness and low noise, characteristic of
+      a DSLR camera. The lighting is consistent with typical indoor ambient sources,
+      and the composition is straightforward and unembellished, suggesting a documentation
+      or real estate purpose.
+  ADE_train_00008812.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of DSLR
+      real estate photography, with even illumination from overhead fixtures and no
+      visible noise or compression artifacts. The composition is staged and clean,
+      suggesting professional documentation rather than casual capture.
+  ADE_train_00008834.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm-toned DSLR interior shot, soft focus, of
+    style_notes: The image exhibits a warm color cast and soft focus typical of older
+      DSLR or film-era digital captures used for real estate documentation. The even
+      indoor lighting and lack of flash suggest ambient capture during daytime, with
+      slight desaturation indicating age or processing style rather than artist
+  ADE_train_00009365.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm, noisy compact camera photo, uneven lighting, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras, with strong yellow/orange color cast likely from indoor lighting
+      mixed with daylight. Compression artifacts are present in flat areas like walls
+      and curtains, and the lighting is uneven with blown-out window highl
+  ADE_train_00009611.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-res compact camera photo, warm indoor lighting, of
+    style_notes: The image exhibits soft focus and low resolution typical of older
+      compact cameras or early digital sensors. Compression artifacts are visible
+      in the bedding and walls, and the warm color cast suggests indoor ambient lighting
+      without professional white balance correction.
+  ADE_train_00009957.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm-toned DSLR photo, slight noise and softness, of
+    style_notes: The image exhibits visible sensor noise and soft focus, typical of
+      older DSLR cameras in low-light indoor conditions. The warm color cast and compression
+      artifacts suggest it was captured with a consumer-grade digital camera or scanned
+      from film, likely for real estate or catalog documentation purpo
+  ADE_train_00010249.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness, dynamic range, and even illumination
+      typical of professional real estate photography using a DSLR. There are no visible
+      artifacts, noise, or color casts, indicating careful post-processing and controlled
+      lighting conditions.
+  ADE_train_00010262.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-res compact camera, warm indoor lighting, of
+    style_notes: The image exhibits soft focus and low resolution typical of older
+      compact digital cameras or early smartphones. Compression artifacts are visible
+      in flat areas like the rug and cabinets, and the warm color cast suggests indoor
+      ambient lighting without professional white balance correction.
+  ADE_train_00010350.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - low_res
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm-toned DSLR interior shot, soft focus, of
+    style_notes: The image exhibits soft focus and low resolution typical of older
+      digital or scanned film photography, with warm color rendering suggesting indoor
+      ambient lighting and possible white balance drift. The composition is straightforward
+      and functional, consistent with real estate or catalog documentatio
+  ADE_train_00010373.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm cast, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is bright and even, likely
+      enhanced by professional techniques, and the warm color cast is consistent with
+      interior wood tones and intentional white balance settings.
+  ADE_train_00010487.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm lighting, of
+    style_notes: The image exhibits high sharpness, even lighting, and professional
+      composition typical of real estate photography. The warm color cast and lack
+      of noise suggest a DSLR with controlled lighting and post-processing.
+  ADE_train_00010657.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: interior
+    color_render: warm
+    intent: commercial
+    style_prompt: Polished commercial kitchen photo, warm lighting, of
+    style_notes: The image exhibits high sharpness, even lighting, and rich, saturated
+      colors typical of professional real estate or catalog photography. The composition
+      is staged and balanced, with no visible noise or compression artifacts, indicating
+      a high-quality DSLR capture intended for commercial use.
+  ADE_train_00010776.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Grainy compact camera photo, flat lighting, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older compact cameras or early digital sensors. The lighting is flat and even,
+      suggesting indoor ambient light without flash, and the colors appear slightly
+      muted or desaturated, consistent with automatic white balance in a large room.
+  ADE_train_00011106.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor snapshot, soft focus, overexposed window, of
+    style_notes: 'The image exhibits soft focus and visible compression artifacts
+      typical of an older compact camera or early smartphone. The strong backlight
+      from the window causes overexposure on the right, while the interior remains
+      dimmer, creating uneven lighting. The yellowish color cast suggests white balance '
+  ADE_train_00011113.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim indoor snapshot, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras or early smartphones. The warm color cast and lack of dynamic
+      range suggest indoor ambient lighting without professional staging or flash.
+  ADE_train_00011114.jpg:
+    capture_device: dslr
+    degradation:
+    - overexposed
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional interior photography, warm wood tones, overexposed
+      windows, of
+    style_notes: The image exhibits high dynamic range typical of DSLR real estate
+      photography, with significant overexposure in the window areas while maintaining
+      detail in the interior. The warm color cast and even composition suggest professional
+      staging for documentation purposes.
+  ADE_train_00011151.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits a warm color cast and soft focus typical of older
+      DSLR or digital camera sensors used in interior documentation. Compression artifacts
+      are visible in the fine details of the wood grain and fabric, suggesting JPEG
+      encoding from a mid-2000s digital camera.
+  ADE_train_00011179.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Bright, sharp real estate photo, neutral white balance, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of professional
+      real estate photography, with even lighting likely achieved through a combination
+      of natural light and fill flash or strobes. The lack of noise, motion blur,
+      or color cast indicates a controlled, high-quality capture intende
+  ADE_train_00011187.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: night
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, slight noise, of
+    style_notes: The image exhibits a strong warm color cast and visible noise/grain,
+      typical of older digital sensors or film scans in low light. The softness and
+      compression artifacts suggest it was taken with a DSLR in a domestic setting
+      at night, likely for real estate or catalog documentation rather than artist
+  ADE_train_00011222.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits a warm color cast and soft focus typical of older
+      DSLR or early digital real estate photography. Compression artifacts are visible
+      in the shadows and on surfaces, suggesting JPEG encoding from a consumer or
+      prosumer camera rather than a high-end studio setup.
+  ADE_train_00011258.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm lighting, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of DSLR
+      real estate photography, with even lighting achieved through a combination of
+      natural light from large windows and interior ambient sources. The warm color
+      cast is consistent with interior tungsten lighting balanced for a cozy aesth
+  ADE_train_00011353.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Soft-focus DSLR interior shot, warm cast, of
+    style_notes: The image exhibits soft focus and slight desaturation, typical of
+      older DSLR real estate or catalog photography. The even lighting and neutral
+      composition suggest documentation intent rather than artistic or commercial
+      staging.
+  ADE_train_00011390.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor ambient DSLR photo, soft focus, of
+    style_notes: The image exhibits a warm color cast typical of indoor incandescent
+      lighting and appears slightly soft in focus, suggesting a consumer-grade DSLR
+      or high-end point-and-shoot rather than a professional studio setup. The composition
+      is straightforward and functional, consistent with real estate or cat
+  ADE_train_00011444.jpg:
+    capture_device: illustration
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Clean 3D render, bright even lighting, warm cast, of
+    style_notes: The image exhibits perfectly smooth surfaces, lack of real-world
+      texture imperfections, and uniform lighting typical of a 3D rendering rather
+      than a photograph. The shadows and highlights are too perfect and lack the subtle
+      noise or lens characteristics of a camera capture.
+  ADE_train_00011467.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat, slightly soft-focus interior documentation photo of
+    style_notes: 'The image exhibits a flat, even lighting typical of indoor ambient
+      light without flash, and the colors appear slightly muted or desaturated. The
+      overall sharpness is soft, lacking the crispness of modern high-end photography,
+      which suggests it was likely taken with a DSLR for real estate or catalog '
+  ADE_train_00011499.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, slight noise, of
+    style_notes: The image exhibits visible sensor noise and a soft focus typical
+      of older DSLR sensors in low-light indoor conditions. The warm color cast and
+      lack of harsh shadows suggest ambient interior lighting rather than flash or
+      daylight. The composition is straightforward and functional, consistent with
+      rea
+  ADE_train_00011550.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: night
+    color_render: warm
+    intent: commercial
+    style_prompt: Professional real estate photo, warm ambient lighting, of
+    style_notes: The image exhibits high dynamic range and sharpness typical of DSLR
+      real estate photography, with even lighting achieved through multiple light
+      sources (lamps, chandelier, ambient fill) to eliminate harsh shadows. The warm
+      color temperature is consistent with interior tungsten lighting, and the comp
+  ADE_train_00011914.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor smartphone photo, soft focus, of
+    style_notes: The image exhibits visible digital noise and compression artifacts
+      typical of a smartphone camera in low-to-mixed light. The lighting is uneven,
+      with bright windows and dimmer interior areas, and the overall warm color cast
+      suggests auto white balance struggling indoors. The softness and casual fram
+  ADE_train_00012732.jpg:
+    capture_device: compact
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor ambient shot, slightly soft and compressed, of
+    style_notes: The image exhibits soft focus and visible JPEG compression artifacts,
+      typical of older compact cameras or early digital sensors. The warm color cast
+      and lack of dynamic range suggest indoor ambient lighting without professional
+      staging or flash.
+  ADE_train_00012915.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: documentation
+    style_prompt: Slightly soft smartphone photo, neutral indoor light, of
+    style_notes: The image exhibits soft focus and minor compression artifacts typical
+      of smartphone cameras in indoor ambient light. The angle and framing suggest
+      casual documentation rather than professional staging.
+  ADE_train_00013143.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - desaturated
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Soft-focus DSLR interior shot, warm ambient lighting, of
+    style_notes: The image exhibits soft focus and muted saturation typical of older
+      digital or film-era real estate photography. The warm color cast and even indoor
+      lighting suggest professional staging for documentation rather than casual snapshot
+      or artistic intent.
+  ADE_train_00013872.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: commercial
+    style_prompt: Professional real estate photography, bright even lighting, of
+    style_notes: The image exhibits high sharpness, balanced exposure, and professional
+      staging typical of commercial real estate or catalog photography. The lighting
+      is uniform and bright, suggesting controlled studio or flash-assisted ambient
+      lighting rather than natural light alone.
+  ADE_train_00013931.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm, grainy compact camera photo, soft focus, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older compact cameras or early digital sensors. The warm color cast and indoor
+      ambient lighting suggest a casual, non-professional capture environment, likely
+      from the late 1990s or early 2000s.
+  ADE_train_00013932.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Warm indoor snapshot, low-res and noisy, of
+    style_notes: The image exhibits visible digital noise and soft focus typical of
+      older compact cameras or early digital sensors. Compression artifacts and low
+      resolution are evident in fine details like clothing textures and facial features.
+      The warm color cast suggests indoor ambient lighting without professiona
+  ADE_train_00014098.jpg:
+    capture_device: illustration
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Clean 3D architectural render, bright even lighting, of
+    style_notes: The image exhibits the tell-tale signs of a 3D render rather than
+      a photograph, including perfectly uniform textures, lack of real-world imperfections,
+      and unnaturally sharp edges. The lighting is mathematically perfect and even,
+      lacking the subtle falloff or noise found in real photography.
+  ADE_train_00014768.jpg:
+    capture_device: dslr
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, slight noise, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      DSLR or early digital cameras in low-light indoor conditions. The warm color
+      cast and compression artifacts suggest JPEG encoding from a non-professional
+      capture device, yet the composition and framing indicate intentional documen
+  ADE_train_00015166.jpg:
+    capture_device: dslr
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: warm
+    intent: documentation
+    style_prompt: Warm indoor DSLR photo, soft focus, of
+    style_notes: The image exhibits a warm color cast and soft focus typical of older
+      DSLR or digital camera sensors from the early 2000s. Compression artifacts are
+      visible in the carpet and shadows, suggesting JPEG encoding. The lighting is
+      ambient indoor with no flash, and daylight is visible through the window, i
+  ADE_train_00015507.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Dim indoor snapshot, warm cast, soft focus, of
+    style_notes: The image exhibits visible digital noise and low resolution typical
+      of older compact cameras or early smartphones. The lighting is uneven with a
+      strong warm cast, likely from incandescent bulbs, and the overall softness suggests
+      a non-professional capture device.
+  ADE_train_00015538.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Low-res compact camera photo, warm indoor lighting, of
+    style_notes: The image exhibits visible noise, soft focus, and compression artifacts
+      typical of early digital compact cameras. The warm color cast and even indoor
+      lighting suggest ambient illumination without flash, consistent with casual
+      or documentary-style interior photography from the mid-2000s.
+  ADE_train_00015568.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is balanced and even,
+      with no harsh shadows or overexposure, suggesting professional staging and post-processing.
+  ADE_train_00016184.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - low_res
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: snapshot
+    style_prompt: Low-res compact camera photo, warm indoor lighting, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older compact cameras or early digital sensors. The warm color cast and uneven
+      indoor lighting suggest ambient room light without professional setup, consistent
+      with a casual snapshot rather than staged documentation.
+  ADE_train_00016835.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Professional real estate photo, warm ambient lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of DSLR
+      real estate photography, with even exposure across the staircase and niches.
+      The warm color temperature suggests intentional white balance tuning for interior
+      ambiance, and the absence of noise or compression artifacts indicates a c
+  ADE_train_00018921.jpg:
+    capture_device: smartphone
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: neutral
+    intent: snapshot
+    style_prompt: Noisy smartphone snapshot, indoor ambient light, of
+    style_notes: The image exhibits visible digital noise and softness typical of
+      older smartphone cameras in low-light indoor conditions. The lighting is flat
+      and ambient without flash, and the overall composition is candid and unpolished,
+      consistent with a casual snapshot.
+  ADE_train_00019608.jpg:
+    capture_device: smartphone
+    degradation:
+    - soft_focus
+    - compression
+    lighting_render: mixed_uneven
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Flat smartphone photo, slightly soft and compressed, of
+    style_notes: The image exhibits softness and minor compression artifacts typical
+      of smartphone cameras, especially in low-contrast indoor settings. Lighting
+      is uneven due to strong daylight from the window contrasting with dimmer interior
+      corners, and the overall composition lacks staging or artistic intent, sug
+  ADE_train_00019610.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim indoor snapshot, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and compression artifacts
+      typical of older compact cameras or early digital sensors. The lighting is uneven
+      with a strong warm cast from the lamp, and overall sharpness is low, suggesting
+      non-professional capture equipment.
+  ADE_train_00019666.jpg:
+    capture_device: compact
+    degradation:
+    - noise
+    - soft_focus
+    - compression
+    lighting_render: indoor_ambient
+    time_of_day: interior
+    color_render: warm
+    intent: documentation
+    style_prompt: Dim indoor ambient light, warm cast, soft focus, of
+    style_notes: The image exhibits visible sensor noise and softness typical of older
+      compact cameras or early smartphones in low-light indoor conditions. The warm
+      color cast and slight compression artifacts further suggest a non-professional,
+      casual capture device used for simple documentation.
+  ADE_train_00020018.jpg:
+    capture_device: dslr
+    degradation:
+    - clean
+    lighting_render: bright_even
+    time_of_day: day
+    color_render: neutral
+    intent: documentation
+    style_prompt: Professional real estate photo, bright even lighting, of
+    style_notes: The image exhibits high sharpness and dynamic range typical of a
+      DSLR used for real estate documentation. The lighting is bright and even, likely
+      enhanced by professional techniques to showcase the interior space clearly.

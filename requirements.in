@@ -1,0 +1,35 @@
+# ReAgent: ONE environment for the harness and both model servers.
+# Pins follow the versions the paper's runs used. Regenerate the locks with: bash scripts/lock.sh
+#
+# --- servers ---------------------------------------------------------------------------------
+# The Qwen3.5 server, as in the paper. vLLM fixes torch 2.11.0, torchvision 0.26.0, torchaudio 2.11.0.
+vllm==0.25.1
+# The FLUX.2 klein server. The paper ran a 0.39.0.dev0 git build; 0.39.0 is the first stable
+# release with Flux2KleinPipeline.
+diffusers==0.39.0
+accelerate==1.13.0
+fastapi
+uvicorn[standard]
+#
+# --- harness ---------------------------------------------------------------------------------
+# The harness's own version, so GroundingDINO, SAM3 and DINOv3 run as in the paper
+# (vLLM needs >= 5.5.3).
+transformers==5.8.1
+# Segmentation ran 8.4.135; detection and classification ran 8.4.51.
+ultralytics==8.4.135
+# Claude agents (the SDK bundles its Claude Code CLI), and the MCP library the Codex backend uses.
+claude-agent-sdk==0.2.110
+mcp==1.28.1
+# The harness ran numpy 2.4.4, but vLLM 0.25.1 requires numpy < 2.4 (through mistral-common).
+numpy==2.3.5
+pillow==12.2.0
+pycocotools==2.0.11
+scipy==1.17.1
+matplotlib==3.10.9
+pyyaml==6.0.3
+httpx==0.28.1
+jsonschema
+requests
+#
+# --- tests -----------------------------------------------------------------------------------
+pytest

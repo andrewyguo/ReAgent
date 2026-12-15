@@ -1,0 +1,106 @@
+# The capture-style instrument of detection and segmentation: six closed-choice facets and two free-text
+# fields per positive val image, one Qwen call each (the paper's style-reference builder, shared by
+# detection and segmentation; reagent/analysis/style.py builds the prompt from this file).
+# Changing anything here changes the instrument: rebuild every style reference (scripts/analyze.py).
+name: capture_style_v1
+max_new_tokens: 400
+max_image_side: 2048
+strict_retry: true
+free_text:
+- style_prompt
+- style_notes
+free_text_max_chars: 300
+facets:
+  capture_device:
+    question: How was this photograph most likely captured?
+    choices:
+    - - compact
+      - A basic point-and-shoot or built-in camera, unremarkable image quality
+    - - dslr
+      - A professional-grade DSLR/mirrorless camera or high-end real-estate photography
+    - - smartphone
+      - A modern smartphone photo
+    - - film
+      - Analog film photography (grain, film-era color rendition)
+    - - surveillance
+      - A security/CCTV camera frame
+    - - illustration
+      - A drawing, render, or illustration rather than a photograph
+    - - screenshot
+      - A screenshot of a digital interface or video
+    - - other
+      - None of the above, or genuinely unclear
+  degradation:
+    multi: true
+    question: Which image-quality issues are visible? Select ALL that apply, or ["clean"] if none apply.
+    choices:
+    - - clean
+      - No visible degradation
+    - - noise
+      - Visible sensor noise/grain
+    - - soft_focus
+      - Soft, out-of-focus, or low-sharpness
+    - - low_res
+      - Low resolution / pixelation
+    - - compression
+      - JPEG compression artifacts
+    - - motion_blur
+      - Motion blur
+    - - smearing
+      - Smeared or mushy fine detail
+    - - desaturated
+      - Unusually washed-out/desaturated color
+    - - overexposed
+      - Overexposed/blown-out highlights
+  lighting_render:
+    question: How does the lighting in this photograph read?
+    choices:
+    - - bright_even
+      - Bright, even, well-lit throughout
+    - - indoor_ambient
+      - Typical indoor ambient lighting, not especially bright or dim
+    - - mixed_uneven
+      - Mixed or uneven lighting (some areas bright, some dim)
+    - - low_light
+      - Dim / low-light
+    - - flash
+      - Visible on-camera flash lighting
+    - - backlit
+      - Backlit, with the main subject darker than the background
+    - - overexposed
+      - Overexposed / blown out
+  time_of_day:
+    question: What time of day does this photograph depict?
+    choices:
+    - - day
+      - Bright daylight is visible (e.g. through a window)
+    - - interior
+      - An interior scene with no clear day/night cue
+    - - night
+      - Clearly dark/nighttime
+  color_render:
+    question: What is the overall color cast/temperature of this photograph?
+    choices:
+    - - neutral
+      - Neutral, accurate white balance
+    - - warm
+      - Warm color cast (yellow/orange tint)
+    - - cool
+      - Cool color cast (blue tint)
+    - - desaturated
+      - Desaturated / muted colors
+    - - oversaturated
+      - Oversaturated / very vivid colors
+    - - monochrome
+      - Black and white or single-tone
+  intent:
+    question: What was this photograph most likely taken for?
+    choices:
+    - - snapshot
+      - A casual, candid snapshot
+    - - documentation
+      - Plain documentation/real-estate/catalog-style photography
+    - - editorial
+      - Stylized, artistic, or editorial photography
+    - - commercial
+      - Polished commercial/staged/magazine-style photography

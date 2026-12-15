@@ -1,0 +1,37 @@
+# Segmentation: SAM3 labels the generated images, YOLO26n-sem is trained on them, pooled
+# foreground IoU is the metric. Merged over ours.yaml.
+
+prompts:
+  batch_size: 10              # scenes per authoring call
+
+annotator:                    # SAM3: one text concept, one mask per image
+  text: null                  # the concept; null = the display name
+  threshold: 0.5              # binarizes the mask
+  min_presence: 0.5           # SAM3's presence score: below it the concept is absent (no label)
+  min_area: 0.00015           # the mask's share of the frame: outside [min_area, max_area] no label
+  max_area: 1.0
+
+styles:
+  # The capture-style reference of the real val split, measured with the local Qwen3.5 (as in the
+  # paper's segmentation runs).
+  reference_model: Qwen_Qwen3.5-35B-A3B-GPTQ-Int4
+
+# The student and its training recipe (the paper's segmentation benchmark config). Every iteration
+# re-initializes from the Cityscapes-pretrained YOLO26n-sem with its head rebuilt for one class;
+# epochs and patience come from `training:`.
+train:
+  model: yolo26n-sem
+  weights: yolo26n-sem.pt     # in $REAGENT_MODELS/yolo (scripts/download_models.py)
+  imgsz: 640
+  seed: 42
+  deterministic: true
+  early_stopping: true
+  weights_used: best
+  head_init_seed: 42          # seeds the new one-class head (the training seed); null = unseeded,
+                              # as in the paper's runs
+
+# Pooled foreground IoU of the class (one confusion matrix over the split) on the real val split
+# (the signal) and the held-out set (reported), against the SAM3 masks.
+eval:
+  metric: IoU_fg
+  aggregation: pooled

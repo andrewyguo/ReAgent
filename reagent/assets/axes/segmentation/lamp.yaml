@@ -1,0 +1,53 @@
+# Lamp's own axes: mask_frac, binned at the tertiles of the class's real val masks, and the VLM
+# questions asked about the whole scene of every lamp image, with their closed answer sets.
+# `vlm_multi` questions are multi-select: measured and recorded, never binned. From the paper's
+# segmentation harness; the question order is the order of the instrument prompt.
+
+numeric:
+  mask_frac:
+    unit: image
+    bins: [[small, 0.0, 0.0076], [mid, 0.0076, 0.0159], [large, 0.0159, 1.001]]
+
+vlm:
+  lamp_type:
+    unit: image
+    question: What kind of lamp or light fixture is most prominent in this photograph?
+    choices:
+      - [table, "A table lamp, on a table, desk, nightstand or similar surface"]
+      - [floor, "A floor lamp, standing on the floor"]
+      - [ceiling_pendant, "A hanging pendant light suspended from the ceiling by a cord or rod"]
+      - [ceiling_flush, "A flush-mounted or recessed ceiling light, close to the ceiling surface"]
+      - [chandelier, "A chandelier or ornate multi-arm ceiling fixture"]
+      - [wall_sconce, "A wall-mounted light fixture"]
+      - [desk, "A small desk or task lamp"]
+      - [track, "Track lighting or multiple spotlights on a rail"]
+      - [other, "Some other kind of lamp or light fixture, or none clearly visible"]
+
+  primary_lamp_shape:
+    unit: image
+    question: What is the shape or style of the most prominent lamp or fixture?
+    choices:
+      - [drum_cylindrical, "A straight-sided drum or cylindrical shade"]
+      - [dome_bell_globe, "A dome, bell, or spherical/globe-shaped shade"]
+      - [tiered_ornate, "An ornate, tiered, or branching chandelier-style fixture"]
+      - [flush_recessed, "A flush/recessed fixture with no visible shade (e.g. a can light)"]
+      - [novelty_figural, "A novelty or figural design (animal, lighthouse, unusual sculptural form)"]
+      - [industrial_minimal, "Plain, minimalist, or industrial (exposed bulb, cage, metal)"]
+      - [torchiere_upward, "An upward-facing torchiere or bowl-style floor lamp"]
+      - [articulated_task, "An articulated, adjustable, or gooseneck task lamp"]
+      - [other, "Some other or hard-to-classify shape"]
+
+vlm_multi:
+  lamp_types_present:
+    unit: image
+    question: Which of these lamp/fixture categories are visible ANYWHERE in this photograph?
+    choices:
+      - [table, "A table lamp, on a table, desk, nightstand or similar surface"]
+      - [floor, "A floor lamp, standing on the floor"]
+      - [ceiling_pendant, "A hanging pendant light suspended from the ceiling by a cord or rod"]
+      - [ceiling_flush, "A flush-mounted or recessed ceiling light, close to the ceiling surface"]
+      - [chandelier, "A chandelier or ornate multi-arm ceiling fixture"]
+      - [wall_sconce, "A wall-mounted light fixture"]
+      - [desk, "A small desk or task lamp"]
+      - [track, "Track lighting or multiple spotlights on a rail"]
+      - [other, "Some other kind of lamp or light fixture"]

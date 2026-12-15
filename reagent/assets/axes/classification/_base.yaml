@@ -1,0 +1,28 @@
+# Classification's axes: the five photo metrics of the whole image, measured without a model. The
+# classifier is trained on whole images, so there are no boxes and no masks; there is no VLM
+# instrument either. Merged with <class>.yaml by reagent/properties/axes.py. Bins are half-open
+# [lo, hi). Order matters: it is the order of every report.
+
+# Keys rho_R: the paper's classification instrument.
+instrument_version: cls1
+
+# The composition blocks (batch_metrics.json, pool_metrics.json) report `n_boxes: 0`, as the paper's
+# classification harness did; the diagnosis agent reads it ("N images / 0 boxes").
+box_count: true
+
+numeric:
+  noise_sigma:
+    unit: image
+    bins: [["clean", 0.0, 1.5], ["mid", 1.5, 3.0], ["noisy", 3.0, 1000000000.0]]
+  sharpness:
+    unit: image
+    bins: [["blurry", 0.0, 700.0], ["mid", 700.0, 1700.0], ["sharp", 1700.0, 1000000000.0]]
+  mean_intensity:
+    unit: image
+    bins: [["dark", 0, 60], ["mid", 60, 140], ["bright", 140, 256]]
+  megapixels:
+    unit: image
+    bins: [["lt0.4", 0.0, 0.4], ["0.4-1", 0.4, 1.0], ["gt1", 1.0, 1000000000.0]]
+  aspect_ratio:
+    unit: image
+    bins: [["tall", 0.0, 0.8], ["square", 0.8, 1.25], ["wide", 1.25, 1000000000.0]]

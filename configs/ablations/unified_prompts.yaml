@@ -1,0 +1,3 @@
+# One call writes each scene with its capture style, instead of scenes x weighted styles.
+prompts:
+  factorized: false

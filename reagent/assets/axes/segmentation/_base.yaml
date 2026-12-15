@@ -1,0 +1,44 @@
+# Segmentation's class-agnostic axes, all per image: pooled IoU cannot be split per object (a
+# false-positive pixel belongs to no object), so every axis is a property of the whole image.
+# Merged with <class>.yaml (the class's mask_frac bins and VLM questions) by
+# reagent/properties/axes.py. Bins are half-open [lo, hi). Order matters: it is the order of every
+# report.
+#
+# `series`: the instrument version is the series plus a hash of the resolved axis set, so editing
+# any axis file changes it (and with it the rho_R and VLM-cache keys).
+
+series: s1
+
+numeric:
+  noise_sigma:
+    unit: image
+    bins: [[clean, 0.0, 1.5], [mid, 1.5, 3.0], [noisy, 3.0, 1.0e+9]]
+
+  sharpness:
+    unit: image
+    bins: [[blurry, 0.0, 700.0], [mid, 700.0, 1700.0], [sharp, 1700.0, 1.0e+9]]
+
+  mean_intensity:
+    unit: image
+    bins: [[dark, 0, 60], [mid, 60, 140], [bright, 140, 256]]
+
+  megapixels:
+    unit: image
+    bins: [[lt0.4, 0.0, 0.4], ["0.4-1", 0.4, 1.0], [gt1, 1.0, 1.0e+9]]
+
+  aspect_ratio:
+    unit: image
+    bins: [[tall, 0.0, 0.8], [square, 0.8, 1.25], [wide, 1.25, 1.0e+9]]
+
+  fg_brightness:
+    unit: image
+    bins: [[dark, 0, 60], [mid, 60, 140], [bright, 140, 256]]
+
+  n_components:
+    unit: image
+    bins: [[single, 1, 2], [few, 2, 4], [many, 4, 1.0e+9]]
+
+categorical:
+  edge_prox:
+    unit: image
+    bins: [touching, interior]

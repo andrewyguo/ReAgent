@@ -1,0 +1,12 @@
+class:
+  name: saxophone
+  display: saxophone
+  task: detection
+
+data:
+  dataset: object365
+  dir: object365/saxophone
+  category_id: 225
+
+prompts:
+  exemplars: saxophone.md

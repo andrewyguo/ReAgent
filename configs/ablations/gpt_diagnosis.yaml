@@ -1,0 +1,7 @@
+# The diagnosis agent on GPT-6.1 Terra through the Codex CLI (setup.sh --with-codex) instead of
+# Claude.
+diagnosis:
+  backend: codex
+  codex_model: gpt-6.1-terra
+  codex_reasoning_effort: medium
+forbid_claude: true
